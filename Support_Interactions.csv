@@ -1,0 +1,3001 @@
+ticket_id,customer_id,support_channel,issue_category,resolution_hours,first_contact_resolved,csat_score,ticket_date,ticket_status
+1,277,Email,Billing,21.27,0,3,2025-12-10,Resolved
+2,483,Live Chat,General Inquiry,10.85,1,4,2025-12-02,Resolved
+3,192,Email,General Inquiry,14.73,0,4,2025-12-09,Resolved
+4,273,Email,Cancellation,4.23,1,3,2025-12-10,Resolved
+5,98,Phone,Billing,44.57,0,3,2025-12-24,Resolved
+6,972,Live Chat,Billing,3.9,1,3,2025-12-17,Resolved
+7,302,Phone,Technical,7.91,1,4,2025-11-26,Resolved
+8,370,Phone,Billing,13.43,0,4,2025-12-02,Resolved
+9,45,Live Chat,Account,89.21,0,4,2025-12-16,Resolved
+10,830,Email,Technical,7.98,1,4,2025-12-10,Resolved
+11,26,Phone,Cancellation,6.26,1,4,2025-12-14,Resolved
+12,333,Phone,Billing,7.02,1,3,2025-12-29,Resolved
+13,183,Phone,Cancellation,64.0,1,2,2025-07-11,Resolved
+14,768,Live Chat,General Inquiry,0.73,1,4,2025-07-01,Resolved
+15,351,Live Chat,Billing,4.47,1,4,2025-12-24,Resolved
+16,649,Phone,Cancellation,187.03,0,3,2025-10-18,Resolved
+17,393,Live Chat,Account,22.0,1,5,2025-06-22,Resolved
+18,634,Live Chat,Billing,4.03,1,3,2025-12-21,Resolved
+19,536,Phone,Technical,11.68,0,5,2025-12-30,Resolved
+20,384,Live Chat,Cancellation,13.03,1,5,2025-08-20,Resolved
+21,237,Phone,General Inquiry,28.39,0,2,2025-12-30,Resolved
+22,157,Email,Technical,76.67,0,4,2025-12-24,Resolved
+23,17,Email,Billing,17.97,1,4,2025-12-04,Resolved
+24,534,Email,Technical,7.1,1,4,2025-12-29,Resolved
+25,829,Email,General Inquiry,26.76,1,3,2025-12-08,Resolved
+26,77,Email,Account,6.06,1,4,2025-12-12,Resolved
+27,15,Email,Account,4.33,1,5,2025-12-21,Resolved
+28,869,Phone,Billing,2.1,1,4,2025-12-22,Resolved
+29,660,Phone,Cancellation,2.55,1,4,2025-12-16,Resolved
+30,576,Phone,Account,4.97,0,3,2025-12-15,Resolved
+31,918,Phone,Account,3.75,1,5,2025-07-08,Resolved
+32,52,Email,General Inquiry,16.66,1,4,2025-07-21,Resolved
+33,540,Phone,Account,3.67,1,5,2025-12-13,Resolved
+34,594,Live Chat,General Inquiry,0.53,1,5,2025-07-16,Resolved
+35,713,Email,Account,4.29,1,4,2025-12-30,Resolved
+36,307,Email,Technical,7.6,1,5,2025-12-04,Resolved
+37,436,Phone,General Inquiry,6.65,1,4,2025-12-01,Resolved
+38,997,Live Chat,Cancellation,55.67,0,3,2025-12-28,Resolved
+39,538,Phone,Cancellation,6.6,1,4,2025-12-23,Resolved
+40,276,Live Chat,Technical,29.4,0,4,2025-09-30,Resolved
+41,429,Email,Cancellation,11.95,1,4,2025-12-06,Resolved
+42,5,Email,Account,11.68,1,4,2025-12-26,Resolved
+43,531,Phone,Billing,5.28,1,3,2025-12-03,Resolved
+44,837,Email,Technical,11.49,1,5,2025-12-21,Resolved
+45,663,Email,General Inquiry,5.67,1,4,2025-12-22,Resolved
+46,331,Email,Account,14.44,1,4,2025-12-20,Resolved
+47,748,Email,Cancellation,9.62,1,4,2025-09-13,Resolved
+48,317,Live Chat,Billing,4.74,1,4,2025-12-24,Resolved
+49,853,Live Chat,Technical,32.85,0,2,2025-12-14,Resolved
+50,583,Phone,General Inquiry,18.67,0,3,2025-12-28,Resolved
+51,207,Live Chat,Account,7.78,1,5,2025-12-26,Resolved
+52,144,Live Chat,General Inquiry,14.09,1,3,2025-12-07,Resolved
+53,679,Email,General Inquiry,11.2,0,5,2025-12-19,Resolved
+54,605,Phone,Technical,5.12,1,5,2025-12-07,Resolved
+55,705,Live Chat,General Inquiry,13.07,0,4,2025-12-08,Resolved
+56,52,Phone,Cancellation,6.55,1,5,2025-06-29,Resolved
+57,764,Phone,Billing,4.74,1,4,2025-12-26,Resolved
+58,67,Live Chat,Billing,2.4,0,5,2025-06-07,Resolved
+59,848,Phone,Billing,8.51,1,3,2025-12-04,Resolved
+60,59,Phone,Cancellation,21.48,1,2,2025-12-17,Resolved
+61,224,Live Chat,Billing,6.08,1,4,2025-08-07,Resolved
+62,781,Live Chat,Technical,151.52,0,4,2025-12-26,Resolved
+63,1,Phone,Account,29.54,0,3,2025-12-15,Resolved
+64,57,Phone,Billing,44.9,0,2,2025-12-30,Resolved
+65,189,Email,Technical,26.98,0,3,2025-12-28,Resolved
+66,502,Email,Cancellation,77.7,0,4,2025-12-15,Resolved
+67,503,Live Chat,General Inquiry,5.55,1,4,2025-08-09,Resolved
+68,631,Email,Account,0.94,1,5,2025-12-05,Resolved
+69,308,Live Chat,Cancellation,7.8,1,4,2025-12-01,Resolved
+70,747,Email,Account,21.29,1,5,2025-12-22,Resolved
+71,554,Phone,Account,14.18,0,5,2025-12-21,Resolved
+72,692,Live Chat,Account,16.05,1,4,2025-12-25,Resolved
+73,661,Live Chat,General Inquiry,45.65,0,3,2025-11-11,Resolved
+74,719,Phone,Billing,17.85,1,5,2025-12-17,Resolved
+75,175,Live Chat,Account,27.08,0,3,2025-12-01,Resolved
+76,521,Phone,Billing,4.76,1,4,2025-12-04,Resolved
+77,660,Live Chat,General Inquiry,4.07,1,3,2025-12-03,Resolved
+78,531,Email,Cancellation,61.2,0,3,2025-12-17,Resolved
+79,336,Email,Billing,13.48,0,4,2025-12-11,Resolved
+80,946,Phone,Cancellation,6.53,1,4,2025-12-09,Resolved
+81,501,Live Chat,Account,6.54,1,5,2025-12-23,Resolved
+82,926,Live Chat,Billing,6.37,0,3,2025-12-17,Resolved
+83,714,Phone,General Inquiry,6.0,1,4,2025-12-14,Resolved
+84,102,Phone,Technical,3.38,0,4,2025-11-25,Resolved
+85,163,Phone,Billing,2.72,1,3,2025-10-26,Resolved
+86,73,Live Chat,Cancellation,10.02,1,5,2025-12-17,Resolved
+87,412,Email,Technical,6.73,1,5,2025-12-29,Resolved
+88,780,Email,Cancellation,36.86,0,2,2025-12-07,Resolved
+89,803,Phone,Billing,16.33,0,5,2025-12-03,Resolved
+90,356,Email,General Inquiry,15.88,1,4,2025-06-27,Resolved
+91,478,Email,Account,5.79,0,4,2025-12-02,Resolved
+92,170,Phone,Account,10.79,0,5,2025-10-25,Resolved
+93,119,Email,General Inquiry,17.48,0,3,2025-12-29,Resolved
+94,91,Email,Account,24.93,0,3,2025-09-11,Resolved
+95,519,Phone,Billing,11.09,1,3,2025-12-05,Resolved
+96,611,Live Chat,Account,35.84,0,3,2025-08-01,Resolved
+97,75,Phone,Cancellation,12.28,0,5,2025-12-14,Resolved
+98,29,Live Chat,Technical,26.92,0,3,2025-12-30,Resolved
+99,150,Email,Billing,7.46,1,4,2025-09-27,Resolved
+100,988,Email,Billing,1.99,1,5,2025-12-27,Resolved
+101,520,Email,General Inquiry,15.93,1,5,2025-12-27,Resolved
+102,199,Live Chat,Billing,25.16,0,2,2025-12-26,Resolved
+103,342,Email,Account,21.66,1,4,2025-12-14,Resolved
+104,393,Email,General Inquiry,18.58,1,5,2025-06-30,Resolved
+105,986,Email,Technical,8.6,0,4,2025-12-22,Resolved
+106,976,Live Chat,Technical,5.44,1,4,2025-12-06,Resolved
+107,639,Phone,Cancellation,21.15,0,3,2025-12-19,Resolved
+108,738,Phone,Cancellation,18.66,1,3,2025-12-08,Resolved
+109,931,Email,Billing,6.95,1,3,2025-12-15,Resolved
+110,812,Live Chat,Account,36.94,0,3,2025-08-30,Resolved
+111,998,Email,Billing,5.04,1,3,2025-11-17,Resolved
+112,269,Email,Technical,6.8,1,5,2025-12-01,Resolved
+113,998,Live Chat,Technical,62.58,0,2,2025-11-29,Resolved
+114,379,Live Chat,General Inquiry,29.04,0,2,2025-12-02,Resolved
+115,253,Phone,General Inquiry,8.52,1,5,2025-12-09,Resolved
+116,920,Live Chat,Cancellation,16.24,1,5,2025-12-22,Resolved
+117,241,Phone,Cancellation,14.22,1,3,2025-12-02,Resolved
+118,59,Phone,Billing,0.78,0,4,2025-12-26,Resolved
+119,217,Phone,Billing,4.92,0,2,2025-12-16,Resolved
+120,919,Phone,Cancellation,11.58,1,3,2025-12-26,Resolved
+121,495,Live Chat,Account,8.53,1,4,2025-12-07,Resolved
+122,564,Phone,Account,15.6,1,5,2025-12-04,Resolved
+123,453,Email,Cancellation,37.69,0,2,2025-12-06,Resolved
+124,388,Phone,Technical,8.83,0,4,2025-12-27,Resolved
+125,459,Phone,Cancellation,4.23,0,4,2025-09-20,Resolved
+126,750,Phone,Cancellation,16.86,1,4,2025-12-20,Resolved
+127,308,Phone,Technical,8.79,1,4,2025-12-27,Resolved
+128,381,Phone,Cancellation,10.42,0,5,2025-12-15,Resolved
+129,344,Live Chat,Billing,9.1,1,4,2025-12-29,Resolved
+130,291,Live Chat,Technical,114.64,0,3,2025-12-12,Resolved
+131,461,Live Chat,Cancellation,1.3,1,4,2025-12-13,Resolved
+132,192,Phone,General Inquiry,8.26,1,5,2025-12-13,Resolved
+133,450,Email,Billing,12.14,1,5,2025-07-04,Resolved
+134,184,Email,Cancellation,5.58,1,5,2025-12-07,Resolved
+135,658,Live Chat,Account,29.96,0,2,2025-07-23,Resolved
+136,331,Live Chat,Cancellation,27.47,0,4,2025-12-13,Resolved
+137,783,Email,Cancellation,11.61,0,5,2025-12-06,Resolved
+138,551,Email,Billing,9.29,0,5,2025-12-05,Resolved
+139,755,Live Chat,Cancellation,10.89,1,4,2025-12-11,Resolved
+140,97,Email,Technical,10.97,1,4,2025-12-28,Resolved
+141,972,Email,Billing,11.26,0,5,2025-12-17,Resolved
+142,216,Live Chat,Account,10.09,1,5,2025-12-05,Resolved
+143,490,Email,Billing,15.68,1,5,2025-12-28,Resolved
+144,379,Email,Cancellation,25.87,0,3,2025-12-13,Resolved
+145,67,Live Chat,Account,3.56,1,4,2025-06-19,Resolved
+146,629,Email,Account,4.26,0,2,2025-12-24,Resolved
+147,182,Live Chat,Billing,2.12,1,3,2025-12-20,Resolved
+148,443,Phone,Cancellation,28.97,0,3,2025-12-01,Resolved
+149,854,Phone,Billing,15.65,0,3,2025-12-13,Resolved
+150,258,Live Chat,Technical,20.19,1,5,2025-12-02,Resolved
+151,847,Email,Technical,2.92,0,3,2025-12-16,Resolved
+152,327,Email,Cancellation,72.6,0,2,2025-12-05,Resolved
+153,797,Email,Account,6.63,1,4,2025-12-12,Resolved
+154,403,Phone,General Inquiry,14.41,0,5,2025-12-03,Resolved
+155,343,Live Chat,General Inquiry,28.63,0,2,2025-12-21,Resolved
+156,754,Email,Cancellation,4.54,0,5,2025-12-19,Resolved
+157,464,Phone,Billing,7.05,0,4,2025-12-29,Resolved
+158,987,Phone,Cancellation,14.57,1,5,2025-12-24,Resolved
+159,911,Email,Technical,212.19,0,4,2025-12-26,Resolved
+160,833,Phone,General Inquiry,16.46,1,4,2025-12-25,Resolved
+161,968,Email,General Inquiry,60.73,0,2,2025-12-21,Resolved
+162,181,Email,Billing,40.68,0,2,2025-10-16,Resolved
+163,191,Phone,Billing,17.6,0,4,2025-12-19,Resolved
+164,791,Live Chat,Cancellation,4.53,0,5,2025-12-06,Resolved
+165,907,Phone,Billing,35.15,0,2,2025-12-06,Resolved
+166,863,Phone,General Inquiry,2.72,0,5,2025-11-18,Resolved
+167,625,Live Chat,Account,60.39,0,3,2025-12-15,Resolved
+168,229,Live Chat,Account,14.88,1,4,2025-12-05,Resolved
+169,168,Live Chat,General Inquiry,0.86,0,4,2025-12-14,Resolved
+170,513,Live Chat,Technical,8.67,1,5,2025-12-12,Resolved
+171,11,Live Chat,Account,23.43,1,5,2025-12-06,Resolved
+172,758,Live Chat,General Inquiry,9.61,0,5,2025-12-26,Resolved
+173,103,Live Chat,Billing,24.9,0,2,2025-10-27,Resolved
+174,24,Live Chat,Billing,5.21,1,3,2025-12-26,Resolved
+175,692,Phone,Billing,3.3,1,3,2025-12-09,Resolved
+176,960,Email,Technical,11.34,1,4,2025-12-16,Resolved
+177,344,Phone,Billing,12.57,0,4,2025-12-22,Resolved
+178,796,Live Chat,Billing,8.6,1,3,2025-07-25,Resolved
+179,11,Live Chat,General Inquiry,41.57,0,3,2025-12-30,Resolved
+180,482,Phone,Account,5.21,1,4,2025-12-25,Resolved
+181,568,Email,Technical,16.66,0,4,2025-12-16,Resolved
+182,788,Email,Account,13.04,0,5,2025-12-03,Resolved
+183,33,Phone,General Inquiry,2.57,1,3,2025-12-08,Resolved
+184,25,Phone,Account,3.26,1,5,2025-12-10,Resolved
+185,889,Phone,Account,12.33,1,5,2025-12-09,Resolved
+186,228,Email,General Inquiry,88.34,0,3,2025-12-21,Resolved
+187,81,Email,Billing,21.74,1,3,2025-08-20,Resolved
+188,611,Phone,Account,2.17,1,5,2025-07-10,Resolved
+189,686,Phone,Cancellation,0.54,1,4,2025-12-09,Resolved
+190,49,Live Chat,Account,25.36,0,3,2025-12-13,Resolved
+191,199,Email,General Inquiry,11.06,1,3,2025-12-28,Resolved
+192,379,Phone,General Inquiry,38.14,0,1,2025-12-09,Resolved
+193,293,Live Chat,Technical,5.05,1,4,2025-12-20,Resolved
+194,273,Email,General Inquiry,17.29,1,3,2025-12-19,Resolved
+195,793,Email,Technical,28.39,0,3,2025-07-24,Resolved
+196,836,Email,Technical,7.79,1,5,2025-12-19,Resolved
+197,514,Phone,General Inquiry,7.96,0,5,2025-12-13,Resolved
+198,873,Live Chat,Billing,12.49,1,4,2025-12-30,Resolved
+199,939,Phone,Technical,20.96,0,5,2025-12-25,Resolved
+200,782,Phone,Cancellation,12.01,1,5,2025-12-14,Resolved
+201,842,Live Chat,Account,32.27,0,3,2025-09-25,Resolved
+202,553,Phone,General Inquiry,7.68,1,3,2025-12-08,Resolved
+203,446,Phone,Technical,3.23,1,5,2025-12-18,Resolved
+204,833,Live Chat,Account,87.97,0,2,2025-12-01,Resolved
+205,993,Email,Billing,6.65,0,5,2025-12-22,Resolved
+206,970,Live Chat,Technical,6.9,1,5,2025-12-04,Resolved
+207,771,Email,Billing,11.41,0,3,2025-11-28,Resolved
+208,337,Phone,Cancellation,13.03,1,5,2025-12-28,Resolved
+209,749,Email,Technical,8.28,0,5,2025-12-30,Resolved
+210,338,Phone,Cancellation,11.97,0,5,2025-12-01,Resolved
+211,144,Phone,Technical,11.71,1,4,2025-12-11,Resolved
+212,34,Email,Account,14.51,0,4,2025-12-26,Resolved
+213,856,Live Chat,General Inquiry,1.15,0,4,2025-12-01,Resolved
+214,649,Live Chat,General Inquiry,79.91,0,3,2025-10-18,Resolved
+215,572,Email,Billing,10.51,1,5,2025-12-20,Resolved
+216,700,Phone,Cancellation,21.77,0,5,2025-12-08,Resolved
+217,143,Live Chat,General Inquiry,3.07,1,3,2025-12-29,Resolved
+218,589,Live Chat,Cancellation,7.61,1,5,2025-12-03,Resolved
+219,238,Email,Billing,6.22,0,4,2025-12-10,Resolved
+220,892,Email,Cancellation,52.97,0,3,2025-12-02,Resolved
+221,510,Phone,Cancellation,6.78,0,4,2025-12-05,Resolved
+222,238,Phone,Cancellation,26.0,0,4,2025-12-06,Resolved
+223,609,Email,Account,6.36,1,5,2025-12-24,Resolved
+224,815,Phone,Account,7.75,0,4,2025-12-24,Resolved
+225,846,Phone,Cancellation,9.53,1,4,2025-12-23,Resolved
+226,93,Phone,Account,43.98,0,3,2025-12-26,Resolved
+227,487,Phone,Cancellation,1.84,1,3,2025-12-11,Resolved
+228,503,Live Chat,Cancellation,3.27,1,4,2025-08-24,Resolved
+229,976,Live Chat,Technical,1.74,1,5,2025-12-18,Resolved
+230,961,Live Chat,Cancellation,4.11,1,3,2025-12-13,Resolved
+231,197,Email,Cancellation,5.41,0,4,2025-12-14,Resolved
+232,304,Phone,Account,2.42,0,4,2025-12-04,Resolved
+233,121,Email,Cancellation,5.85,0,5,2025-12-24,Resolved
+234,446,Live Chat,Billing,1.62,1,3,2025-12-27,Resolved
+235,966,Phone,Technical,4.4,1,3,2025-12-01,Resolved
+236,906,Email,Cancellation,40.46,1,2,2025-11-02,Resolved
+237,147,Live Chat,General Inquiry,18.24,0,5,2025-12-13,Resolved
+238,258,Phone,Cancellation,14.69,1,4,2025-12-13,Resolved
+239,898,Email,Cancellation,4.47,0,4,2025-06-30,Resolved
+240,33,Email,Technical,2.62,1,5,2025-12-09,Resolved
+241,772,Live Chat,Cancellation,3.9,1,4,2025-12-19,Resolved
+242,567,Email,Technical,11.67,0,5,2025-12-18,Resolved
+243,197,Phone,Billing,29.03,0,3,2025-12-06,Resolved
+244,352,Live Chat,Technical,30.04,0,4,2025-09-22,Resolved
+245,332,Email,Cancellation,22.89,0,3,2025-12-10,Resolved
+246,488,Email,General Inquiry,5.83,1,4,2025-12-11,Resolved
+247,149,Email,Account,12.49,1,5,2025-12-30,Resolved
+248,188,Live Chat,General Inquiry,8.83,1,5,2025-12-10,Resolved
+249,304,Phone,Cancellation,9.96,0,4,2025-11-24,Resolved
+250,45,Email,Account,93.42,0,3,2025-12-22,Resolved
+251,686,Email,General Inquiry,2.09,1,5,2025-12-03,Resolved
+252,57,Live Chat,Account,9.63,1,5,2025-12-30,Resolved
+253,40,Email,Account,40.93,0,3,2025-12-25,Resolved
+254,142,Email,Cancellation,2.81,1,4,2025-09-24,Resolved
+255,164,Phone,Cancellation,6.4,0,4,2025-12-05,Resolved
+256,716,Phone,Account,7.18,0,4,2025-12-08,Resolved
+257,309,Phone,Account,9.74,1,5,2025-12-12,Resolved
+258,321,Live Chat,General Inquiry,2.47,1,4,2025-12-23,Resolved
+259,472,Email,Billing,22.09,1,4,2025-12-16,Resolved
+260,534,Phone,Billing,23.72,1,3,2025-12-14,Resolved
+261,175,Email,Account,20.25,1,5,2025-12-28,Resolved
+262,601,Phone,Billing,5.1,0,4,2025-12-13,Resolved
+263,362,Email,Technical,13.28,1,5,2025-12-28,Resolved
+264,516,Live Chat,Account,4.96,1,4,2025-12-27,Resolved
+265,352,Live Chat,Account,8.74,1,4,2025-09-26,Resolved
+266,57,Live Chat,Technical,104.95,0,2,2025-12-25,Resolved
+267,868,Email,Technical,13.41,1,3,2025-12-28,Resolved
+268,286,Email,Cancellation,3.72,0,5,2025-06-12,Resolved
+269,724,Live Chat,General Inquiry,14.59,1,4,2025-12-06,Resolved
+270,618,Phone,Cancellation,3.15,1,4,2025-12-15,Resolved
+271,960,Email,Account,3.67,1,3,2025-12-19,Resolved
+272,350,Phone,Billing,4.3,1,3,2025-12-25,Resolved
+273,858,Live Chat,Technical,7.81,1,5,2025-12-02,Resolved
+274,823,Live Chat,Account,31.09,0,4,2025-07-26,Resolved
+275,463,Email,Technical,21.72,1,4,2025-12-08,Resolved
+276,53,Email,Cancellation,20.55,0,5,2025-12-16,Resolved
+277,44,Live Chat,Technical,4.06,1,4,2025-12-30,Resolved
+278,635,Phone,General Inquiry,7.09,1,4,2025-12-11,Resolved
+279,672,Live Chat,Technical,15.99,1,5,2025-12-16,Resolved
+280,136,Live Chat,Account,6.5,0,4,2025-11-07,Resolved
+281,681,Phone,Cancellation,9.22,1,5,2025-12-21,Resolved
+282,147,Phone,Technical,18.94,0,5,2025-12-29,Resolved
+283,196,Phone,Cancellation,8.6,1,4,2025-12-04,Resolved
+284,930,Phone,Account,15.27,0,5,2025-12-26,Resolved
+285,111,Email,Cancellation,59.9,0,3,2025-12-06,Resolved
+286,806,Live Chat,Account,10.26,1,4,2025-12-01,Resolved
+287,98,Phone,General Inquiry,39.62,0,4,2025-12-29,Resolved
+288,528,Email,Cancellation,21.31,1,5,2025-12-12,Resolved
+289,267,Phone,Billing,2.81,0,5,2025-12-28,Resolved
+290,942,Phone,Account,4.05,1,1,2025-12-06,Resolved
+291,967,Live Chat,General Inquiry,5.29,1,5,2025-08-11,Resolved
+292,148,Live Chat,Technical,5.18,1,4,2025-12-30,Resolved
+293,804,Phone,Account,11.13,1,4,2025-09-05,Resolved
+294,340,Live Chat,Cancellation,22.53,1,5,2025-12-08,Resolved
+295,592,Email,Technical,42.74,0,3,2025-10-17,Resolved
+296,463,Live Chat,Account,16.58,1,5,2025-12-16,Resolved
+297,452,Phone,Account,7.8,1,4,2025-12-03,Resolved
+298,614,Phone,Billing,1.52,0,5,2025-12-11,Resolved
+299,417,Phone,Billing,13.07,1,4,2025-12-15,Resolved
+300,882,Email,Account,12.5,1,5,2025-12-20,Resolved
+301,7,Live Chat,Billing,14.63,1,4,2025-12-22,Resolved
+302,622,Phone,General Inquiry,100.11,0,4,2025-12-12,Resolved
+303,627,Live Chat,Account,42.12,0,4,2025-12-08,Resolved
+304,921,Email,Cancellation,26.71,1,3,2025-12-28,Resolved
+305,122,Email,Technical,4.65,0,5,2025-12-18,Resolved
+306,542,Live Chat,Technical,7.29,1,4,2025-07-17,Resolved
+307,414,Live Chat,Account,11.08,1,5,2025-12-19,Resolved
+308,850,Email,Cancellation,5.61,1,5,2025-12-07,Resolved
+309,742,Email,Technical,20.09,1,4,2025-07-08,Resolved
+310,541,Phone,Technical,17.41,0,5,2025-12-27,Resolved
+311,15,Email,Billing,4.1,1,2,2025-12-09,Resolved
+312,352,Phone,Account,40.32,0,3,2025-10-01,Resolved
+313,117,Email,Cancellation,13.49,1,4,2025-12-30,Resolved
+314,883,Email,Account,2.16,0,5,2025-12-03,Resolved
+315,961,Email,Technical,11.57,1,5,2025-12-30,Resolved
+316,456,Email,Technical,16.14,0,4,2025-08-18,Resolved
+317,518,Email,Technical,32.23,0,3,2025-12-27,Resolved
+318,309,Phone,Technical,8.69,1,4,2025-12-13,Resolved
+319,830,Email,Technical,27.88,0,3,2025-12-15,Resolved
+320,527,Email,General Inquiry,14.69,1,4,2025-12-05,Resolved
+321,932,Email,Technical,3.27,1,4,2025-12-01,Resolved
+322,524,Live Chat,Technical,2.96,1,5,2025-12-08,Resolved
+323,543,Email,Cancellation,37.43,0,3,2025-12-16,Resolved
+324,485,Live Chat,General Inquiry,40.29,0,2,2025-12-29,Resolved
+325,747,Email,Account,16.83,1,3,2025-12-03,Resolved
+326,768,Email,Cancellation,54.36,0,3,2025-07-05,Resolved
+327,719,Phone,Billing,35.04,0,3,2025-12-24,Resolved
+328,559,Live Chat,Account,24.13,0,3,2025-08-20,Resolved
+329,170,Email,Billing,4.9,1,4,2025-10-26,Resolved
+330,106,Email,Billing,68.82,0,4,2025-12-20,Resolved
+331,912,Live Chat,Account,20.83,1,5,2025-12-17,Resolved
+332,24,Email,Technical,8.28,1,5,2025-12-08,Resolved
+333,393,Email,Billing,6.24,1,5,2025-07-16,Resolved
+334,990,Email,Billing,15.75,0,2,2025-12-02,Resolved
+335,980,Live Chat,Cancellation,2.29,1,3,2025-07-12,Resolved
+336,533,Live Chat,Account,24.52,0,3,2025-12-26,Resolved
+337,611,Live Chat,Technical,4.69,1,5,2025-07-16,Resolved
+338,263,Phone,General Inquiry,17.65,1,4,2025-12-26,Resolved
+339,364,Email,Technical,7.23,0,5,2025-12-07,Resolved
+340,224,Email,General Inquiry,9.35,1,4,2025-07-20,Resolved
+341,524,Live Chat,Technical,5.71,1,4,2025-12-18,Resolved
+342,106,Live Chat,Billing,10.37,1,3,2025-12-17,Resolved
+343,748,Email,Billing,80.59,0,2,2025-09-04,Resolved
+344,942,Live Chat,Technical,48.67,0,4,2025-12-07,Resolved
+345,907,Live Chat,Billing,17.37,0,3,2025-12-12,Resolved
+346,90,Live Chat,Billing,11.88,0,4,2025-12-12,Resolved
+347,751,Live Chat,Technical,28.34,0,3,2025-06-28,Resolved
+348,772,Phone,General Inquiry,37.71,0,3,2025-12-29,Resolved
+349,620,Email,Technical,5.31,1,5,2025-12-23,Resolved
+350,495,Live Chat,Technical,11.27,1,4,2025-12-10,Resolved
+351,691,Email,General Inquiry,1.97,1,3,2025-12-18,Resolved
+352,573,Phone,Technical,37.45,0,3,2025-12-01,Resolved
+353,376,Live Chat,General Inquiry,96.06,1,3,2025-12-02,Resolved
+354,815,Email,Cancellation,13.2,1,4,2025-12-28,Resolved
+355,483,Live Chat,General Inquiry,1.45,1,5,2025-12-04,Resolved
+356,809,Live Chat,Account,22.4,1,5,2025-12-05,Resolved
+357,246,Phone,Account,4.93,1,4,2025-12-27,Resolved
+358,607,Email,Technical,6.28,1,5,2025-12-19,Resolved
+359,424,Email,Account,22.8,1,2,2025-12-02,Resolved
+360,196,Live Chat,Cancellation,15.71,1,5,2025-12-30,Resolved
+361,544,Email,General Inquiry,7.48,1,4,2025-12-29,Resolved
+362,758,Live Chat,Billing,6.36,1,5,2025-12-15,Resolved
+363,740,Email,Billing,13.82,0,3,2025-12-02,Resolved
+364,347,Phone,Billing,8.09,1,4,2025-08-28,Resolved
+365,775,Phone,Cancellation,4.02,1,4,2025-12-07,Resolved
+366,888,Email,Billing,8.74,0,4,2025-12-10,Resolved
+367,229,Live Chat,General Inquiry,17.11,0,5,2025-12-26,Resolved
+368,402,Live Chat,Technical,10.19,1,4,2025-12-22,Resolved
+369,872,Email,Technical,2.96,1,5,2025-12-12,Resolved
+370,276,Live Chat,General Inquiry,32.76,0,3,2025-10-09,Resolved
+371,889,Live Chat,Cancellation,0.79,1,5,2025-12-23,Resolved
+372,235,Live Chat,Account,7.8,1,3,2025-12-24,Resolved
+373,509,Phone,General Inquiry,6.55,0,4,2025-12-14,Resolved
+374,688,Phone,Cancellation,14.13,0,4,2025-12-06,Resolved
+375,524,Phone,Cancellation,21.36,1,5,2025-12-18,Resolved
+376,340,Email,Technical,37.59,1,3,2025-12-03,Resolved
+377,757,Email,General Inquiry,5.98,0,3,2025-12-10,Resolved
+378,798,Email,Cancellation,21.9,1,3,2025-12-18,Resolved
+379,506,Email,General Inquiry,14.82,0,3,2025-12-09,Resolved
+380,995,Live Chat,General Inquiry,2.2,1,5,2025-12-17,Resolved
+381,991,Phone,Account,81.49,0,4,2025-08-22,Resolved
+382,987,Phone,Technical,2.89,0,4,2025-12-01,Resolved
+383,553,Live Chat,General Inquiry,18.53,0,4,2025-12-07,Resolved
+384,579,Live Chat,General Inquiry,17.99,1,5,2025-08-06,Resolved
+385,560,Live Chat,Billing,16.05,1,3,2025-12-28,Resolved
+386,906,Email,Cancellation,7.43,1,5,2025-10-22,Resolved
+387,353,Email,Cancellation,27.86,0,3,2025-12-05,Resolved
+388,495,Email,Cancellation,2.56,0,4,2025-12-13,Resolved
+389,547,Email,General Inquiry,11.41,1,5,2025-10-28,Resolved
+390,899,Phone,Technical,6.93,1,4,2025-12-04,Resolved
+391,153,Live Chat,General Inquiry,6.19,1,5,2025-12-17,Resolved
+392,616,Phone,Cancellation,18.7,1,3,2025-12-22,Resolved
+393,385,Live Chat,Billing,35.78,0,3,2025-12-20,Resolved
+394,884,Phone,Account,8.64,1,5,2025-12-22,Resolved
+395,261,Live Chat,Billing,26.59,0,3,2025-12-22,Resolved
+396,794,Email,General Inquiry,12.8,0,5,2025-12-21,Resolved
+397,839,Email,Cancellation,4.99,1,4,2025-12-10,Resolved
+398,381,Live Chat,General Inquiry,9.41,1,5,2025-12-30,Resolved
+399,325,Phone,Cancellation,9.03,1,4,2025-12-20,Resolved
+400,654,Phone,Technical,6.07,1,3,2025-12-25,Resolved
+401,184,Live Chat,Account,18.7,1,5,2025-12-11,Resolved
+402,712,Live Chat,General Inquiry,15.4,1,3,2025-10-20,Resolved
+403,302,Email,Billing,2.48,1,4,2025-11-16,Resolved
+404,290,Phone,General Inquiry,2.34,1,4,2025-07-04,Resolved
+405,417,Phone,Account,18.63,1,4,2025-12-15,Resolved
+406,514,Phone,Account,5.39,1,4,2025-12-30,Resolved
+407,191,Live Chat,Cancellation,16.48,1,4,2025-12-18,Resolved
+408,967,Live Chat,Billing,26.6,0,3,2025-08-18,Resolved
+409,272,Email,Billing,3.42,1,4,2025-12-15,Resolved
+410,469,Phone,Billing,2.97,1,3,2025-12-18,Resolved
+411,796,Phone,Cancellation,65.0,0,4,2025-07-28,Resolved
+412,341,Phone,Billing,17.31,1,4,2025-12-14,Resolved
+413,695,Email,Cancellation,8.01,1,5,2025-12-02,Resolved
+414,99,Phone,Billing,4.79,1,5,2025-12-28,Resolved
+415,816,Live Chat,Cancellation,7.31,1,5,2025-10-11,Resolved
+416,380,Email,General Inquiry,3.7,1,5,2025-12-07,Resolved
+417,931,Phone,Account,29.47,0,3,2025-12-09,Resolved
+418,864,Live Chat,Technical,5.6,0,3,2025-12-06,Resolved
+419,796,Phone,Account,36.36,0,3,2025-08-16,Resolved
+420,114,Phone,Cancellation,8.16,1,5,2025-12-24,Resolved
+421,446,Email,Cancellation,4.29,0,5,2025-12-30,Resolved
+422,360,Email,Cancellation,7.95,1,2,2025-12-07,Resolved
+423,503,Phone,Account,0.88,1,5,2025-08-15,Resolved
+424,843,Live Chat,Cancellation,10.8,1,5,2025-12-20,Resolved
+425,607,Email,Technical,10.28,1,4,2025-12-12,Resolved
+426,909,Email,Technical,27.79,0,4,2025-11-15,Resolved
+427,771,Live Chat,General Inquiry,1.85,1,5,2025-11-21,Resolved
+428,851,Live Chat,Account,38.93,0,2,2025-12-02,Resolved
+429,202,Email,General Inquiry,27.68,0,4,2025-08-16,Resolved
+430,406,Phone,Cancellation,42.61,0,2,2025-12-04,Resolved
+431,98,Phone,Account,11.56,1,4,2025-12-15,Resolved
+432,766,Email,Account,33.58,1,3,2025-12-19,Resolved
+433,513,Email,Cancellation,2.8,1,4,2025-12-03,Resolved
+434,119,Email,Billing,24.85,1,3,2025-12-16,Resolved
+435,52,Phone,Account,5.63,1,5,2025-07-25,Resolved
+436,60,Email,Cancellation,2.34,1,5,2025-12-22,Resolved
+437,87,Phone,Billing,3.96,1,4,2025-12-05,Resolved
+438,602,Email,Billing,12.25,1,2,2025-12-15,Resolved
+439,862,Email,Billing,5.34,1,3,2025-12-14,Resolved
+440,685,Email,Account,17.74,1,4,2025-12-10,Resolved
+441,76,Phone,Technical,2.0,0,4,2025-11-23,Resolved
+442,780,Email,Account,1.45,1,4,2025-12-28,Resolved
+443,329,Email,Billing,48.06,0,4,2025-12-17,Resolved
+444,717,Email,Technical,30.08,0,3,2025-10-25,Resolved
+445,161,Live Chat,Billing,4.27,1,4,2025-12-27,Resolved
+446,917,Phone,General Inquiry,12.15,1,5,2025-11-09,Resolved
+447,225,Live Chat,Account,33.77,0,3,2025-07-29,Resolved
+448,868,Email,Billing,18.53,1,5,2025-12-28,Resolved
+449,701,Phone,Account,14.13,1,4,2025-12-27,Resolved
+450,345,Email,General Inquiry,36.42,0,2,2025-12-04,Resolved
+451,407,Email,General Inquiry,5.87,1,4,2025-12-27,Resolved
+452,883,Email,General Inquiry,12.57,1,5,2025-12-08,Resolved
+453,763,Email,Account,11.97,1,5,2025-12-07,Resolved
+454,68,Email,Technical,9.27,0,4,2025-12-21,Resolved
+455,702,Email,Technical,8.25,1,4,2025-12-22,Resolved
+456,262,Email,Technical,13.1,1,5,2025-12-15,Resolved
+457,896,Live Chat,General Inquiry,12.61,1,5,2025-12-15,Resolved
+458,69,Email,Billing,4.27,1,5,2025-12-05,Resolved
+459,861,Phone,General Inquiry,27.16,0,3,2025-12-13,Resolved
+460,533,Phone,General Inquiry,4.59,1,5,2025-12-01,Resolved
+461,694,Phone,General Inquiry,9.79,0,5,2025-12-23,Resolved
+462,263,Live Chat,Cancellation,9.07,1,4,2025-12-22,Resolved
+463,624,Phone,General Inquiry,17.43,1,4,2025-09-28,Resolved
+464,596,Email,Billing,1.46,1,3,2025-12-11,Resolved
+465,813,Email,General Inquiry,29.69,1,3,2025-12-29,Resolved
+466,220,Email,Account,6.19,1,5,2025-12-05,Resolved
+467,757,Live Chat,General Inquiry,41.26,0,4,2025-12-07,Resolved
+468,329,Phone,Billing,7.55,1,4,2025-12-01,Resolved
+469,741,Email,General Inquiry,11.6,1,4,2025-06-29,Resolved
+470,643,Phone,Account,82.58,0,4,2025-12-28,Resolved
+471,33,Phone,Billing,9.23,0,5,2025-12-08,Resolved
+472,568,Email,Account,42.05,0,4,2025-12-15,Resolved
+473,924,Live Chat,Billing,12.67,1,5,2025-08-04,Resolved
+474,767,Live Chat,Billing,18.46,1,4,2025-12-04,Resolved
+475,810,Phone,Account,13.07,1,5,2025-12-13,Resolved
+476,751,Live Chat,General Inquiry,28.44,0,4,2025-07-15,Resolved
+477,276,Email,Billing,6.14,1,3,2025-09-28,Resolved
+478,392,Live Chat,Technical,4.55,1,3,2025-12-17,Resolved
+479,917,Phone,Technical,6.43,1,3,2025-11-17,Resolved
+480,422,Live Chat,Account,13.46,1,4,2025-12-13,Resolved
+481,770,Live Chat,Billing,9.77,1,4,2025-12-03,Resolved
+482,188,Phone,Cancellation,24.79,0,2,2025-12-15,Resolved
+483,548,Email,Account,44.91,0,3,2025-12-24,Resolved
+484,576,Live Chat,General Inquiry,4.59,1,4,2025-12-09,Resolved
+485,564,Phone,Technical,5.85,1,5,2025-12-12,Resolved
+486,85,Phone,Account,2.9,1,5,2025-09-18,Resolved
+487,186,Live Chat,Billing,92.79,0,3,2025-12-15,Resolved
+488,728,Live Chat,General Inquiry,16.52,1,4,2025-12-07,Resolved
+489,707,Email,General Inquiry,19.68,1,5,2025-12-04,Resolved
+490,799,Phone,Technical,3.19,1,4,2025-12-22,Resolved
+491,676,Live Chat,Account,12.17,1,4,2025-12-15,Resolved
+492,257,Email,General Inquiry,20.27,1,4,2025-12-06,Resolved
+493,189,Phone,Technical,9.46,1,4,2025-12-13,Resolved
+494,819,Email,Technical,35.72,0,3,2025-09-25,Resolved
+495,483,Email,Technical,122.96,0,4,2025-12-25,Resolved
+496,274,Phone,Cancellation,4.73,0,5,2025-12-29,Resolved
+497,191,Live Chat,Technical,4.38,0,5,2025-12-10,Resolved
+498,356,Phone,Billing,5.06,1,4,2025-06-21,Resolved
+499,188,Email,Billing,60.72,0,3,2025-12-12,Resolved
+500,720,Live Chat,General Inquiry,34.55,0,3,2025-12-07,Resolved
+501,802,Email,General Inquiry,10.64,1,3,2025-12-10,Resolved
+502,754,Email,General Inquiry,12.64,1,4,2025-12-20,Resolved
+503,738,Phone,Technical,5.38,1,4,2025-12-15,Resolved
+504,743,Live Chat,Account,29.67,0,1,2025-12-22,Resolved
+505,874,Email,Account,8.33,0,3,2025-08-07,Resolved
+506,203,Email,Account,9.39,1,5,2025-12-13,Resolved
+507,610,Live Chat,Billing,22.39,0,4,2025-12-11,Resolved
+508,62,Phone,Account,10.09,1,4,2025-12-01,Resolved
+509,479,Live Chat,Billing,9.63,1,4,2025-12-23,Resolved
+510,558,Phone,Technical,12.31,1,3,2025-10-21,Resolved
+511,712,Email,Technical,26.99,0,3,2025-11-14,Resolved
+512,38,Email,Cancellation,63.21,0,4,2025-12-02,Resolved
+513,418,Phone,General Inquiry,21.88,0,4,2025-12-07,Resolved
+514,628,Phone,Cancellation,27.2,0,1,2025-08-12,Resolved
+515,367,Live Chat,Account,9.98,1,4,2025-11-08,Resolved
+516,843,Email,Account,6.0,1,5,2025-12-09,Resolved
+517,416,Email,Account,23.43,0,5,2025-12-16,Resolved
+518,751,Email,Billing,14.46,1,3,2025-07-04,Resolved
+519,4,Phone,General Inquiry,2.94,1,5,2025-12-13,Resolved
+520,410,Live Chat,General Inquiry,8.78,1,3,2025-07-13,Resolved
+521,528,Live Chat,Technical,11.21,1,4,2025-12-25,Resolved
+522,240,Email,Billing,7.31,1,3,2025-12-02,Resolved
+523,12,Phone,Billing,53.61,0,2,2025-12-24,Resolved
+524,192,Live Chat,Cancellation,19.68,1,4,2025-12-26,Resolved
+525,161,Email,Billing,48.09,0,3,2025-12-05,Resolved
+526,564,Live Chat,Billing,15.85,1,5,2025-12-02,Resolved
+527,387,Email,Cancellation,13.22,1,4,2025-12-06,Resolved
+528,520,Email,Billing,4.78,1,3,2025-12-27,Resolved
+529,721,Email,Billing,12.33,1,4,2025-12-05,Resolved
+530,46,Live Chat,Billing,12.34,1,4,2025-12-22,Resolved
+531,69,Live Chat,Cancellation,3.1,1,4,2025-12-30,Resolved
+532,305,Live Chat,Technical,7.1,1,5,2025-12-03,Resolved
+533,761,Live Chat,Technical,8.82,0,4,2025-12-22,Resolved
+534,764,Live Chat,Cancellation,18.42,1,4,2025-12-11,Resolved
+535,52,Phone,Billing,19.32,1,4,2025-07-26,Resolved
+536,594,Live Chat,Account,6.81,1,5,2025-07-31,Resolved
+537,107,Email,Account,19.47,1,5,2025-10-06,Resolved
+538,586,Phone,Cancellation,10.15,0,4,2025-12-13,Resolved
+539,369,Live Chat,Cancellation,0.69,0,4,2025-12-01,Resolved
+540,489,Live Chat,Cancellation,7.5,1,5,2025-12-25,Resolved
+541,501,Phone,Technical,35.84,0,2,2025-12-04,Resolved
+542,929,Email,Billing,2.27,1,4,2025-10-30,Resolved
+543,223,Live Chat,Account,13.64,1,5,2025-12-03,Resolved
+544,909,Email,Billing,59.46,1,2,2025-11-26,Resolved
+545,251,Live Chat,Account,5.69,1,5,2025-12-27,Resolved
+546,820,Live Chat,Cancellation,12.21,1,4,2025-11-16,Resolved
+547,103,Live Chat,General Inquiry,3.31,1,4,2025-10-25,Resolved
+548,113,Email,Cancellation,62.01,0,3,2025-12-29,Resolved
+549,72,Email,General Inquiry,11.21,1,4,2025-07-30,Resolved
+550,59,Phone,Account,12.76,1,5,2025-12-10,Resolved
+551,927,Phone,Account,47.2,0,4,2025-10-09,Resolved
+552,756,Phone,Technical,23.61,1,4,2025-12-02,Resolved
+553,562,Email,Cancellation,5.08,1,4,2025-12-26,Resolved
+554,741,Phone,General Inquiry,6.38,1,4,2025-07-03,Resolved
+555,525,Live Chat,Technical,19.98,1,5,2025-12-29,Resolved
+556,803,Live Chat,Billing,6.53,1,4,2025-12-19,Resolved
+557,571,Phone,Billing,1.47,1,4,2025-12-22,Resolved
+558,668,Email,Cancellation,11.55,1,4,2025-12-23,Resolved
+559,92,Email,Cancellation,2.77,0,5,2025-12-09,Resolved
+560,467,Email,Billing,61.33,1,2,2025-08-01,Resolved
+561,31,Email,Billing,14.54,1,5,2025-12-06,Resolved
+562,315,Live Chat,Cancellation,4.93,1,5,2025-09-26,Resolved
+563,196,Phone,Technical,6.06,1,3,2025-12-11,Resolved
+564,152,Live Chat,Account,1.84,1,4,2025-12-28,Resolved
+565,135,Email,Technical,4.06,1,5,2025-12-13,Resolved
+566,233,Live Chat,Cancellation,33.66,0,3,2025-12-12,Resolved
+567,744,Email,Cancellation,113.5,0,2,2025-12-19,Resolved
+568,572,Email,Billing,25.19,0,2,2025-12-19,Resolved
+569,210,Live Chat,Billing,11.11,1,4,2025-12-16,Resolved
+570,227,Live Chat,Account,7.91,0,3,2025-12-01,Resolved
+571,919,Phone,Cancellation,4.68,1,3,2025-12-30,Resolved
+572,729,Phone,Billing,95.56,0,3,2025-12-07,Resolved
+573,439,Live Chat,Billing,10.09,1,4,2025-12-21,Resolved
+574,266,Live Chat,Cancellation,101.05,0,2,2025-12-14,Resolved
+575,682,Email,Account,49.08,0,3,2025-12-30,Resolved
+576,24,Email,Billing,2.14,1,3,2025-12-03,Resolved
+577,890,Email,Cancellation,6.26,0,5,2025-12-17,Resolved
+578,627,Phone,Billing,6.24,1,3,2025-12-01,Resolved
+579,103,Email,Technical,11.25,0,4,2025-10-24,Resolved
+580,686,Phone,Cancellation,11.47,1,5,2025-12-13,Resolved
+581,593,Email,Technical,243.77,0,3,2025-08-25,Resolved
+582,901,Phone,Billing,4.15,1,3,2025-12-07,Resolved
+583,397,Live Chat,General Inquiry,15.32,0,3,2025-12-30,Resolved
+584,150,Email,Technical,22.57,1,5,2025-09-17,Resolved
+585,838,Email,Account,12.16,1,4,2025-12-26,Resolved
+586,629,Phone,General Inquiry,13.6,0,4,2025-12-18,Resolved
+587,345,Email,General Inquiry,4.29,1,3,2025-12-29,Resolved
+588,163,Phone,General Inquiry,13.55,1,4,2025-11-08,Resolved
+589,338,Live Chat,Technical,20.32,1,5,2025-12-08,Resolved
+590,179,Phone,General Inquiry,16.9,1,4,2025-11-13,Resolved
+591,990,Email,Billing,21.55,1,5,2025-12-04,Resolved
+592,771,Phone,Technical,50.03,0,3,2025-11-19,Resolved
+593,326,Live Chat,Billing,31.09,0,2,2025-12-13,Resolved
+594,836,Email,Account,13.08,1,5,2025-12-27,Resolved
+595,867,Live Chat,General Inquiry,3.77,1,4,2025-12-08,Resolved
+596,212,Live Chat,Cancellation,6.69,1,4,2025-12-24,Resolved
+597,556,Email,General Inquiry,9.78,1,5,2025-12-27,Resolved
+598,353,Phone,Billing,15.68,1,3,2025-12-09,Resolved
+599,162,Email,Cancellation,7.55,1,4,2025-12-13,Resolved
+600,134,Phone,Cancellation,4.78,1,5,2025-12-26,Resolved
+601,139,Live Chat,Account,3.71,1,5,2025-12-14,Resolved
+602,455,Live Chat,Billing,2.34,1,4,2025-08-20,Resolved
+603,110,Email,Billing,9.63,1,2,2025-12-16,Resolved
+604,818,Phone,General Inquiry,2.8,0,2,2025-12-09,Resolved
+605,191,Email,Technical,4.48,1,5,2025-12-15,Resolved
+606,112,Email,Cancellation,8.22,0,5,2025-12-20,Resolved
+607,135,Live Chat,General Inquiry,3.2,1,4,2025-12-24,Resolved
+608,918,Phone,Account,17.81,1,5,2025-07-27,Resolved
+609,764,Phone,Technical,25.54,0,2,2025-12-06,Resolved
+610,871,Live Chat,Account,7.03,0,4,2025-12-19,Resolved
+611,791,Live Chat,Technical,7.87,1,4,2025-12-09,Resolved
+612,252,Email,Billing,20.85,1,3,2025-12-20,Resolved
+613,295,Email,General Inquiry,5.97,1,3,2025-12-15,Resolved
+614,884,Phone,Technical,5.57,1,3,2025-12-12,Resolved
+615,900,Live Chat,Cancellation,40.31,0,4,2025-12-16,Resolved
+616,225,Email,Cancellation,29.49,0,2,2025-08-05,Resolved
+617,243,Phone,Account,22.23,1,5,2025-12-03,Resolved
+618,529,Live Chat,Account,30.74,0,4,2025-12-05,Resolved
+619,939,Live Chat,Billing,1.69,1,4,2025-12-03,Resolved
+620,151,Phone,Account,47.17,0,3,2025-12-30,Resolved
+621,953,Live Chat,Cancellation,18.03,1,4,2025-12-08,Resolved
+622,598,Live Chat,Billing,33.47,0,2,2025-12-09,Resolved
+623,51,Live Chat,Technical,17.94,1,5,2025-09-15,Resolved
+624,947,Live Chat,Cancellation,12.79,0,5,2025-12-21,Resolved
+625,417,Live Chat,General Inquiry,9.25,1,5,2025-12-29,Resolved
+626,842,Email,Technical,17.59,0,3,2025-09-28,Resolved
+627,539,Email,General Inquiry,8.92,1,4,2025-12-05,Resolved
+628,67,Phone,Billing,29.02,0,2,2025-07-03,Resolved
+629,98,Live Chat,Account,2.49,0,5,2025-12-13,Resolved
+630,585,Live Chat,General Inquiry,7.09,1,3,2025-12-14,Resolved
+631,225,Live Chat,Account,94.14,1,2,2025-08-22,Resolved
+632,920,Email,Account,6.51,1,5,2025-12-14,Resolved
+633,922,Live Chat,Billing,9.6,1,3,2025-12-06,Resolved
+634,56,Email,Account,5.04,1,3,2025-12-21,Resolved
+635,480,Email,Account,17.04,1,3,2025-12-09,Resolved
+636,5,Live Chat,General Inquiry,5.83,0,5,2025-12-01,Resolved
+637,693,Live Chat,Technical,10.12,1,4,2025-12-17,Resolved
+638,647,Phone,Technical,28.47,1,3,2025-12-27,Resolved
+639,999,Email,Cancellation,6.06,0,4,2025-12-22,Resolved
+640,708,Email,General Inquiry,26.81,0,2,2025-12-26,Resolved
+641,68,Live Chat,Technical,27.72,1,4,2025-12-20,Resolved
+642,169,Email,Cancellation,34.99,0,3,2025-12-11,Resolved
+643,227,Phone,General Inquiry,14.02,0,4,2025-12-24,Resolved
+644,873,Email,Cancellation,311.46,0,2,2025-12-15,Resolved
+645,856,Email,Account,34.97,0,4,2025-12-01,Resolved
+646,203,Live Chat,Technical,16.86,1,5,2025-12-23,Resolved
+647,698,Live Chat,Technical,5.07,1,5,2025-12-04,Resolved
+648,552,Phone,Billing,11.06,0,3,2025-12-21,Resolved
+649,328,Phone,Billing,50.72,0,2,2025-12-12,Resolved
+650,93,Phone,Account,67.33,0,3,2025-12-26,Resolved
+651,297,Phone,Billing,53.43,0,2,2025-10-29,Resolved
+652,228,Live Chat,Billing,26.71,0,2,2025-12-04,Resolved
+653,481,Live Chat,Cancellation,3.47,1,4,2025-09-11,Resolved
+654,679,Email,Billing,19.83,1,4,2025-12-13,Resolved
+655,349,Email,Billing,3.52,1,3,2025-12-15,Resolved
+656,103,Live Chat,Account,2.75,0,5,2025-10-21,Resolved
+657,799,Phone,General Inquiry,15.47,1,5,2025-12-03,Resolved
+658,227,Phone,Cancellation,20.56,1,4,2025-12-19,Resolved
+659,28,Live Chat,Billing,30.07,0,3,2025-12-30,Resolved
+660,13,Phone,Billing,20.03,0,4,2025-12-03,Resolved
+661,809,Phone,Cancellation,20.73,0,4,2025-12-29,Resolved
+662,308,Phone,Cancellation,4.55,1,5,2025-12-04,Resolved
+663,600,Email,Technical,10.97,1,5,2025-12-23,Resolved
+664,961,Live Chat,General Inquiry,2.7,1,4,2025-12-28,Resolved
+665,709,Live Chat,General Inquiry,1.64,1,4,2025-06-30,Resolved
+666,939,Live Chat,Cancellation,25.55,0,3,2025-12-11,Resolved
+667,725,Phone,Cancellation,5.74,1,4,2025-12-14,Resolved
+668,234,Email,Cancellation,29.15,0,4,2025-08-02,Resolved
+669,55,Phone,Billing,36.91,1,3,2025-11-13,Resolved
+670,360,Email,Cancellation,6.56,1,4,2025-12-24,Resolved
+671,698,Live Chat,General Inquiry,21.98,1,4,2025-12-11,Resolved
+672,426,Phone,Technical,6.29,1,5,2025-12-05,Resolved
+673,383,Email,Billing,1.92,1,3,2025-12-23,Resolved
+674,912,Phone,Technical,13.78,0,4,2025-12-04,Resolved
+675,281,Live Chat,Technical,7.61,1,5,2025-12-18,Resolved
+676,170,Email,General Inquiry,7.85,1,5,2025-11-04,Resolved
+677,776,Phone,Account,87.82,0,1,2025-12-21,Resolved
+678,317,Live Chat,Cancellation,2.65,0,4,2025-12-04,Resolved
+679,174,Live Chat,General Inquiry,17.87,0,4,2025-12-06,Resolved
+680,34,Live Chat,Cancellation,4.51,1,4,2025-12-09,Resolved
+681,38,Phone,Cancellation,30.21,0,3,2025-12-19,Resolved
+682,270,Phone,General Inquiry,16.42,1,3,2025-12-07,Resolved
+683,359,Phone,Cancellation,17.8,1,2,2025-12-09,Resolved
+684,421,Phone,Technical,4.74,1,4,2025-12-07,Resolved
+685,932,Email,Cancellation,5.67,1,5,2025-12-14,Resolved
+686,932,Email,Technical,30.79,0,1,2025-12-15,Resolved
+687,320,Live Chat,Technical,71.58,0,2,2025-12-01,Resolved
+688,70,Phone,Cancellation,19.69,0,3,2025-12-02,Resolved
+689,757,Phone,Technical,4.97,0,4,2025-12-14,Resolved
+690,327,Phone,Billing,17.1,1,5,2025-12-24,Resolved
+691,220,Phone,General Inquiry,138.03,0,3,2025-12-18,Resolved
+692,493,Live Chat,Account,13.5,1,4,2025-12-15,Resolved
+693,935,Phone,Cancellation,52.55,0,4,2025-12-10,Resolved
+694,709,Phone,General Inquiry,5.81,1,4,2025-06-27,Resolved
+695,616,Phone,Cancellation,11.68,1,4,2025-12-29,Resolved
+696,371,Email,Cancellation,22.64,0,5,2025-12-06,Resolved
+697,129,Email,Cancellation,18.13,0,5,2025-12-02,Resolved
+698,105,Email,Technical,5.66,1,5,2025-12-28,Resolved
+699,188,Email,General Inquiry,5.42,1,4,2025-12-21,Resolved
+700,476,Email,Cancellation,32.73,1,3,2025-12-17,Resolved
+701,290,Email,Billing,40.11,1,3,2025-06-19,Resolved
+702,742,Live Chat,Billing,55.27,1,2,2025-07-05,Resolved
+703,581,Phone,General Inquiry,73.99,0,4,2025-12-20,Resolved
+704,529,Live Chat,General Inquiry,13.94,1,3,2025-12-21,Resolved
+705,415,Phone,General Inquiry,8.92,1,5,2025-12-18,Resolved
+706,784,Live Chat,Billing,47.04,1,3,2025-12-23,Resolved
+707,403,Live Chat,General Inquiry,24.86,0,2,2025-12-17,Resolved
+708,610,Live Chat,General Inquiry,4.56,1,5,2025-12-23,Resolved
+709,723,Email,Cancellation,4.33,1,4,2025-12-29,Resolved
+710,446,Email,Account,19.92,1,4,2025-12-09,Resolved
+711,287,Email,Account,10.2,1,4,2025-12-07,Resolved
+712,154,Live Chat,Account,11.86,1,4,2025-12-22,Resolved
+713,36,Phone,Billing,35.61,0,3,2025-12-18,Resolved
+714,372,Live Chat,Account,26.02,0,3,2025-12-13,Resolved
+715,426,Live Chat,Technical,46.06,0,2,2025-12-30,Resolved
+716,712,Email,Technical,1.77,1,3,2025-11-02,Resolved
+717,430,Phone,Billing,15.7,1,4,2025-12-17,Resolved
+718,523,Phone,Account,24.4,0,3,2025-11-29,Resolved
+719,948,Email,Billing,2.65,1,3,2025-12-19,Resolved
+720,819,Phone,General Inquiry,6.33,1,5,2025-09-14,Resolved
+721,886,Email,General Inquiry,5.26,0,5,2025-12-19,Resolved
+722,811,Live Chat,General Inquiry,12.45,1,4,2025-10-15,Resolved
+723,579,Email,Technical,62.04,0,2,2025-07-31,Resolved
+724,361,Email,Billing,92.07,0,2,2025-12-04,Resolved
+725,528,Email,Account,5.4,1,4,2025-12-23,Resolved
+726,116,Live Chat,Cancellation,20.63,0,5,2025-12-05,Resolved
+727,167,Live Chat,Billing,21.3,1,5,2025-12-11,Resolved
+728,294,Live Chat,General Inquiry,17.95,1,4,2025-12-05,Resolved
+729,131,Live Chat,Account,18.16,1,5,2025-12-08,Resolved
+730,615,Live Chat,General Inquiry,16.51,1,5,2025-12-15,Resolved
+731,564,Phone,Billing,65.86,1,2,2025-12-12,Resolved
+732,506,Email,Account,36.69,0,3,2025-12-28,Resolved
+733,795,Phone,Account,4.22,1,5,2025-12-10,Resolved
+734,943,Email,Billing,27.0,0,3,2025-12-09,Resolved
+735,248,Email,Cancellation,29.74,0,2,2025-10-11,Resolved
+736,895,Live Chat,General Inquiry,16.69,1,4,2025-11-26,Resolved
+737,735,Email,Account,37.77,0,3,2025-12-15,Resolved
+738,384,Email,Technical,14.7,0,4,2025-08-29,Resolved
+739,400,Phone,Cancellation,14.89,1,3,2025-12-29,Resolved
+740,306,Email,Technical,13.75,1,5,2025-08-15,Resolved
+741,838,Live Chat,Technical,1.62,1,5,2025-12-24,Resolved
+742,639,Live Chat,Cancellation,11.24,1,3,2025-12-24,Resolved
+743,865,Phone,Account,6.24,1,4,2025-12-24,Resolved
+744,367,Email,Technical,3.72,1,4,2025-11-19,Resolved
+745,246,Live Chat,Account,51.11,0,3,2025-12-18,Resolved
+746,105,Phone,General Inquiry,20.17,1,3,2025-12-27,Resolved
+747,292,Email,Account,11.82,1,3,2025-11-19,Resolved
+748,653,Live Chat,Billing,6.93,0,4,2025-12-11,Resolved
+749,84,Live Chat,General Inquiry,16.38,0,3,2025-12-02,Resolved
+750,712,Phone,Cancellation,32.83,0,3,2025-10-25,Resolved
+751,103,Phone,Technical,5.33,1,4,2025-10-06,Resolved
+752,582,Live Chat,General Inquiry,12.12,1,4,2025-12-21,Resolved
+753,275,Email,General Inquiry,29.02,0,3,2025-07-14,Resolved
+754,276,Phone,General Inquiry,1.76,1,5,2025-10-21,Resolved
+755,306,Phone,Technical,11.5,1,3,2025-08-10,Resolved
+756,624,Phone,General Inquiry,7.93,1,5,2025-10-01,Resolved
+757,288,Email,General Inquiry,10.66,1,2,2025-12-25,Resolved
+758,171,Email,General Inquiry,7.38,1,5,2025-12-20,Resolved
+759,175,Email,Account,13.98,1,3,2025-12-29,Resolved
+760,573,Phone,Technical,83.4,0,5,2025-12-06,Resolved
+761,226,Live Chat,Technical,8.81,0,4,2025-12-09,Resolved
+762,506,Phone,General Inquiry,16.31,1,5,2025-12-11,Resolved
+763,415,Email,Account,89.55,1,4,2025-12-25,Resolved
+764,959,Live Chat,General Inquiry,7.03,1,4,2025-12-04,Resolved
+765,632,Phone,Account,74.79,0,3,2025-12-30,Resolved
+766,553,Live Chat,Account,12.25,1,4,2025-12-01,Resolved
+767,880,Email,Billing,72.38,0,3,2025-11-28,Resolved
+768,711,Email,Account,25.8,0,3,2025-12-24,Resolved
+769,598,Live Chat,Account,16.56,1,4,2025-12-25,Resolved
+770,925,Email,Billing,11.41,0,4,2025-07-02,Resolved
+771,903,Email,Billing,6.53,1,3,2025-08-28,Resolved
+772,960,Phone,Account,13.14,1,4,2025-12-17,Resolved
+773,947,Email,Technical,29.89,0,3,2025-12-29,Resolved
+774,961,Phone,Cancellation,12.02,1,4,2025-12-16,Resolved
+775,505,Phone,Account,8.88,1,4,2025-12-16,Resolved
+776,176,Email,Account,9.48,1,5,2025-12-21,Resolved
+777,168,Phone,Billing,32.87,0,2,2025-11-29,Resolved
+778,111,Email,Account,41.48,0,3,2025-12-20,Resolved
+779,970,Email,Account,6.25,1,4,2025-12-23,Resolved
+780,904,Email,Account,6.24,0,5,2025-12-10,Resolved
+781,953,Email,Technical,17.8,0,3,2025-12-12,Resolved
+782,722,Phone,Billing,56.12,0,3,2025-12-12,Resolved
+783,559,Phone,General Inquiry,38.32,0,3,2025-08-21,Resolved
+784,950,Email,General Inquiry,3.48,0,3,2025-08-15,Resolved
+785,578,Phone,General Inquiry,9.36,1,5,2025-12-23,Resolved
+786,889,Live Chat,Technical,4.8,1,5,2025-12-27,Resolved
+787,355,Email,Cancellation,9.32,1,4,2025-12-25,Resolved
+788,45,Email,Billing,60.61,0,2,2025-12-13,Resolved
+789,369,Live Chat,General Inquiry,2.94,1,4,2025-12-18,Resolved
+790,726,Phone,Billing,2.41,1,3,2025-12-08,Resolved
+791,33,Email,Account,5.32,0,5,2025-12-06,Resolved
+792,348,Phone,General Inquiry,16.24,1,4,2025-12-14,Resolved
+793,988,Phone,Cancellation,22.66,1,5,2025-12-27,Resolved
+794,779,Email,General Inquiry,18.87,0,4,2025-12-30,Resolved
+795,738,Email,Account,39.48,0,3,2025-12-24,Resolved
+796,37,Live Chat,Billing,2.09,0,5,2025-07-09,Resolved
+797,457,Live Chat,Billing,39.98,0,2,2025-07-24,Resolved
+798,236,Live Chat,Billing,8.92,1,4,2025-12-07,Resolved
+799,952,Email,Billing,25.32,0,3,2025-09-26,Resolved
+800,239,Live Chat,Account,3.24,1,4,2025-12-08,Resolved
+801,851,Phone,Billing,12.24,1,3,2025-12-24,Resolved
+802,44,Phone,Billing,15.43,0,3,2025-12-30,Resolved
+803,930,Live Chat,Account,38.7,0,3,2025-12-26,Resolved
+804,535,Phone,Cancellation,2.5,1,5,2025-12-16,Resolved
+805,670,Email,Cancellation,12.56,1,5,2025-12-16,Resolved
+806,565,Email,Billing,4.12,1,4,2025-12-17,Resolved
+807,49,Live Chat,General Inquiry,20.2,1,3,2025-12-02,Resolved
+808,456,Phone,Account,26.5,0,1,2025-08-06,Resolved
+809,669,Phone,Technical,44.13,1,5,2025-12-09,Resolved
+810,703,Phone,Technical,7.13,0,5,2025-12-27,Resolved
+811,451,Email,General Inquiry,30.79,0,3,2025-12-17,Resolved
+812,125,Phone,Account,47.51,0,3,2025-12-12,Resolved
+813,145,Live Chat,Technical,2.36,0,3,2025-12-13,Resolved
+814,353,Email,Account,22.47,1,4,2025-12-02,Resolved
+815,346,Live Chat,Billing,31.77,1,4,2025-12-16,Resolved
+816,382,Email,Billing,9.41,1,4,2025-12-19,Resolved
+817,473,Email,Technical,3.63,1,4,2025-12-02,Resolved
+818,939,Email,Technical,31.28,1,2,2025-12-20,Resolved
+819,436,Phone,Technical,3.67,1,4,2025-12-13,Resolved
+820,129,Email,Billing,10.19,1,4,2025-12-30,Resolved
+821,746,Phone,Cancellation,11.7,1,5,2025-09-13,Resolved
+822,826,Phone,Billing,24.92,0,2,2025-12-29,Resolved
+823,675,Phone,Technical,6.51,0,3,2025-12-18,Resolved
+824,858,Live Chat,General Inquiry,6.14,0,4,2025-12-03,Resolved
+825,89,Phone,Billing,13.45,1,4,2025-12-28,Resolved
+826,527,Email,Technical,33.33,0,2,2025-12-01,Resolved
+827,273,Live Chat,Account,119.99,0,3,2025-12-04,Resolved
+828,196,Email,Technical,2.7,1,5,2025-12-30,Resolved
+829,6,Live Chat,Technical,16.7,1,4,2025-12-30,Resolved
+830,656,Email,Billing,4.11,0,3,2025-12-03,Resolved
+831,644,Live Chat,Account,33.74,0,2,2025-12-13,Resolved
+832,943,Email,Cancellation,4.77,1,3,2025-12-25,Resolved
+833,709,Phone,Account,6.2,1,4,2025-06-08,Resolved
+834,984,Live Chat,General Inquiry,6.76,0,5,2025-12-14,Resolved
+835,675,Phone,Cancellation,11.29,1,4,2025-12-11,Resolved
+836,374,Email,Cancellation,16.83,1,5,2025-12-10,Resolved
+837,693,Email,Account,19.76,0,5,2025-12-24,Resolved
+838,930,Live Chat,Cancellation,12.11,1,3,2025-12-20,Resolved
+839,59,Phone,Account,3.22,1,3,2025-12-27,Resolved
+840,873,Live Chat,General Inquiry,25.22,0,2,2025-12-15,Resolved
+841,178,Email,Account,11.55,1,5,2025-09-04,Resolved
+842,583,Phone,Account,38.93,0,4,2025-12-12,Resolved
+843,151,Phone,Billing,6.0,1,5,2025-12-10,Resolved
+844,145,Live Chat,General Inquiry,2.45,1,4,2025-12-25,Resolved
+845,369,Live Chat,Account,11.77,1,4,2025-12-14,Resolved
+846,331,Phone,Cancellation,44.52,0,2,2025-12-01,Resolved
+847,152,Email,Cancellation,14.31,1,5,2025-12-28,Resolved
+848,475,Live Chat,Billing,9.98,0,4,2025-12-24,Resolved
+849,575,Email,Cancellation,5.1,0,4,2025-12-09,Resolved
+850,43,Email,Account,70.65,0,4,2025-12-30,Resolved
+851,807,Live Chat,Technical,4.35,1,4,2025-12-24,Resolved
+852,830,Live Chat,Technical,5.9,1,5,2025-12-02,Resolved
+853,434,Live Chat,Cancellation,21.54,1,3,2025-09-23,Resolved
+854,94,Email,Billing,1.9,1,5,2025-08-09,Resolved
+855,645,Live Chat,Cancellation,43.58,0,3,2025-12-21,Resolved
+856,581,Phone,General Inquiry,22.74,1,5,2025-12-19,Resolved
+857,598,Email,Billing,29.94,0,3,2025-12-23,Resolved
+858,131,Live Chat,Billing,21.29,1,3,2025-12-22,Resolved
+859,987,Live Chat,Billing,10.37,0,4,2025-12-08,Resolved
+860,170,Phone,Cancellation,4.21,1,5,2025-11-06,Resolved
+861,392,Email,General Inquiry,10.59,1,4,2025-12-27,Resolved
+862,4,Email,General Inquiry,4.59,1,4,2025-12-23,Resolved
+863,848,Phone,Billing,19.81,1,4,2025-12-06,Resolved
+864,868,Email,Account,27.3,0,3,2025-12-19,Resolved
+865,302,Email,Billing,53.35,0,4,2025-12-08,Resolved
+866,178,Email,Technical,17.67,1,5,2025-09-18,Resolved
+867,20,Live Chat,Technical,30.71,0,3,2025-11-11,Resolved
+868,78,Phone,Cancellation,9.05,1,5,2025-12-17,Resolved
+869,995,Phone,General Inquiry,7.55,0,3,2025-12-28,Resolved
+870,211,Phone,General Inquiry,19.56,0,4,2025-12-04,Resolved
+871,711,Email,Billing,8.28,1,4,2025-12-05,Resolved
+872,51,Phone,Technical,15.95,1,5,2025-08-31,Resolved
+873,793,Live Chat,Technical,4.22,1,4,2025-07-16,Resolved
+874,420,Live Chat,Technical,5.04,1,5,2025-12-21,Resolved
+875,451,Email,Technical,23.0,1,5,2025-12-18,Resolved
+876,545,Email,Cancellation,29.57,0,3,2025-12-02,Resolved
+877,157,Live Chat,Cancellation,4.55,0,4,2025-12-17,Resolved
+878,932,Live Chat,General Inquiry,23.82,1,5,2025-12-05,Resolved
+879,975,Live Chat,Cancellation,7.15,1,4,2025-12-11,Resolved
+880,443,Phone,Technical,12.39,1,5,2025-12-03,Resolved
+881,114,Phone,Billing,50.25,0,2,2025-12-30,Resolved
+882,239,Live Chat,Technical,27.32,0,3,2025-12-09,Resolved
+883,992,Live Chat,Cancellation,27.0,0,3,2025-12-06,Resolved
+884,60,Live Chat,General Inquiry,82.17,1,3,2025-12-25,Resolved
+885,19,Email,Technical,6.03,1,4,2025-11-10,Resolved
+886,200,Live Chat,Billing,4.55,1,4,2025-12-25,Resolved
+887,860,Email,Billing,5.92,0,4,2025-12-03,Resolved
+888,267,Email,Billing,9.45,1,3,2025-12-03,Resolved
+889,588,Phone,Cancellation,1.16,1,3,2025-12-30,Resolved
+890,1000,Phone,Account,9.9,1,5,2025-12-15,Resolved
+891,581,Phone,Cancellation,7.07,1,5,2025-12-19,Resolved
+892,193,Live Chat,Billing,26.68,0,3,2025-12-04,Resolved
+893,622,Live Chat,Account,17.33,0,5,2025-12-21,Resolved
+894,56,Live Chat,Billing,6.68,0,5,2025-12-09,Resolved
+895,857,Email,Technical,21.98,0,5,2025-12-27,Resolved
+896,730,Email,Cancellation,25.11,0,2,2025-12-24,Resolved
+897,532,Email,Technical,5.65,1,5,2025-08-09,Resolved
+898,404,Phone,Cancellation,7.44,1,4,2025-12-19,Resolved
+899,900,Live Chat,Technical,1.32,1,4,2025-12-08,Resolved
+900,209,Live Chat,Account,4.09,1,3,2025-12-01,Resolved
+901,349,Email,Account,5.8,1,4,2025-12-02,Resolved
+902,19,Email,Technical,13.12,1,5,2025-12-02,Resolved
+903,779,Phone,Billing,4.73,1,4,2025-12-24,Resolved
+904,295,Phone,Account,7.29,1,3,2025-12-09,Resolved
+905,647,Email,General Inquiry,3.58,0,3,2025-12-03,Resolved
+906,304,Live Chat,Cancellation,14.46,1,5,2025-11-19,Resolved
+907,368,Email,Cancellation,18.65,1,5,2025-12-09,Resolved
+908,687,Phone,General Inquiry,18.22,0,4,2025-12-27,Resolved
+909,464,Live Chat,Billing,12.33,0,4,2025-12-08,Resolved
+910,506,Email,Cancellation,2.61,1,5,2025-12-22,Resolved
+911,923,Live Chat,Technical,6.55,0,5,2025-12-06,Resolved
+912,401,Phone,Cancellation,8.11,1,2,2025-12-14,Resolved
+913,876,Live Chat,General Inquiry,8.14,1,5,2025-12-25,Resolved
+914,341,Phone,General Inquiry,13.13,1,3,2025-12-05,Resolved
+915,879,Live Chat,Account,50.68,0,3,2025-12-01,Resolved
+916,737,Phone,General Inquiry,27.44,0,2,2025-12-15,Resolved
+917,915,Email,Cancellation,4.54,1,4,2025-12-06,Resolved
+918,494,Live Chat,Billing,24.01,0,3,2025-09-20,Resolved
+919,358,Live Chat,Technical,23.11,1,3,2025-12-22,Resolved
+920,928,Phone,General Inquiry,5.44,1,4,2025-12-27,Resolved
+921,249,Live Chat,General Inquiry,28.47,1,4,2025-12-22,Resolved
+922,890,Live Chat,General Inquiry,10.38,1,4,2025-12-19,Resolved
+923,372,Phone,Technical,2.97,1,3,2025-12-13,Resolved
+924,259,Live Chat,Technical,19.21,0,4,2025-12-21,Resolved
+925,777,Phone,General Inquiry,15.13,0,4,2025-12-14,Resolved
+926,340,Live Chat,Billing,9.7,1,3,2025-12-24,Resolved
+927,849,Phone,General Inquiry,11.73,1,3,2025-07-30,Resolved
+928,810,Phone,Cancellation,5.94,1,5,2025-12-05,Resolved
+929,375,Email,Cancellation,22.42,0,5,2025-12-14,Resolved
+930,200,Email,Account,11.66,1,3,2025-12-30,Resolved
+931,704,Phone,General Inquiry,14.39,1,4,2025-12-21,Resolved
+932,878,Live Chat,Cancellation,17.41,1,4,2025-12-06,Resolved
+933,944,Email,Billing,3.84,1,3,2025-12-25,Resolved
+934,859,Email,Account,4.98,1,4,2025-12-03,Resolved
+935,379,Email,General Inquiry,1.34,1,5,2025-12-22,Resolved
+936,24,Phone,Billing,21.43,1,4,2025-12-12,Resolved
+937,862,Phone,Cancellation,3.62,1,3,2025-12-16,Resolved
+938,765,Email,Technical,13.91,1,5,2025-10-26,Resolved
+939,682,Live Chat,Account,17.65,1,4,2025-12-07,Resolved
+940,444,Phone,General Inquiry,22.25,0,4,2025-12-26,Resolved
+941,682,Email,Account,3.65,1,5,2025-12-20,Resolved
+942,572,Live Chat,Billing,11.41,0,4,2025-12-13,Resolved
+943,865,Live Chat,Billing,64.73,1,2,2025-12-23,Resolved
+944,663,Phone,Cancellation,67.65,0,3,2025-12-19,Resolved
+945,901,Live Chat,General Inquiry,32.7,0,5,2025-12-04,Resolved
+946,490,Phone,Technical,17.07,0,5,2025-12-24,Resolved
+947,108,Email,General Inquiry,4.46,0,5,2025-12-25,Resolved
+948,969,Email,Account,24.99,0,3,2025-12-10,Resolved
+949,863,Email,Billing,10.4,1,3,2025-12-15,Resolved
+950,327,Email,Account,21.34,1,5,2025-12-30,Resolved
+951,408,Phone,General Inquiry,6.47,1,4,2025-12-04,Resolved
+952,426,Phone,Technical,10.25,0,4,2025-12-22,Resolved
+953,547,Phone,General Inquiry,14.36,1,4,2025-11-01,Resolved
+954,607,Live Chat,Cancellation,15.58,1,4,2025-12-11,Resolved
+955,438,Email,Technical,19.96,0,5,2025-12-16,Resolved
+956,444,Live Chat,Cancellation,6.83,1,5,2025-12-17,Resolved
+957,454,Email,Account,3.18,1,4,2025-12-17,Resolved
+958,921,Live Chat,Billing,61.85,0,2,2025-12-25,Resolved
+959,729,Email,General Inquiry,146.83,0,2,2025-11-27,Resolved
+960,258,Email,Technical,19.06,0,3,2025-12-30,Resolved
+961,190,Email,Account,3.24,1,3,2025-12-16,Resolved
+962,424,Email,Cancellation,5.62,1,4,2025-12-22,Resolved
+963,43,Live Chat,Billing,20.27,1,3,2025-12-11,Resolved
+964,833,Phone,Cancellation,46.58,0,3,2025-12-14,Resolved
+965,588,Email,Technical,3.62,1,5,2025-12-19,Resolved
+966,794,Phone,Account,10.76,0,4,2025-12-14,Resolved
+967,799,Phone,Account,14.82,1,5,2025-12-24,Resolved
+968,827,Live Chat,Cancellation,28.92,0,2,2025-12-27,Resolved
+969,291,Live Chat,Billing,8.64,1,4,2025-12-03,Resolved
+970,64,Live Chat,Billing,2.55,1,4,2025-12-12,Resolved
+971,289,Email,Account,22.67,1,5,2025-12-11,Resolved
+972,477,Phone,Billing,37.52,1,2,2025-08-10,Resolved
+973,588,Phone,Technical,11.22,1,4,2025-12-03,Resolved
+974,390,Phone,Cancellation,18.27,0,3,2025-08-01,Resolved
+975,782,Live Chat,General Inquiry,7.58,1,4,2025-12-07,Resolved
+976,730,Live Chat,Cancellation,5.23,1,5,2025-12-15,Resolved
+977,433,Live Chat,Technical,34.0,0,1,2025-12-23,Resolved
+978,632,Email,General Inquiry,17.95,1,5,2025-12-12,Resolved
+979,873,Phone,Account,19.89,1,5,2025-12-03,Resolved
+980,571,Live Chat,Billing,54.71,0,2,2025-12-04,Resolved
+981,373,Email,Cancellation,4.24,1,4,2025-11-11,Resolved
+982,527,Live Chat,Account,7.01,1,5,2025-12-02,Resolved
+983,985,Email,Technical,14.27,1,5,2025-12-16,Resolved
+984,370,Email,Cancellation,6.93,1,4,2025-12-29,Resolved
+985,249,Email,Cancellation,26.66,1,3,2025-12-18,Resolved
+986,128,Live Chat,Technical,10.1,1,4,2025-12-24,Resolved
+987,180,Live Chat,Billing,4.52,1,4,2025-12-02,Resolved
+988,209,Live Chat,Account,13.01,1,4,2025-12-27,Resolved
+989,324,Email,Billing,14.44,0,4,2025-10-16,Resolved
+990,469,Live Chat,Cancellation,31.02,1,4,2025-12-07,Resolved
+991,469,Email,Account,18.05,1,4,2025-12-27,Resolved
+992,63,Email,Technical,19.32,1,3,2025-12-29,Resolved
+993,393,Email,Account,16.78,1,3,2025-07-04,Resolved
+994,109,Email,Technical,10.09,1,4,2025-12-03,Resolved
+995,293,Phone,Technical,5.95,1,4,2025-12-30,Resolved
+996,787,Live Chat,Technical,16.26,1,4,2025-12-30,Resolved
+997,711,Email,Cancellation,8.73,1,3,2025-12-03,Resolved
+998,940,Email,General Inquiry,66.01,0,3,2025-06-18,Resolved
+999,957,Phone,Cancellation,46.63,0,2,2025-12-09,Resolved
+1000,318,Email,Technical,22.94,1,4,2025-12-22,Resolved
+1001,350,Live Chat,General Inquiry,17.79,1,4,2025-12-21,Resolved
+1002,216,Phone,Billing,11.16,1,5,2025-12-16,Resolved
+1003,256,Phone,Technical,3.45,1,4,2025-12-24,Resolved
+1004,747,Email,Billing,9.81,1,5,2025-12-17,Resolved
+1005,532,Live Chat,General Inquiry,13.48,1,5,2025-08-10,Resolved
+1006,668,Live Chat,Billing,15.32,1,5,2025-12-08,Resolved
+1007,910,Live Chat,Account,19.48,1,4,2025-08-20,Resolved
+1008,531,Phone,Billing,30.61,0,3,2025-12-16,Resolved
+1009,984,Email,Technical,6.1,1,5,2025-12-07,Resolved
+1010,259,Email,Cancellation,6.15,0,5,2025-12-18,Resolved
+1011,760,Email,General Inquiry,51.98,0,3,2025-12-12,Resolved
+1012,894,Phone,Billing,26.34,0,2,2025-08-09,Resolved
+1013,58,Email,Billing,8.24,1,4,2025-12-06,Resolved
+1014,873,Email,Technical,10.94,1,5,2025-12-03,Resolved
+1015,519,Email,General Inquiry,10.99,1,5,2025-12-27,Resolved
+1016,983,Email,Billing,12.57,1,3,2025-12-07,Resolved
+1017,497,Email,Billing,19.54,1,3,2025-12-09,Resolved
+1018,400,Phone,Account,153.7,0,2,2025-12-08,Resolved
+1019,831,Live Chat,Technical,14.73,0,5,2025-12-30,Resolved
+1020,910,Phone,Billing,23.63,0,3,2025-09-01,Resolved
+1021,280,Email,Account,2.26,1,5,2025-12-02,Resolved
+1022,121,Phone,Cancellation,7.5,0,5,2025-12-03,Resolved
+1023,928,Email,Billing,41.63,0,2,2025-12-24,Resolved
+1024,876,Phone,Cancellation,18.22,1,5,2025-12-16,Resolved
+1025,609,Email,Billing,0.15,1,3,2025-12-05,Resolved
+1026,237,Phone,Cancellation,23.9,1,5,2025-12-03,Resolved
+1027,133,Live Chat,Technical,82.94,0,3,2025-12-21,Resolved
+1028,873,Phone,Technical,1.66,1,3,2025-12-06,Resolved
+1029,881,Live Chat,Billing,55.67,0,4,2025-08-12,Resolved
+1030,46,Phone,General Inquiry,0.76,0,5,2025-12-26,Resolved
+1031,764,Live Chat,Account,31.12,0,3,2025-12-30,Resolved
+1032,730,Live Chat,Cancellation,12.08,0,4,2025-12-29,Resolved
+1033,971,Phone,Technical,1.16,1,3,2025-08-28,Resolved
+1034,963,Phone,Billing,19.03,1,5,2025-12-08,Resolved
+1035,757,Phone,Billing,38.51,0,2,2025-12-19,Resolved
+1036,200,Email,Account,17.53,1,3,2025-12-10,Resolved
+1037,208,Email,Technical,21.86,1,5,2025-12-28,Resolved
+1038,945,Live Chat,Cancellation,8.07,1,3,2025-11-03,Resolved
+1039,552,Phone,Cancellation,1.89,1,4,2025-12-08,Resolved
+1040,621,Live Chat,Technical,24.33,0,4,2025-12-01,Resolved
+1041,242,Phone,Account,70.09,0,3,2025-12-21,Resolved
+1042,477,Email,Technical,37.7,0,3,2025-08-23,Resolved
+1043,689,Phone,Cancellation,1.67,1,4,2025-12-16,Resolved
+1044,899,Phone,Cancellation,2.68,1,4,2025-12-20,Resolved
+1045,70,Phone,Cancellation,5.23,0,4,2025-12-11,Resolved
+1046,698,Live Chat,Billing,2.48,1,3,2025-12-14,Resolved
+1047,39,Phone,Technical,12.73,0,4,2025-06-10,Resolved
+1048,690,Email,General Inquiry,18.05,1,4,2025-08-27,Resolved
+1049,740,Email,Technical,2.91,1,4,2025-12-24,Resolved
+1050,464,Live Chat,Billing,26.5,0,3,2025-12-13,Resolved
+1051,691,Phone,Billing,22.22,0,4,2025-12-13,Resolved
+1052,236,Phone,Billing,7.04,1,3,2025-12-03,Resolved
+1053,627,Email,Cancellation,10.25,1,3,2025-12-10,Resolved
+1054,35,Live Chat,Billing,1.73,1,4,2025-12-30,Resolved
+1055,190,Phone,Account,8.74,1,5,2025-12-16,Resolved
+1056,533,Live Chat,Technical,12.27,0,3,2025-12-05,Resolved
+1057,523,Live Chat,Billing,14.42,1,4,2025-12-01,Resolved
+1058,251,Live Chat,General Inquiry,17.79,1,4,2025-12-06,Resolved
+1059,419,Email,Cancellation,15.55,1,4,2025-12-16,Resolved
+1060,401,Phone,General Inquiry,9.35,1,4,2025-12-27,Resolved
+1061,965,Phone,General Inquiry,16.22,1,5,2025-12-24,Resolved
+1062,594,Live Chat,General Inquiry,33.18,0,3,2025-07-11,Resolved
+1063,961,Live Chat,Cancellation,11.07,0,5,2025-12-20,Resolved
+1064,997,Email,Account,16.74,1,5,2025-12-08,Resolved
+1065,985,Live Chat,Cancellation,10.11,1,5,2025-12-20,Resolved
+1066,6,Email,Account,6.38,1,5,2025-12-16,Resolved
+1067,613,Live Chat,Billing,20.55,1,5,2025-12-02,Resolved
+1068,976,Live Chat,Technical,6.99,1,5,2025-12-23,Resolved
+1069,930,Email,Account,17.92,1,5,2025-12-30,Resolved
+1070,168,Phone,Billing,12.53,0,3,2025-12-18,Resolved
+1071,985,Phone,General Inquiry,8.99,0,5,2025-12-20,Resolved
+1072,488,Live Chat,General Inquiry,8.77,0,5,2025-12-12,Resolved
+1073,943,Live Chat,Account,7.33,0,5,2025-12-25,Resolved
+1074,314,Email,Account,2.35,1,4,2025-12-23,Resolved
+1075,761,Live Chat,General Inquiry,17.87,1,5,2025-12-13,Resolved
+1076,745,Email,Account,15.36,1,4,2025-06-26,Resolved
+1077,914,Phone,Cancellation,28.49,0,3,2025-12-11,Resolved
+1078,478,Email,Account,7.16,1,4,2025-12-03,Resolved
+1079,900,Email,Technical,81.08,0,3,2025-12-03,Resolved
+1080,913,Phone,Cancellation,8.33,1,3,2025-12-09,Resolved
+1081,783,Email,Billing,5.08,1,4,2025-12-01,Resolved
+1082,749,Email,Technical,4.51,1,4,2025-12-08,Resolved
+1083,264,Live Chat,Cancellation,2.15,1,4,2025-12-28,Resolved
+1084,813,Phone,Cancellation,56.41,0,4,2025-12-02,Resolved
+1085,816,Phone,General Inquiry,47.99,0,3,2025-10-22,Resolved
+1086,499,Live Chat,Cancellation,22.21,0,5,2025-07-20,Resolved
+1087,342,Email,Billing,4.97,1,4,2025-12-12,Resolved
+1088,176,Live Chat,General Inquiry,74.53,1,3,2025-12-23,Resolved
+1089,934,Email,Account,8.57,1,5,2025-12-14,Resolved
+1090,182,Live Chat,Billing,9.31,1,4,2025-12-11,Resolved
+1091,31,Email,Account,51.28,0,2,2025-12-30,Resolved
+1092,607,Email,Billing,23.54,1,5,2025-12-17,Resolved
+1093,449,Email,Account,110.07,0,3,2025-12-29,Resolved
+1094,508,Phone,Account,15.62,1,3,2025-11-02,Resolved
+1095,569,Live Chat,Billing,8.19,1,3,2025-09-14,Resolved
+1096,637,Live Chat,General Inquiry,6.61,0,3,2025-06-27,Resolved
+1097,722,Live Chat,Account,1.92,1,3,2025-12-18,Resolved
+1098,58,Email,General Inquiry,9.22,0,4,2025-12-29,Resolved
+1099,977,Live Chat,Account,38.27,1,3,2025-12-08,Resolved
+1100,789,Phone,Account,22.17,1,5,2025-12-14,Resolved
+1101,913,Email,General Inquiry,12.43,1,5,2025-12-26,Resolved
+1102,950,Live Chat,Technical,4.5,1,5,2025-08-08,Resolved
+1103,843,Live Chat,General Inquiry,15.29,0,4,2025-12-23,Resolved
+1104,843,Email,Billing,33.54,1,3,2025-12-11,Resolved
+1105,983,Phone,General Inquiry,18.74,1,5,2025-12-02,Resolved
+1106,482,Live Chat,Cancellation,14.39,1,5,2025-12-21,Resolved
+1107,710,Live Chat,Account,5.49,1,5,2025-08-01,Resolved
+1108,776,Email,Technical,29.0,0,2,2025-12-30,Resolved
+1109,94,Live Chat,Account,0.53,0,5,2025-08-09,Resolved
+1110,151,Email,Account,17.87,1,5,2025-12-04,Resolved
+1111,404,Phone,General Inquiry,159.23,0,3,2025-12-28,Resolved
+1112,783,Email,General Inquiry,2.7,1,4,2025-12-03,Resolved
+1113,757,Live Chat,Account,9.57,1,4,2025-12-28,Resolved
+1114,479,Live Chat,Technical,12.09,1,4,2025-12-16,Resolved
+1115,740,Email,Technical,7.67,1,4,2025-12-25,Resolved
+1116,224,Phone,Technical,34.34,0,3,2025-08-11,Resolved
+1117,566,Email,Billing,19.54,0,4,2025-12-20,Resolved
+1118,543,Live Chat,Billing,14.19,1,5,2025-12-13,Resolved
+1119,297,Email,Cancellation,27.04,0,3,2025-10-16,Resolved
+1120,137,Phone,Technical,12.39,0,4,2025-12-21,Resolved
+1121,278,Email,Account,292.91,0,2,2025-10-14,Resolved
+1122,418,Live Chat,Cancellation,14.17,0,4,2025-12-25,Resolved
+1123,439,Email,Cancellation,14.81,1,4,2025-12-09,Resolved
+1124,290,Phone,Technical,2.2,0,5,2025-07-06,Resolved
+1125,380,Email,Cancellation,7.07,0,5,2025-12-05,Resolved
+1126,244,Phone,Billing,38.37,0,3,2025-09-05,Resolved
+1127,363,Live Chat,Account,3.2,1,4,2025-12-11,Resolved
+1128,521,Live Chat,Billing,1.41,0,3,2025-12-21,Resolved
+1129,4,Email,Account,12.58,1,4,2025-12-01,Resolved
+1130,845,Live Chat,Billing,47.98,0,2,2025-12-22,Resolved
+1131,280,Email,General Inquiry,12.71,1,5,2025-12-02,Resolved
+1132,836,Live Chat,Cancellation,8.7,1,3,2025-12-05,Resolved
+1133,283,Live Chat,Technical,1.9,0,5,2025-12-16,Resolved
+1134,671,Email,Cancellation,19.15,1,4,2025-12-16,Resolved
+1135,175,Phone,Technical,23.6,1,4,2025-12-20,Resolved
+1136,235,Live Chat,Account,2.05,1,5,2025-12-18,Resolved
+1137,545,Email,Billing,37.88,0,3,2025-12-17,Resolved
+1138,189,Email,Account,26.2,0,3,2025-12-26,Resolved
+1139,785,Phone,Billing,37.8,0,3,2025-12-21,Resolved
+1140,775,Live Chat,Billing,21.84,0,3,2025-12-04,Resolved
+1141,796,Email,Account,23.42,1,4,2025-07-19,Resolved
+1142,118,Phone,Account,20.51,1,5,2025-12-29,Resolved
+1143,777,Live Chat,Technical,29.03,0,3,2025-12-09,Resolved
+1144,324,Email,Billing,1.98,0,3,2025-10-25,Resolved
+1145,236,Email,Account,2.72,1,4,2025-12-11,Resolved
+1146,498,Email,General Inquiry,5.84,0,5,2025-12-12,Resolved
+1147,230,Phone,Cancellation,10.7,0,3,2025-12-04,Resolved
+1148,996,Phone,Billing,17.96,1,3,2025-12-09,Resolved
+1149,474,Email,General Inquiry,16.86,1,5,2025-12-06,Resolved
+1150,985,Phone,Account,37.23,0,3,2025-11-27,Resolved
+1151,132,Live Chat,Account,38.42,0,2,2025-12-11,Resolved
+1152,908,Live Chat,Billing,5.09,1,5,2025-12-18,Resolved
+1153,393,Live Chat,Technical,15.46,1,3,2025-07-10,Resolved
+1154,187,Live Chat,Cancellation,5.22,1,4,2025-12-20,Resolved
+1155,416,Phone,Technical,10.09,1,4,2025-12-20,Resolved
+1156,187,Email,Billing,16.81,1,4,2025-12-22,Resolved
+1157,146,Email,Billing,0.4,1,3,2025-12-21,Resolved
+1158,770,Phone,General Inquiry,135.81,0,3,2025-12-13,Resolved
+1159,398,Phone,General Inquiry,21.46,1,4,2025-12-22,Resolved
+1160,333,Live Chat,Billing,6.71,0,5,2025-12-20,Resolved
+1161,223,Email,General Inquiry,83.71,0,2,2025-12-09,Resolved
+1162,872,Live Chat,General Inquiry,8.61,1,5,2025-12-21,Resolved
+1163,598,Email,Technical,13.91,0,3,2025-12-27,Resolved
+1164,128,Phone,Cancellation,7.48,0,3,2025-12-30,Resolved
+1165,48,Phone,Technical,63.56,0,4,2025-12-08,Resolved
+1166,544,Live Chat,Technical,10.97,0,5,2025-12-02,Resolved
+1167,548,Live Chat,Cancellation,14.15,1,5,2025-12-10,Resolved
+1168,254,Email,Technical,40.6,0,3,2025-12-29,Resolved
+1169,430,Live Chat,Technical,21.87,1,5,2025-12-14,Resolved
+1170,109,Live Chat,Technical,11.54,1,5,2025-12-22,Resolved
+1171,529,Email,Billing,36.98,0,2,2025-12-21,Resolved
+1172,612,Live Chat,General Inquiry,154.24,0,4,2025-12-03,Resolved
+1173,331,Email,Cancellation,16.73,1,5,2025-12-06,Resolved
+1174,522,Phone,General Inquiry,13.69,1,5,2025-08-26,Resolved
+1175,539,Email,Account,14.45,1,5,2025-12-15,Resolved
+1176,336,Email,Billing,45.17,0,3,2025-12-13,Resolved
+1177,337,Phone,Technical,6.69,1,3,2025-12-03,Resolved
+1178,36,Live Chat,Technical,9.22,1,5,2025-12-11,Resolved
+1179,391,Phone,General Inquiry,2.62,1,3,2025-12-13,Resolved
+1180,565,Phone,Technical,3.73,0,5,2025-12-28,Resolved
+1181,443,Phone,Cancellation,7.26,1,4,2025-12-01,Resolved
+1182,424,Email,Billing,11.52,0,3,2025-12-06,Resolved
+1183,418,Email,General Inquiry,71.46,0,4,2025-12-20,Resolved
+1184,538,Email,Cancellation,20.82,1,4,2025-12-23,Resolved
+1185,515,Email,Account,4.89,1,5,2025-09-11,Resolved
+1186,311,Live Chat,Technical,5.88,1,4,2025-12-02,Resolved
+1187,307,Phone,Technical,48.17,0,3,2025-12-18,Resolved
+1188,173,Email,Technical,37.59,0,2,2025-12-24,Resolved
+1189,605,Phone,Account,12.53,0,4,2025-12-07,Resolved
+1190,719,Phone,General Inquiry,7.83,1,4,2025-12-12,Resolved
+1191,778,Email,Technical,37.52,0,4,2025-12-03,Resolved
+1192,828,Live Chat,Cancellation,4.51,1,4,2025-12-14,Resolved
+1193,396,Live Chat,Account,18.03,1,3,2025-12-14,Resolved
+1194,968,Live Chat,Cancellation,118.23,0,4,2025-12-26,Resolved
+1195,183,Live Chat,Cancellation,14.96,1,5,2025-07-21,Resolved
+1196,88,Phone,Billing,5.61,1,4,2025-12-20,Resolved
+1197,123,Live Chat,Billing,18.36,1,3,2025-12-24,Resolved
+1198,656,Phone,General Inquiry,7.61,0,4,2025-12-07,Resolved
+1199,890,Email,Billing,3.02,1,5,2025-12-20,Resolved
+1200,746,Email,Account,24.56,0,3,2025-09-11,Resolved
+1201,533,Live Chat,Cancellation,37.26,0,2,2025-12-02,Resolved
+1202,946,Phone,Account,8.93,0,5,2025-12-02,Resolved
+1203,657,Live Chat,Billing,8.35,1,5,2025-12-16,Resolved
+1204,235,Email,Billing,4.66,1,4,2025-12-22,Resolved
+1205,98,Phone,Cancellation,10.49,0,4,2025-12-26,Resolved
+1206,657,Email,General Inquiry,6.94,1,4,2025-12-12,Resolved
+1207,443,Email,Technical,4.43,1,4,2025-12-12,Resolved
+1208,650,Email,Account,80.82,0,4,2025-12-12,Resolved
+1209,546,Email,General Inquiry,19.42,1,4,2025-12-07,Resolved
+1210,538,Phone,General Inquiry,21.59,1,3,2025-12-16,Resolved
+1211,249,Email,Account,29.47,0,3,2025-12-10,Resolved
+1212,257,Email,Cancellation,26.34,1,3,2025-12-11,Resolved
+1213,470,Live Chat,General Inquiry,8.06,0,4,2025-12-07,Resolved
+1214,760,Email,Cancellation,16.0,1,3,2025-12-08,Resolved
+1215,131,Phone,Account,9.31,1,3,2025-12-29,Resolved
+1216,660,Live Chat,Cancellation,18.89,1,5,2025-12-12,Resolved
+1217,845,Live Chat,Technical,17.14,0,4,2025-12-01,Resolved
+1218,412,Email,General Inquiry,8.31,0,5,2025-12-14,Resolved
+1219,247,Email,Billing,3.22,1,4,2025-12-15,Resolved
+1220,541,Live Chat,Technical,14.1,0,5,2025-12-12,Resolved
+1221,324,Phone,Technical,9.93,1,4,2025-10-16,Resolved
+1222,613,Phone,Technical,1.84,0,4,2025-12-18,Resolved
+1223,141,Phone,Account,20.24,1,5,2025-12-01,Resolved
+1224,279,Phone,Cancellation,31.99,0,4,2025-12-28,Resolved
+1225,421,Phone,General Inquiry,152.68,1,2,2025-12-06,Resolved
+1226,986,Email,Account,8.24,0,4,2025-12-26,Resolved
+1227,145,Email,Cancellation,7.11,0,5,2025-12-24,Resolved
+1228,419,Email,Account,4.02,1,5,2025-12-12,Resolved
+1229,642,Email,Billing,15.01,1,5,2025-12-11,Resolved
+1230,986,Live Chat,Cancellation,14.91,1,4,2025-12-03,Resolved
+1231,794,Live Chat,Billing,5.41,1,5,2025-12-22,Resolved
+1232,165,Phone,Account,10.23,1,4,2025-12-30,Resolved
+1233,654,Email,General Inquiry,1.68,1,5,2025-12-23,Resolved
+1234,307,Email,Cancellation,30.76,0,4,2025-12-14,Resolved
+1235,154,Live Chat,Account,5.64,1,3,2025-12-20,Resolved
+1236,421,Phone,Technical,11.77,0,5,2025-12-23,Resolved
+1237,633,Live Chat,General Inquiry,2.93,1,5,2025-12-03,Resolved
+1238,265,Phone,General Inquiry,6.8,1,4,2025-12-14,Resolved
+1239,990,Live Chat,Technical,9.21,1,4,2025-12-10,Resolved
+1240,731,Email,Billing,12.05,1,3,2025-12-08,Resolved
+1241,255,Live Chat,Account,19.68,1,5,2025-12-18,Resolved
+1242,421,Phone,Cancellation,51.37,0,3,2025-12-08,Resolved
+1243,403,Phone,General Inquiry,25.35,0,2,2025-12-02,Resolved
+1244,502,Phone,General Inquiry,31.89,0,3,2025-12-09,Resolved
+1245,588,Email,Technical,51.73,0,3,2025-12-22,Resolved
+1246,662,Phone,Technical,21.54,1,4,2025-12-07,Resolved
+1247,469,Live Chat,General Inquiry,11.74,1,4,2025-12-23,Resolved
+1248,227,Live Chat,Technical,33.42,0,2,2025-12-28,Resolved
+1249,78,Live Chat,Account,35.62,0,4,2025-12-17,Resolved
+1250,974,Phone,Technical,23.3,1,4,2025-12-15,Resolved
+1251,572,Live Chat,Technical,2.84,0,3,2025-12-16,Resolved
+1252,557,Live Chat,Account,5.25,0,2,2025-11-28,Resolved
+1253,453,Email,Technical,9.25,1,5,2025-12-22,Resolved
+1254,767,Phone,Account,26.57,0,3,2025-12-03,Resolved
+1255,167,Live Chat,Technical,11.93,1,4,2025-12-22,Resolved
+1256,425,Phone,Billing,37.97,0,3,2025-09-10,Resolved
+1257,335,Email,Cancellation,45.39,0,4,2025-12-23,Resolved
+1258,939,Phone,General Inquiry,40.41,0,3,2025-12-27,Resolved
+1259,543,Phone,Account,40.67,0,3,2025-12-29,Resolved
+1260,797,Phone,Technical,4.32,1,4,2025-12-23,Resolved
+1261,226,Email,Cancellation,19.74,1,5,2025-12-05,Resolved
+1262,161,Email,Account,6.64,1,5,2025-12-17,Resolved
+1263,831,Phone,Account,2.34,1,4,2025-12-10,Resolved
+1264,98,Live Chat,Account,9.14,0,5,2025-12-02,Resolved
+1265,753,Phone,Cancellation,45.82,0,3,2025-12-29,Resolved
+1266,692,Live Chat,Billing,19.31,1,4,2025-12-27,Resolved
+1267,61,Live Chat,Billing,91.63,0,4,2025-12-03,Resolved
+1268,475,Email,Billing,14.54,1,5,2025-12-13,Resolved
+1269,447,Email,Billing,140.87,0,4,2025-12-12,Resolved
+1270,825,Phone,General Inquiry,14.55,1,4,2025-12-20,Resolved
+1271,304,Phone,Cancellation,12.46,1,5,2025-11-24,Resolved
+1272,468,Live Chat,Cancellation,3.39,1,4,2025-12-11,Resolved
+1273,583,Phone,Cancellation,36.99,0,3,2025-12-23,Resolved
+1274,134,Live Chat,Billing,7.37,1,2,2025-12-11,Resolved
+1275,102,Live Chat,Technical,6.38,1,5,2025-12-06,Resolved
+1276,837,Phone,Cancellation,43.87,0,2,2025-12-23,Resolved
+1277,980,Phone,Account,38.79,0,3,2025-07-07,Resolved
+1278,52,Email,Account,37.79,1,2,2025-07-05,Resolved
+1279,1000,Live Chat,Cancellation,8.48,1,5,2025-12-08,Resolved
+1280,860,Live Chat,Billing,11.58,1,4,2025-12-28,Resolved
+1281,440,Live Chat,Cancellation,11.47,1,5,2025-09-14,Resolved
+1282,930,Email,Cancellation,26.64,0,2,2025-12-06,Resolved
+1283,921,Email,Account,57.6,1,4,2025-12-16,Resolved
+1284,666,Live Chat,Account,17.6,1,3,2025-12-24,Resolved
+1285,887,Phone,Billing,87.79,0,3,2025-12-18,Resolved
+1286,949,Phone,Technical,29.88,0,2,2025-12-13,Resolved
+1287,474,Phone,Technical,9.63,0,4,2025-12-12,Resolved
+1288,71,Phone,General Inquiry,27.9,0,2,2025-12-12,Resolved
+1289,752,Phone,Billing,67.08,0,2,2025-09-08,Resolved
+1290,827,Email,Technical,89.86,0,2,2025-12-12,Resolved
+1291,382,Live Chat,Billing,39.92,0,2,2025-12-09,Resolved
+1292,630,Phone,Technical,12.5,1,4,2025-12-22,Resolved
+1293,453,Phone,Billing,9.81,1,5,2025-12-11,Resolved
+1294,389,Phone,Technical,21.67,0,5,2025-12-13,Resolved
+1295,189,Live Chat,Cancellation,64.97,0,4,2025-12-15,Resolved
+1296,930,Email,Cancellation,18.8,1,3,2025-12-30,Resolved
+1297,290,Email,Technical,19.19,1,4,2025-07-02,Resolved
+1298,512,Email,Cancellation,12.83,1,5,2025-11-02,Resolved
+1299,72,Live Chat,Cancellation,8.78,1,5,2025-07-29,Resolved
+1300,73,Email,General Inquiry,10.36,1,4,2025-12-06,Resolved
+1301,426,Email,General Inquiry,13.95,1,5,2025-12-04,Resolved
+1302,332,Live Chat,Technical,67.9,0,2,2025-12-17,Resolved
+1303,384,Email,Account,9.59,1,4,2025-08-29,Resolved
+1304,128,Phone,Cancellation,12.84,1,5,2025-12-16,Resolved
+1305,765,Phone,Technical,5.13,1,4,2025-10-21,Resolved
+1306,523,Phone,Account,24.94,0,2,2025-12-09,Resolved
+1307,156,Phone,Account,47.78,1,2,2025-12-12,Resolved
+1308,65,Phone,Technical,61.84,0,2,2025-12-17,Resolved
+1309,756,Phone,Billing,14.93,1,3,2025-12-10,Resolved
+1310,811,Live Chat,Billing,21.64,1,5,2025-09-24,Resolved
+1311,339,Phone,Cancellation,10.45,1,4,2025-12-10,Resolved
+1312,846,Phone,General Inquiry,20.66,1,5,2025-12-18,Resolved
+1313,171,Live Chat,Cancellation,16.68,1,5,2025-12-05,Resolved
+1314,86,Email,Technical,12.91,1,4,2025-12-02,Resolved
+1315,8,Live Chat,Billing,13.98,1,2,2025-12-07,Resolved
+1316,615,Email,Cancellation,19.14,1,4,2025-12-04,Resolved
+1317,266,Email,Billing,9.08,1,3,2025-12-23,Resolved
+1318,190,Email,Account,9.56,1,4,2025-12-18,Resolved
+1319,502,Phone,General Inquiry,67.18,1,4,2025-12-23,Resolved
+1320,897,Live Chat,Billing,183.19,0,3,2025-08-24,Resolved
+1321,349,Phone,Account,3.65,1,5,2025-12-08,Resolved
+1322,690,Phone,General Inquiry,3.46,1,4,2025-08-07,Resolved
+1323,705,Phone,Technical,4.68,1,5,2025-12-30,Resolved
+1324,152,Live Chat,General Inquiry,10.99,1,5,2025-12-08,Resolved
+1325,471,Live Chat,General Inquiry,29.84,0,3,2025-11-17,Resolved
+1326,50,Live Chat,Account,22.0,1,5,2025-12-25,Resolved
+1327,597,Phone,Technical,14.47,1,5,2025-12-14,Resolved
+1328,330,Live Chat,Cancellation,20.68,1,4,2025-12-23,Resolved
+1329,185,Email,Cancellation,6.1,1,4,2025-12-02,Resolved
+1330,35,Live Chat,Account,9.54,1,4,2025-12-26,Resolved
+1331,9,Live Chat,Billing,11.94,1,2,2025-10-20,Resolved
+1332,886,Phone,Cancellation,2.5,1,4,2025-12-08,Resolved
+1333,953,Phone,Technical,3.81,0,4,2025-12-22,Resolved
+1334,618,Email,Billing,3.97,0,3,2025-12-09,Resolved
+1335,156,Phone,Billing,26.16,0,3,2025-12-10,Resolved
+1336,115,Email,Account,15.57,1,3,2025-08-09,Resolved
+1337,140,Phone,Billing,22.44,1,4,2025-12-13,Resolved
+1338,103,Phone,Technical,1.94,1,5,2025-10-12,Resolved
+1339,22,Phone,Technical,2.76,0,4,2025-12-28,Resolved
+1340,21,Live Chat,Account,23.65,1,4,2025-12-08,Resolved
+1341,919,Live Chat,Cancellation,0.76,1,3,2025-12-05,Resolved
+1342,783,Phone,Account,41.46,0,4,2025-12-02,Resolved
+1343,498,Phone,Account,1.97,0,4,2025-12-28,Resolved
+1344,555,Email,Billing,28.31,0,3,2025-12-25,Resolved
+1345,330,Phone,Billing,5.01,1,4,2025-12-06,Resolved
+1346,390,Live Chat,General Inquiry,34.78,0,2,2025-08-09,Resolved
+1347,726,Email,Cancellation,301.32,0,2,2025-12-12,Resolved
+1348,75,Phone,Billing,1.25,0,5,2025-12-20,Resolved
+1349,318,Phone,Account,24.42,0,3,2025-12-24,Resolved
+1350,643,Email,Billing,2.0,1,3,2025-12-12,Resolved
+1351,489,Email,Billing,18.67,1,4,2025-12-24,Resolved
+1352,399,Live Chat,Technical,9.91,0,5,2025-12-26,Resolved
+1353,157,Phone,Cancellation,13.87,1,5,2025-12-15,Resolved
+1354,540,Phone,Cancellation,4.9,1,4,2025-12-25,Resolved
+1355,740,Email,Cancellation,26.59,1,2,2025-12-25,Resolved
+1356,337,Email,Billing,2.86,1,3,2025-12-07,Resolved
+1357,94,Email,Billing,42.17,0,2,2025-08-06,Resolved
+1358,283,Email,Account,8.09,1,5,2025-12-14,Resolved
+1359,22,Live Chat,General Inquiry,3.0,1,4,2025-12-26,Resolved
+1360,141,Phone,Cancellation,60.04,1,2,2025-12-26,Resolved
+1361,868,Live Chat,Cancellation,11.39,0,4,2025-12-19,Resolved
+1362,945,Phone,Billing,82.08,0,2,2025-11-10,Resolved
+1363,342,Live Chat,General Inquiry,41.32,0,3,2025-12-17,Resolved
+1364,334,Email,General Inquiry,5.48,1,3,2025-12-26,Resolved
+1365,581,Live Chat,Account,11.19,1,5,2025-12-04,Resolved
+1366,800,Phone,Technical,13.75,0,4,2025-12-20,Resolved
+1367,19,Email,Cancellation,56.05,0,5,2025-11-08,Resolved
+1368,96,Live Chat,Cancellation,18.87,1,3,2025-12-18,Resolved
+1369,737,Phone,General Inquiry,14.53,0,5,2025-12-16,Resolved
+1370,501,Email,Billing,9.98,1,5,2025-12-27,Resolved
+1371,455,Live Chat,Account,11.58,1,4,2025-08-20,Resolved
+1372,404,Phone,Cancellation,44.91,0,3,2025-12-29,Resolved
+1373,266,Phone,Technical,12.23,1,4,2025-12-08,Resolved
+1374,705,Phone,General Inquiry,8.21,1,4,2025-12-04,Resolved
+1375,153,Email,Billing,6.93,1,4,2025-12-20,Resolved
+1376,266,Email,Billing,7.0,1,4,2025-12-04,Resolved
+1377,604,Live Chat,Cancellation,3.0,0,3,2025-11-17,Resolved
+1378,592,Phone,Billing,5.75,1,5,2025-11-13,Resolved
+1379,745,Live Chat,Account,54.51,0,3,2025-06-29,Resolved
+1380,493,Email,Technical,9.91,1,4,2025-12-11,Resolved
+1381,554,Phone,Cancellation,24.64,0,2,2025-12-09,Resolved
+1382,987,Phone,Billing,1.02,1,4,2025-12-28,Resolved
+1383,980,Email,Technical,21.51,1,4,2025-06-23,Resolved
+1384,250,Live Chat,General Inquiry,10.37,0,4,2025-10-20,Resolved
+1385,652,Email,Technical,7.53,1,4,2025-12-28,Resolved
+1386,757,Phone,Account,14.6,1,5,2025-12-04,Resolved
+1387,336,Live Chat,General Inquiry,7.42,0,4,2025-12-15,Resolved
+1388,492,Live Chat,Cancellation,1.46,1,5,2025-12-12,Resolved
+1389,952,Email,Cancellation,30.64,0,3,2025-10-06,Resolved
+1390,986,Phone,General Inquiry,15.53,1,4,2025-12-12,Resolved
+1391,8,Phone,Cancellation,8.9,0,4,2025-12-17,Resolved
+1392,166,Live Chat,General Inquiry,4.64,0,5,2025-12-19,Resolved
+1393,989,Email,Account,2.8,1,5,2025-11-03,Resolved
+1394,851,Phone,General Inquiry,15.24,1,4,2025-12-23,Resolved
+1395,951,Live Chat,Cancellation,61.16,0,3,2025-12-29,Resolved
+1396,709,Live Chat,Technical,14.93,1,4,2025-06-22,Resolved
+1397,124,Live Chat,Account,3.06,1,4,2025-12-08,Resolved
+1398,315,Live Chat,Technical,15.26,1,4,2025-10-18,Resolved
+1399,801,Live Chat,Technical,11.55,1,4,2025-11-10,Resolved
+1400,641,Phone,Technical,28.91,0,4,2025-12-08,Resolved
+1401,692,Live Chat,Account,22.35,1,5,2025-12-02,Resolved
+1402,600,Phone,Technical,0.62,1,5,2025-12-16,Resolved
+1403,458,Live Chat,Cancellation,21.02,1,4,2025-12-27,Resolved
+1404,56,Live Chat,Technical,4.47,1,5,2025-12-25,Resolved
+1405,606,Email,Account,2.94,1,3,2025-12-15,Resolved
+1406,97,Live Chat,Billing,10.09,1,4,2025-12-13,Resolved
+1407,389,Live Chat,Technical,18.37,1,3,2025-12-08,Resolved
+1408,763,Live Chat,Technical,2.36,1,4,2025-12-07,Resolved
+1409,365,Live Chat,General Inquiry,24.65,0,3,2025-12-08,Resolved
+1410,729,Email,Account,26.14,0,2,2025-12-05,Resolved
+1411,956,Email,Billing,12.77,0,3,2025-12-30,Resolved
+1412,678,Email,Technical,5.12,1,4,2025-12-15,Resolved
+1413,609,Phone,Cancellation,4.58,0,5,2025-12-06,Resolved
+1414,986,Phone,Billing,33.99,0,2,2025-12-05,Resolved
+1415,528,Phone,Billing,2.69,1,4,2025-12-05,Resolved
+1416,755,Live Chat,Technical,35.32,0,3,2025-12-30,Resolved
+1417,256,Live Chat,Technical,10.33,1,5,2025-12-17,Resolved
+1418,421,Email,Account,11.07,1,5,2025-12-12,Resolved
+1419,452,Live Chat,Billing,2.21,1,2,2025-12-23,Resolved
+1420,901,Phone,Cancellation,10.52,0,5,2025-12-18,Resolved
+1421,15,Live Chat,Technical,22.5,1,4,2025-12-28,Resolved
+1422,857,Phone,Cancellation,3.2,1,4,2025-12-25,Resolved
+1423,195,Phone,Account,20.06,0,4,2025-12-30,Resolved
+1424,46,Email,Technical,13.32,1,5,2025-12-01,Resolved
+1425,293,Email,Account,6.4,1,5,2025-12-05,Resolved
+1426,231,Live Chat,Billing,28.64,0,3,2025-07-07,Resolved
+1427,269,Email,Cancellation,1.35,1,4,2025-12-30,Resolved
+1428,904,Email,Technical,17.23,0,4,2025-12-20,Resolved
+1429,463,Email,Technical,61.52,0,2,2025-12-17,Resolved
+1430,898,Live Chat,Billing,51.42,0,4,2025-07-06,Resolved
+1431,883,Phone,Technical,17.99,1,5,2025-12-11,Resolved
+1432,724,Phone,Technical,9.01,1,3,2025-12-01,Resolved
+1433,918,Phone,Technical,6.45,1,3,2025-07-09,Resolved
+1434,9,Phone,General Inquiry,9.0,1,4,2025-09-29,Resolved
+1435,177,Phone,Technical,20.98,1,5,2025-12-06,Resolved
+1436,452,Phone,Billing,5.43,1,3,2025-12-28,Resolved
+1437,678,Email,Account,25.98,0,4,2025-12-14,Resolved
+1438,987,Email,Technical,102.84,0,3,2025-12-14,Resolved
+1439,884,Live Chat,Account,11.45,1,4,2025-12-27,Resolved
+1440,807,Phone,Cancellation,3.18,1,4,2025-12-26,Resolved
+1441,603,Live Chat,Billing,3.17,0,5,2025-12-14,Resolved
+1442,111,Live Chat,Account,26.48,0,2,2025-12-09,Resolved
+1443,170,Live Chat,Billing,11.48,1,3,2025-10-31,Resolved
+1444,90,Phone,Billing,29.28,0,3,2025-12-02,Resolved
+1445,62,Live Chat,Billing,7.14,0,4,2025-12-28,Resolved
+1446,497,Email,Billing,27.96,0,2,2025-12-27,Resolved
+1447,757,Phone,Technical,10.4,1,5,2025-12-13,Resolved
+1448,467,Live Chat,General Inquiry,5.86,0,5,2025-07-19,Resolved
+1449,962,Email,General Inquiry,8.16,0,5,2025-12-08,Resolved
+1450,288,Email,Billing,3.68,1,3,2025-12-03,Resolved
+1451,591,Email,General Inquiry,89.06,0,3,2025-12-25,Resolved
+1452,369,Phone,Cancellation,11.06,1,5,2025-12-20,Resolved
+1453,453,Phone,Account,23.21,0,3,2025-12-05,Resolved
+1454,828,Phone,Cancellation,7.12,0,5,2025-12-29,Resolved
+1455,999,Email,Account,4.25,1,5,2025-12-06,Resolved
+1456,222,Phone,Technical,9.64,1,4,2025-12-02,Resolved
+1457,313,Live Chat,Account,36.64,0,3,2025-12-28,Resolved
+1458,454,Email,Cancellation,7.24,1,5,2025-12-26,Resolved
+1459,440,Live Chat,Cancellation,5.1,1,5,2025-09-21,Resolved
+1460,134,Email,Billing,14.23,1,5,2025-12-16,Resolved
+1461,42,Email,General Inquiry,20.07,1,3,2025-12-01,Resolved
+1462,881,Email,Technical,62.98,0,3,2025-08-21,Resolved
+1463,300,Email,General Inquiry,17.35,1,5,2025-12-11,Resolved
+1464,584,Phone,Technical,23.2,1,4,2025-12-23,Resolved
+1465,380,Phone,Billing,25.01,0,4,2025-12-21,Resolved
+1466,377,Phone,General Inquiry,3.85,1,5,2025-12-25,Resolved
+1467,902,Email,Account,4.65,1,4,2025-09-29,Resolved
+1468,846,Phone,Technical,4.12,1,4,2025-12-27,Resolved
+1469,226,Live Chat,Billing,3.22,0,3,2025-12-04,Resolved
+1470,414,Email,Billing,26.99,0,2,2025-12-28,Resolved
+1471,761,Live Chat,Billing,16.28,1,4,2025-12-15,Resolved
+1472,688,Email,General Inquiry,13.19,1,5,2025-12-15,Resolved
+1473,558,Phone,Billing,0.91,1,3,2025-10-28,Resolved
+1474,457,Phone,Billing,95.15,0,1,2025-07-01,Resolved
+1475,811,Live Chat,General Inquiry,4.98,1,3,2025-10-05,Resolved
+1476,679,Phone,General Inquiry,94.8,0,2,2025-12-27,Resolved
+1477,345,Phone,Technical,2.86,1,4,2025-12-27,Resolved
+1478,739,Live Chat,Cancellation,5.41,1,4,2025-12-09,Resolved
+1479,652,Email,Account,1.35,1,3,2025-12-12,Resolved
+1480,60,Email,Account,17.5,0,3,2025-12-18,Resolved
+1481,160,Phone,Technical,4.05,1,4,2025-12-18,Resolved
+1482,178,Email,Cancellation,4.17,1,3,2025-10-02,Resolved
+1483,395,Email,General Inquiry,3.09,1,4,2025-12-30,Resolved
+1484,51,Phone,Cancellation,26.51,0,2,2025-09-11,Resolved
+1485,772,Email,General Inquiry,24.82,0,3,2025-12-20,Resolved
+1486,159,Phone,Billing,74.59,0,2,2025-12-23,Resolved
+1487,463,Phone,Cancellation,6.14,1,4,2025-12-19,Resolved
+1488,548,Phone,General Inquiry,15.16,1,4,2025-12-12,Resolved
+1489,507,Phone,Account,3.36,1,5,2025-12-22,Resolved
+1490,491,Email,General Inquiry,8.71,1,4,2025-12-20,Resolved
+1491,819,Phone,Technical,7.25,0,5,2025-09-29,Resolved
+1492,201,Email,General Inquiry,19.38,0,3,2025-12-11,Resolved
+1493,343,Phone,General Inquiry,33.68,0,3,2025-12-29,Resolved
+1494,937,Live Chat,Cancellation,32.82,0,2,2025-12-03,Resolved
+1495,945,Live Chat,Cancellation,5.24,1,3,2025-11-05,Resolved
+1496,199,Email,Account,33.06,0,3,2025-12-23,Resolved
+1497,31,Email,Technical,11.66,0,5,2025-12-08,Resolved
+1498,79,Live Chat,Account,8.81,0,4,2025-12-02,Resolved
+1499,334,Live Chat,General Inquiry,6.0,1,4,2025-12-29,Resolved
+1500,16,Email,Billing,6.96,1,3,2025-12-24,Resolved
+1501,383,Live Chat,Technical,69.57,0,2,2025-12-26,Resolved
+1502,48,Email,Account,16.57,1,4,2025-12-28,Resolved
+1503,585,Phone,Technical,14.51,1,4,2025-12-08,Resolved
+1504,431,Email,Cancellation,9.37,1,4,2025-12-25,Resolved
+1505,198,Email,Technical,140.61,0,3,2025-12-19,Resolved
+1506,694,Live Chat,Cancellation,44.93,0,2,2025-12-06,Resolved
+1507,38,Phone,Billing,5.92,1,3,2025-12-12,Resolved
+1508,13,Email,Technical,9.27,1,5,2025-12-10,Resolved
+1509,770,Live Chat,Cancellation,9.83,1,3,2025-12-28,Resolved
+1510,574,Email,Account,14.1,1,4,2025-12-01,Resolved
+1511,301,Email,Cancellation,6.04,1,5,2025-12-03,Resolved
+1512,331,Live Chat,Cancellation,18.89,0,4,2025-12-09,Resolved
+1513,405,Phone,Technical,52.04,0,3,2025-12-11,Resolved
+1514,396,Email,Account,3.28,1,3,2025-12-18,Resolved
+1515,460,Live Chat,General Inquiry,3.94,1,5,2025-12-05,Resolved
+1516,624,Email,General Inquiry,7.51,1,5,2025-09-09,Resolved
+1517,69,Phone,Billing,7.87,0,4,2025-12-28,Resolved
+1518,480,Email,Cancellation,89.88,0,4,2025-12-02,Resolved
+1519,954,Phone,Account,33.17,0,3,2025-12-23,Resolved
+1520,673,Live Chat,Billing,31.32,0,2,2025-12-07,Resolved
+1521,601,Live Chat,Cancellation,9.35,1,5,2025-12-06,Resolved
+1522,666,Phone,Billing,9.15,1,5,2025-12-14,Resolved
+1523,325,Phone,Technical,2.85,1,4,2025-12-05,Resolved
+1524,492,Live Chat,Cancellation,26.62,0,3,2025-12-06,Resolved
+1525,43,Live Chat,General Inquiry,19.91,1,5,2025-12-15,Resolved
+1526,352,Live Chat,Account,44.08,0,3,2025-09-26,Resolved
+1527,985,Phone,General Inquiry,9.87,1,5,2025-12-08,Resolved
+1528,350,Phone,General Inquiry,10.57,1,5,2025-12-03,Resolved
+1529,91,Live Chat,Account,14.44,0,4,2025-09-13,Resolved
+1530,734,Email,Billing,29.72,0,3,2025-11-12,Resolved
+1531,891,Live Chat,Cancellation,2.8,1,4,2025-12-25,Resolved
+1532,669,Live Chat,Billing,25.43,1,1,2025-12-11,Resolved
+1533,723,Phone,General Inquiry,11.94,1,4,2025-12-11,Resolved
+1534,50,Live Chat,Technical,4.23,1,4,2025-12-25,Resolved
+1535,296,Phone,Cancellation,1.51,1,5,2025-12-16,Resolved
+1536,451,Live Chat,Cancellation,10.63,1,5,2025-12-26,Resolved
+1537,8,Phone,Account,51.82,0,3,2025-12-20,Resolved
+1538,851,Email,General Inquiry,65.02,0,3,2025-12-02,Resolved
+1539,123,Live Chat,Cancellation,17.38,1,5,2025-12-29,Resolved
+1540,577,Live Chat,General Inquiry,86.66,0,3,2025-12-04,Resolved
+1541,246,Email,Billing,11.67,1,4,2025-12-10,Resolved
+1542,910,Live Chat,Account,31.6,0,3,2025-08-24,Resolved
+1543,109,Phone,General Inquiry,7.76,1,3,2025-12-22,Resolved
+1544,608,Live Chat,General Inquiry,7.28,1,4,2025-12-02,Resolved
+1545,771,Email,Account,6.19,1,3,2025-12-03,Resolved
+1546,699,Email,Billing,1.55,1,5,2025-12-15,Resolved
+1547,479,Email,Technical,44.13,0,4,2025-12-29,Resolved
+1548,284,Live Chat,Account,6.41,1,3,2025-12-04,Resolved
+1549,697,Live Chat,Cancellation,5.47,1,5,2025-06-23,Resolved
+1550,922,Live Chat,General Inquiry,3.74,1,4,2025-12-26,Resolved
+1551,972,Phone,Billing,9.93,0,5,2025-12-11,Resolved
+1552,95,Live Chat,Technical,71.06,1,3,2025-12-25,Resolved
+1553,684,Email,Technical,98.87,0,4,2025-12-17,Resolved
+1554,700,Live Chat,General Inquiry,2.31,0,4,2025-12-15,Resolved
+1555,270,Phone,Billing,8.55,1,3,2025-12-03,Resolved
+1556,790,Live Chat,Technical,4.33,1,4,2025-12-21,Resolved
+1557,162,Live Chat,Technical,32.73,0,3,2025-12-30,Resolved
+1558,617,Phone,Billing,16.23,0,4,2025-12-18,Resolved
+1559,427,Email,Cancellation,6.45,1,5,2025-12-03,Resolved
+1560,847,Email,Account,13.1,0,4,2025-12-07,Resolved
+1561,170,Live Chat,Account,7.56,1,4,2025-11-05,Resolved
+1562,821,Phone,General Inquiry,61.21,0,2,2025-12-29,Resolved
+1563,739,Email,Account,21.05,1,4,2025-12-08,Resolved
+1564,797,Live Chat,Technical,23.8,1,4,2025-12-09,Resolved
+1565,627,Phone,Technical,0.85,1,3,2025-12-14,Resolved
+1566,801,Email,General Inquiry,11.4,0,4,2025-12-07,Resolved
+1567,91,Live Chat,Account,97.83,0,1,2025-09-11,Resolved
+1568,905,Phone,Billing,45.88,0,2,2025-12-05,Resolved
+1569,300,Live Chat,Cancellation,1.92,0,5,2025-12-26,Resolved
+1570,445,Live Chat,Cancellation,8.9,1,3,2025-12-13,Resolved
+1571,495,Live Chat,Technical,3.66,1,5,2025-12-17,Resolved
+1572,600,Live Chat,Account,67.43,0,5,2025-12-08,Resolved
+1573,846,Live Chat,Account,15.55,1,5,2025-12-06,Resolved
+1574,949,Live Chat,Billing,5.65,0,4,2025-12-13,Resolved
+1575,435,Phone,Billing,12.61,0,4,2025-07-14,Resolved
+1576,45,Live Chat,Cancellation,0.9,0,3,2025-12-19,Resolved
+1577,639,Live Chat,Cancellation,4.12,1,3,2025-12-29,Resolved
+1578,101,Email,Cancellation,12.63,1,4,2025-12-22,Resolved
+1579,260,Email,Technical,28.38,0,3,2025-12-24,Resolved
+1580,87,Phone,Account,1.75,0,5,2025-12-29,Resolved
+1581,151,Email,General Inquiry,8.32,1,4,2025-12-08,Resolved
+1582,697,Phone,Technical,33.44,0,3,2025-07-04,Resolved
+1583,83,Email,Cancellation,2.85,1,4,2025-09-08,Resolved
+1584,750,Live Chat,Billing,15.32,1,4,2025-12-24,Resolved
+1585,285,Live Chat,Billing,13.01,1,4,2025-12-13,Resolved
+1586,597,Email,General Inquiry,67.65,1,2,2025-12-26,Resolved
+1587,475,Live Chat,Billing,9.68,0,4,2025-12-10,Resolved
+1588,687,Email,Cancellation,10.26,0,4,2025-12-08,Resolved
+1589,200,Live Chat,Account,28.64,0,3,2025-12-21,Resolved
+1590,970,Live Chat,General Inquiry,3.23,0,5,2025-12-24,Resolved
+1591,563,Live Chat,Account,9.77,1,5,2025-08-07,Resolved
+1592,14,Phone,Cancellation,7.72,0,5,2025-12-24,Resolved
+1593,429,Email,General Inquiry,10.6,1,3,2025-12-25,Resolved
+1594,645,Live Chat,General Inquiry,28.46,0,3,2025-12-20,Resolved
+1595,816,Email,Cancellation,21.2,1,4,2025-10-11,Resolved
+1596,296,Phone,Billing,5.76,1,4,2025-12-17,Resolved
+1597,800,Email,Billing,13.97,1,3,2025-12-23,Resolved
+1598,275,Live Chat,Account,54.08,0,4,2025-07-20,Resolved
+1599,354,Phone,Cancellation,5.3,0,5,2025-12-20,Resolved
+1600,476,Phone,Cancellation,14.09,1,5,2025-12-11,Resolved
+1601,253,Email,Cancellation,10.04,1,5,2025-12-17,Resolved
+1602,130,Live Chat,Billing,11.44,0,4,2025-12-13,Resolved
+1603,955,Email,Billing,2.39,1,3,2025-12-17,Resolved
+1604,483,Live Chat,Billing,49.94,1,4,2025-12-16,Resolved
+1605,964,Live Chat,Account,5.62,1,4,2025-07-05,Resolved
+1606,742,Email,Cancellation,33.99,0,2,2025-07-17,Resolved
+1607,129,Live Chat,Billing,6.54,1,5,2025-12-02,Resolved
+1608,760,Email,General Inquiry,6.52,1,4,2025-12-23,Resolved
+1609,645,Live Chat,Technical,40.98,0,4,2025-12-06,Resolved
+1610,366,Live Chat,Cancellation,32.91,0,3,2025-12-09,Resolved
+1611,491,Email,Cancellation,15.01,0,4,2025-12-15,Resolved
+1612,150,Email,Billing,26.08,0,4,2025-09-27,Resolved
+1613,534,Email,General Inquiry,9.13,1,3,2025-12-16,Resolved
+1614,970,Live Chat,General Inquiry,12.08,0,4,2025-12-05,Resolved
+1615,526,Live Chat,General Inquiry,6.29,1,4,2025-12-25,Resolved
+1616,449,Email,Billing,30.09,0,1,2025-12-13,Resolved
+1617,934,Live Chat,Technical,6.09,1,5,2025-12-08,Resolved
+1618,434,Live Chat,Technical,53.79,0,2,2025-09-04,Resolved
+1619,452,Phone,Account,8.88,1,5,2025-12-26,Resolved
+1620,948,Email,General Inquiry,12.43,1,5,2025-12-15,Resolved
+1621,510,Phone,Cancellation,26.02,0,3,2025-12-25,Resolved
+1622,560,Phone,Cancellation,12.48,0,4,2025-12-03,Resolved
+1623,725,Live Chat,Account,9.04,0,4,2025-12-20,Resolved
+1624,96,Phone,General Inquiry,11.82,1,4,2025-12-18,Resolved
+1625,766,Email,General Inquiry,29.78,0,4,2025-12-05,Resolved
+1626,110,Email,General Inquiry,6.28,0,4,2025-12-18,Resolved
+1627,503,Phone,General Inquiry,10.74,1,4,2025-08-20,Resolved
+1628,165,Phone,Cancellation,12.31,1,3,2025-12-04,Resolved
+1629,950,Phone,Billing,28.92,0,3,2025-08-05,Resolved
+1630,390,Live Chat,Technical,11.02,1,4,2025-07-31,Resolved
+1631,414,Email,Cancellation,74.31,0,3,2025-12-28,Resolved
+1632,617,Live Chat,Technical,10.42,1,4,2025-12-17,Resolved
+1633,927,Phone,Billing,9.61,1,3,2025-10-21,Resolved
+1634,357,Live Chat,General Inquiry,10.27,1,5,2025-12-23,Resolved
+1635,213,Live Chat,Account,3.27,1,5,2025-09-04,Resolved
+1636,971,Live Chat,General Inquiry,4.32,1,5,2025-08-25,Resolved
+1637,186,Live Chat,Technical,7.17,0,5,2025-12-16,Resolved
+1638,683,Phone,Technical,37.93,0,4,2025-12-01,Resolved
+1639,247,Phone,Technical,11.79,1,4,2025-12-08,Resolved
+1640,856,Phone,Technical,7.5,1,3,2025-12-22,Resolved
+1641,68,Email,Account,41.53,0,3,2025-12-24,Resolved
+1642,614,Live Chat,Technical,57.47,1,4,2025-12-30,Resolved
+1643,528,Live Chat,General Inquiry,42.75,0,3,2025-12-20,Resolved
+1644,346,Phone,Technical,5.19,1,5,2025-12-30,Resolved
+1645,665,Live Chat,Account,7.42,1,2,2025-07-03,Resolved
+1646,100,Phone,General Inquiry,74.72,1,4,2025-12-01,Resolved
+1647,427,Email,Account,15.5,1,5,2025-12-05,Resolved
+1648,572,Live Chat,Billing,9.32,1,3,2025-12-14,Resolved
+1649,100,Phone,Billing,24.99,0,3,2025-12-07,Resolved
+1650,217,Live Chat,Account,33.36,0,3,2025-12-16,Resolved
+1651,181,Email,Cancellation,6.88,1,5,2025-10-24,Resolved
+1652,215,Phone,General Inquiry,15.17,1,5,2025-12-03,Resolved
+1653,870,Live Chat,Billing,30.77,0,3,2025-08-02,Resolved
+1654,68,Email,Account,3.82,1,3,2025-12-20,Resolved
+1655,167,Live Chat,Technical,12.33,1,4,2025-12-27,Resolved
+1656,321,Phone,Account,4.0,1,3,2025-12-06,Resolved
+1657,32,Email,Account,4.56,1,5,2025-12-06,Resolved
+1658,996,Live Chat,Technical,6.94,0,5,2025-12-09,Resolved
+1659,552,Live Chat,Billing,19.63,1,3,2025-12-12,Resolved
+1660,561,Phone,Billing,8.83,1,3,2025-12-16,Resolved
+1661,414,Phone,Account,6.37,0,4,2025-12-30,Resolved
+1662,39,Live Chat,Technical,12.83,1,4,2025-06-11,Resolved
+1663,374,Email,Technical,3.87,1,5,2025-12-04,Resolved
+1664,873,Phone,Billing,18.71,1,3,2025-12-02,Resolved
+1665,744,Phone,Billing,37.77,0,3,2025-12-20,Resolved
+1666,264,Email,Billing,11.25,1,5,2025-12-24,Resolved
+1667,372,Email,Technical,9.95,1,5,2025-12-06,Resolved
+1668,671,Phone,Billing,17.7,0,3,2025-12-30,Resolved
+1669,752,Live Chat,Technical,1.6,1,5,2025-09-10,Resolved
+1670,535,Phone,Technical,20.84,0,5,2025-12-06,Resolved
+1671,558,Email,Technical,270.94,0,4,2025-10-01,Resolved
+1672,447,Live Chat,Billing,10.78,1,4,2025-12-18,Resolved
+1673,329,Email,Billing,10.81,1,3,2025-12-15,Resolved
+1674,277,Email,General Inquiry,25.63,0,2,2025-12-14,Resolved
+1675,321,Email,Cancellation,63.14,0,2,2025-12-25,Resolved
+1676,988,Live Chat,Billing,32.3,0,2,2025-12-24,Resolved
+1677,782,Live Chat,Technical,1.41,1,5,2025-12-22,Resolved
+1678,648,Email,Technical,21.4,1,5,2025-12-05,Resolved
+1679,759,Phone,General Inquiry,159.48,0,3,2025-12-17,Resolved
+1680,449,Live Chat,General Inquiry,22.7,1,4,2025-12-09,Resolved
+1681,286,Live Chat,Cancellation,3.84,1,4,2025-07-05,Resolved
+1682,473,Live Chat,Billing,16.15,1,3,2025-12-02,Resolved
+1683,625,Email,Account,3.38,1,5,2025-12-04,Resolved
+1684,280,Email,Account,41.8,0,3,2025-12-16,Resolved
+1685,18,Email,Cancellation,4.68,1,4,2025-12-24,Resolved
+1686,181,Live Chat,General Inquiry,13.12,1,5,2025-10-13,Resolved
+1687,842,Phone,Technical,5.17,1,5,2025-09-29,Resolved
+1688,772,Phone,Account,7.05,0,5,2025-12-15,Resolved
+1689,882,Phone,Technical,53.85,0,2,2025-12-22,Resolved
+1690,683,Phone,Technical,13.51,0,5,2025-12-07,Resolved
+1691,490,Email,Technical,6.96,1,5,2025-12-19,Resolved
+1692,582,Live Chat,Cancellation,3.88,1,4,2025-12-10,Resolved
+1693,339,Phone,Account,1.87,0,4,2025-12-06,Resolved
+1694,800,Live Chat,Cancellation,3.49,1,5,2025-12-16,Resolved
+1695,828,Live Chat,Cancellation,13.63,1,5,2025-12-29,Resolved
+1696,478,Live Chat,Technical,32.47,0,2,2025-12-14,Resolved
+1697,925,Live Chat,General Inquiry,6.96,1,5,2025-06-27,Resolved
+1698,38,Live Chat,Billing,58.59,0,2,2025-12-24,Resolved
+1699,757,Email,General Inquiry,5.94,1,4,2025-12-02,Resolved
+1700,327,Email,Billing,9.6,1,3,2025-12-20,Resolved
+1701,551,Live Chat,Technical,4.14,1,3,2025-12-10,Resolved
+1702,242,Email,General Inquiry,32.81,0,2,2025-12-09,Resolved
+1703,998,Live Chat,Cancellation,99.24,0,3,2025-12-11,Resolved
+1704,991,Email,Technical,2.09,1,5,2025-09-12,Resolved
+1705,776,Live Chat,General Inquiry,8.62,0,3,2025-12-02,Resolved
+1706,962,Phone,Billing,43.15,0,2,2025-12-09,Resolved
+1707,907,Email,Cancellation,2.87,1,5,2025-12-12,Resolved
+1708,365,Phone,Account,21.47,1,4,2025-12-21,Resolved
+1709,767,Email,Technical,41.33,0,4,2025-12-27,Resolved
+1710,170,Email,General Inquiry,13.17,1,4,2025-10-29,Resolved
+1711,981,Phone,Cancellation,21.12,1,4,2025-12-14,Resolved
+1712,170,Phone,Billing,70.87,0,2,2025-10-17,Resolved
+1713,197,Email,Billing,85.49,0,1,2025-12-21,Resolved
+1714,947,Email,Billing,11.45,1,3,2025-12-24,Resolved
+1715,835,Phone,Account,7.15,1,5,2025-11-08,Resolved
+1716,96,Phone,Account,4.86,1,5,2025-12-02,Resolved
+1717,308,Phone,Cancellation,32.36,0,4,2025-12-12,Resolved
+1718,587,Live Chat,Cancellation,3.09,0,5,2025-12-01,Resolved
+1719,686,Phone,Billing,9.46,1,2,2025-12-30,Resolved
+1720,486,Email,Account,13.5,1,4,2025-12-17,Resolved
+1721,738,Live Chat,Cancellation,7.37,1,5,2025-12-17,Resolved
+1722,734,Live Chat,General Inquiry,16.12,1,5,2025-11-29,Resolved
+1723,323,Email,Technical,158.3,0,4,2025-12-19,Resolved
+1724,489,Live Chat,Billing,10.79,1,4,2025-12-28,Resolved
+1725,556,Live Chat,Billing,7.88,1,3,2025-12-30,Resolved
+1726,431,Phone,Technical,33.63,0,3,2025-12-07,Resolved
+1727,337,Live Chat,Account,15.48,1,4,2025-12-17,Resolved
+1728,522,Live Chat,Technical,51.38,1,4,2025-09-13,Resolved
+1729,216,Live Chat,Billing,14.36,1,4,2025-12-20,Resolved
+1730,198,Live Chat,Technical,9.5,1,4,2025-12-03,Resolved
+1731,568,Email,Technical,2.05,1,4,2025-12-16,Resolved
+1732,973,Email,Account,2.41,0,5,2025-12-01,Resolved
+1733,86,Phone,Billing,1.94,1,4,2025-12-26,Resolved
+1734,720,Live Chat,Cancellation,17.8,1,4,2025-12-27,Resolved
+1735,124,Phone,Account,3.12,1,3,2025-12-14,Resolved
+1736,620,Email,Technical,42.76,0,4,2025-12-10,Resolved
+1737,426,Live Chat,General Inquiry,12.56,1,3,2025-12-01,Resolved
+1738,181,Phone,Cancellation,9.54,1,5,2025-10-29,Resolved
+1739,337,Live Chat,Billing,5.24,1,2,2025-12-24,Resolved
+1740,641,Phone,Billing,22.7,1,3,2025-12-12,Resolved
+1741,241,Live Chat,Billing,5.45,1,5,2025-12-21,Resolved
+1742,636,Live Chat,Account,4.55,1,4,2025-12-25,Resolved
+1743,487,Phone,Technical,39.98,0,2,2025-12-28,Resolved
+1744,750,Live Chat,Technical,17.37,1,5,2025-12-09,Resolved
+1745,750,Email,Account,9.63,0,4,2025-12-11,Resolved
+1746,930,Live Chat,Account,23.14,1,4,2025-12-26,Resolved
+1747,273,Phone,Billing,12.29,1,3,2025-12-14,Resolved
+1748,885,Live Chat,Billing,17.87,0,4,2025-12-04,Resolved
+1749,326,Email,Cancellation,5.38,1,4,2025-12-06,Resolved
+1750,108,Phone,General Inquiry,96.58,0,5,2025-12-17,Resolved
+1751,903,Email,General Inquiry,6.82,1,4,2025-09-20,Resolved
+1752,803,Email,General Inquiry,57.74,1,3,2025-12-11,Resolved
+1753,505,Phone,Account,10.09,1,4,2025-12-15,Resolved
+1754,360,Email,General Inquiry,27.31,0,4,2025-12-03,Resolved
+1755,119,Email,General Inquiry,25.39,0,2,2025-12-14,Resolved
+1756,226,Phone,General Inquiry,38.35,0,3,2025-12-08,Resolved
+1757,262,Live Chat,Billing,5.26,1,4,2025-12-15,Resolved
+1758,241,Live Chat,Billing,35.72,1,1,2025-12-14,Resolved
+1759,308,Email,Account,77.2,0,2,2025-12-21,Resolved
+1760,106,Email,Account,9.41,1,5,2025-12-18,Resolved
+1761,858,Phone,General Inquiry,12.61,1,4,2025-12-22,Resolved
+1762,447,Phone,Technical,7.22,1,5,2025-12-17,Resolved
+1763,764,Email,General Inquiry,8.62,1,5,2025-12-02,Resolved
+1764,604,Email,General Inquiry,67.45,0,3,2025-11-27,Resolved
+1765,499,Email,General Inquiry,4.46,1,3,2025-07-07,Resolved
+1766,588,Phone,Billing,4.75,1,3,2025-12-02,Resolved
+1767,863,Phone,Technical,61.0,0,3,2025-12-13,Resolved
+1768,977,Phone,Technical,22.75,1,4,2025-12-23,Resolved
+1769,301,Phone,Cancellation,101.53,0,3,2025-11-21,Resolved
+1770,713,Email,Cancellation,7.76,1,5,2025-12-18,Resolved
+1771,99,Live Chat,Account,13.82,1,5,2025-12-20,Resolved
+1772,715,Email,Billing,6.29,1,4,2025-11-27,Resolved
+1773,896,Phone,Account,14.06,0,3,2025-12-16,Resolved
+1774,845,Email,Cancellation,2.07,1,5,2025-12-20,Resolved
+1775,550,Phone,Account,24.17,0,4,2025-08-30,Resolved
+1776,469,Phone,Technical,16.84,1,4,2025-12-04,Resolved
+1777,736,Phone,Account,11.5,1,4,2025-12-01,Resolved
+1778,350,Live Chat,Cancellation,8.25,0,5,2025-12-23,Resolved
+1779,949,Phone,Account,4.98,1,4,2025-12-29,Resolved
+1780,637,Email,General Inquiry,25.22,0,1,2025-07-20,Resolved
+1781,582,Phone,Technical,3.78,0,5,2025-12-17,Resolved
+1782,766,Phone,Cancellation,20.33,1,5,2025-12-12,Resolved
+1783,768,Live Chat,General Inquiry,96.97,0,4,2025-07-20,Resolved
+1784,877,Phone,Technical,53.81,0,2,2025-12-15,Resolved
+1785,889,Live Chat,Technical,2.7,1,4,2025-12-19,Resolved
+1786,428,Phone,Billing,7.12,1,4,2025-12-03,Resolved
+1787,410,Phone,Technical,18.57,0,4,2025-06-27,Resolved
+1788,693,Email,Billing,11.36,1,4,2025-12-18,Resolved
+1789,471,Email,Cancellation,3.01,1,4,2025-11-05,Resolved
+1790,91,Email,Billing,17.91,1,4,2025-09-15,Resolved
+1791,855,Phone,Cancellation,12.06,1,5,2025-12-16,Resolved
+1792,615,Live Chat,Account,82.63,0,4,2025-12-21,Resolved
+1793,414,Email,General Inquiry,9.46,0,4,2025-12-25,Resolved
+1794,895,Live Chat,Technical,39.17,0,3,2025-11-30,Resolved
+1795,766,Live Chat,Technical,3.43,1,4,2025-12-11,Resolved
+1796,36,Phone,Technical,4.36,1,4,2025-12-13,Resolved
+1797,468,Email,Account,25.07,0,2,2025-12-02,Resolved
+1798,316,Phone,Technical,36.01,0,3,2025-10-03,Resolved
+1799,977,Live Chat,Billing,4.68,0,4,2025-12-10,Resolved
+1800,710,Email,General Inquiry,12.48,1,4,2025-08-07,Resolved
+1801,995,Phone,Cancellation,3.06,0,4,2025-12-04,Resolved
+1802,852,Email,Billing,10.16,0,4,2025-06-10,Resolved
+1803,2,Phone,Cancellation,28.13,0,4,2025-07-09,Resolved
+1804,123,Email,Technical,7.89,1,4,2025-12-18,Resolved
+1805,724,Email,Billing,9.5,1,3,2025-12-14,Resolved
+1806,121,Live Chat,Account,3.94,0,4,2025-12-11,Resolved
+1807,241,Live Chat,Cancellation,6.37,1,5,2025-12-06,Resolved
+1808,825,Email,Billing,70.68,0,1,2025-12-24,Resolved
+1809,255,Phone,Technical,13.1,1,5,2025-12-04,Resolved
+1810,346,Email,General Inquiry,4.47,1,5,2025-12-06,Resolved
+1811,746,Phone,Technical,8.89,0,2,2025-09-15,Resolved
+1812,134,Email,Billing,2.47,0,4,2025-12-22,Resolved
+1813,390,Live Chat,Account,4.42,1,5,2025-08-11,Resolved
+1814,127,Email,Cancellation,47.48,0,3,2025-10-04,Resolved
+1815,27,Phone,General Inquiry,10.56,0,4,2025-12-24,Resolved
+1816,408,Phone,Cancellation,80.7,0,2,2025-12-21,Resolved
+1817,74,Email,Billing,11.07,0,4,2025-12-25,Resolved
+1818,383,Phone,General Inquiry,11.75,1,4,2025-12-28,Resolved
+1819,590,Email,Cancellation,23.12,0,4,2025-12-17,Resolved
+1820,298,Phone,Cancellation,0.84,1,4,2025-12-21,Resolved
+1821,957,Phone,General Inquiry,14.95,1,5,2025-12-15,Resolved
+1822,211,Phone,Cancellation,11.6,1,3,2025-12-24,Resolved
+1823,953,Phone,Technical,53.84,0,2,2025-12-22,Resolved
+1824,269,Phone,Account,31.97,0,4,2025-12-04,Resolved
+1825,201,Live Chat,Account,3.92,0,4,2025-12-06,Resolved
+1826,12,Live Chat,Account,42.19,0,3,2025-12-23,Resolved
+1827,939,Email,Cancellation,9.37,1,4,2025-12-26,Resolved
+1828,816,Email,Cancellation,4.93,1,4,2025-10-10,Resolved
+1829,799,Email,Billing,14.84,0,3,2025-12-10,Resolved
+1830,26,Email,Account,9.95,1,5,2025-12-16,Resolved
+1831,574,Live Chat,Billing,56.74,0,2,2025-12-10,Resolved
+1832,447,Live Chat,Account,17.13,0,4,2025-12-24,Resolved
+1833,40,Phone,Account,14.96,1,3,2025-12-18,Resolved
+1834,545,Live Chat,Technical,29.98,0,4,2025-12-19,Resolved
+1835,23,Phone,General Inquiry,36.34,0,3,2025-07-29,Resolved
+1836,821,Phone,Technical,26.67,0,3,2025-12-25,Resolved
+1837,72,Live Chat,Billing,50.37,0,3,2025-08-09,Resolved
+1838,330,Email,Technical,22.39,1,5,2025-12-05,Resolved
+1839,520,Email,Cancellation,14.41,1,4,2025-12-25,Resolved
+1840,249,Email,Billing,42.06,0,3,2025-12-27,Resolved
+1841,851,Email,Account,11.12,1,4,2025-12-06,Resolved
+1842,717,Email,Account,12.59,0,3,2025-10-26,Resolved
+1843,792,Live Chat,General Inquiry,68.14,0,3,2025-12-18,Resolved
+1844,975,Live Chat,Billing,61.68,1,2,2025-12-29,Resolved
+1845,107,Phone,Billing,12.08,1,5,2025-10-16,Resolved
+1846,824,Phone,Account,7.74,1,5,2025-12-22,Resolved
+1847,600,Email,Billing,52.62,0,2,2025-12-13,Resolved
+1848,442,Email,Cancellation,27.12,0,3,2025-12-26,Resolved
+1849,445,Phone,Technical,16.7,1,4,2025-11-25,Resolved
+1850,752,Email,Account,8.83,1,4,2025-08-22,Resolved
+1851,476,Live Chat,Billing,16.97,1,4,2025-12-11,Resolved
+1852,728,Email,Cancellation,11.92,1,4,2025-12-15,Resolved
+1853,757,Live Chat,Account,6.27,1,3,2025-12-24,Resolved
+1854,126,Email,Billing,13.86,1,2,2025-12-02,Resolved
+1855,704,Email,Technical,15.89,0,4,2025-12-23,Resolved
+1856,101,Phone,Billing,8.37,1,4,2025-12-20,Resolved
+1857,792,Email,Billing,30.08,0,2,2025-12-03,Resolved
+1858,623,Phone,Cancellation,44.2,0,4,2025-12-29,Resolved
+1859,142,Email,Account,32.13,0,3,2025-10-19,Resolved
+1860,48,Live Chat,General Inquiry,9.24,1,5,2025-12-08,Resolved
+1861,437,Phone,Technical,25.94,0,4,2025-08-23,Resolved
+1862,270,Live Chat,Cancellation,13.17,1,5,2025-12-13,Resolved
+1863,677,Phone,Cancellation,3.54,1,3,2025-12-13,Resolved
+1864,606,Live Chat,Cancellation,23.87,1,4,2025-12-06,Resolved
+1865,979,Phone,General Inquiry,14.1,1,5,2025-09-03,Resolved
+1866,643,Live Chat,Cancellation,162.97,0,3,2025-12-18,Resolved
+1867,808,Live Chat,Cancellation,52.31,0,3,2025-12-14,Resolved
+1868,137,Live Chat,Cancellation,24.81,0,2,2025-12-08,Resolved
+1869,936,Live Chat,Account,15.63,1,5,2025-12-19,Resolved
+1870,275,Live Chat,Cancellation,14.35,0,4,2025-07-30,Resolved
+1871,400,Live Chat,General Inquiry,4.47,1,3,2025-12-16,Resolved
+1872,84,Email,Cancellation,2.14,1,4,2025-12-01,Resolved
+1873,622,Email,Cancellation,5.09,1,2,2025-12-27,Resolved
+1874,675,Email,Billing,11.61,1,3,2025-12-25,Resolved
+1875,838,Phone,Account,1.48,1,5,2025-12-01,Resolved
+1876,413,Email,Billing,7.07,1,3,2025-12-06,Resolved
+1877,154,Email,Billing,9.51,1,3,2025-12-27,Resolved
+1878,754,Phone,Technical,9.82,1,4,2025-12-24,Resolved
+1879,193,Email,Account,6.29,0,4,2025-12-10,Resolved
+1880,870,Live Chat,Account,8.66,1,5,2025-07-12,Resolved
+1881,569,Live Chat,General Inquiry,68.3,0,2,2025-08-29,Resolved
+1882,660,Email,Cancellation,23.62,1,5,2025-12-05,Resolved
+1883,839,Phone,Account,6.96,1,3,2025-12-15,Resolved
+1884,781,Live Chat,Technical,11.38,1,5,2025-12-04,Resolved
+1885,17,Email,Cancellation,11.84,1,5,2025-12-13,Resolved
+1886,968,Live Chat,Technical,5.65,1,4,2025-12-16,Resolved
+1887,263,Phone,General Inquiry,5.65,1,4,2025-12-11,Resolved
+1888,241,Phone,Cancellation,33.47,0,2,2025-12-18,Resolved
+1889,442,Email,Cancellation,8.01,1,4,2025-12-12,Resolved
+1890,186,Phone,Technical,4.08,0,4,2025-12-05,Resolved
+1891,827,Phone,Cancellation,11.67,1,5,2025-12-02,Resolved
+1892,833,Email,General Inquiry,13.71,1,4,2025-12-13,Resolved
+1893,317,Live Chat,Billing,1.69,1,2,2025-12-30,Resolved
+1894,643,Phone,Billing,11.7,1,3,2025-12-12,Resolved
+1895,102,Live Chat,Account,29.02,0,4,2025-11-29,Resolved
+1896,87,Email,Technical,19.13,1,4,2025-12-23,Resolved
+1897,9,Live Chat,Cancellation,113.27,0,3,2025-09-28,Resolved
+1898,718,Phone,Account,42.57,0,4,2025-12-17,Resolved
+1899,765,Phone,General Inquiry,51.88,0,2,2025-10-21,Resolved
+1900,877,Email,Technical,200.35,0,3,2025-12-19,Resolved
+1901,967,Live Chat,Technical,26.0,0,2,2025-08-08,Resolved
+1902,705,Email,Billing,14.34,0,4,2025-12-11,Resolved
+1903,980,Live Chat,Technical,32.26,0,3,2025-06-17,Resolved
+1904,440,Phone,Technical,6.96,1,4,2025-10-06,Resolved
+1905,88,Phone,Cancellation,13.57,0,5,2025-12-14,Resolved
+1906,837,Phone,Technical,6.37,1,5,2025-12-18,Resolved
+1907,817,Email,Technical,18.14,0,4,2025-12-17,Resolved
+1908,95,Phone,Technical,6.35,0,4,2025-12-05,Resolved
+1909,727,Email,Account,6.13,1,5,2025-08-17,Resolved
+1910,25,Live Chat,Cancellation,18.42,1,5,2025-12-14,Resolved
+1911,212,Phone,General Inquiry,10.62,1,4,2025-12-19,Resolved
+1912,972,Email,Billing,1.77,1,3,2025-12-04,Resolved
+1913,694,Email,General Inquiry,2.84,1,5,2025-12-24,Resolved
+1914,1,Live Chat,Technical,3.87,1,4,2025-12-24,Resolved
+1915,122,Email,General Inquiry,5.04,0,4,2025-12-28,Resolved
+1916,301,Email,Billing,18.44,1,4,2025-11-22,Resolved
+1917,134,Email,Cancellation,15.16,1,5,2025-12-30,Resolved
+1918,113,Email,General Inquiry,35.35,0,3,2025-12-15,Resolved
+1919,360,Email,Billing,25.86,0,3,2025-12-24,Resolved
+1920,865,Live Chat,Cancellation,35.58,0,4,2025-12-18,Resolved
+1921,803,Email,Billing,22.39,1,4,2025-12-12,Resolved
+1922,609,Live Chat,General Inquiry,15.02,1,5,2025-12-10,Resolved
+1923,413,Live Chat,Cancellation,36.57,0,3,2025-12-29,Resolved
+1924,82,Phone,General Inquiry,30.55,0,3,2025-09-17,Resolved
+1925,254,Email,General Inquiry,17.74,1,5,2025-12-21,Resolved
+1926,764,Live Chat,Technical,43.43,0,4,2025-12-15,Resolved
+1927,929,Email,Account,1.17,1,5,2025-10-30,Resolved
+1928,202,Phone,Cancellation,9.11,1,5,2025-08-21,Resolved
+1929,210,Email,Billing,8.97,1,5,2025-12-28,Resolved
+1930,692,Live Chat,Technical,38.58,0,2,2025-12-12,Resolved
+1931,304,Phone,Billing,58.64,1,2,2025-11-19,Resolved
+1932,409,Email,General Inquiry,2.86,1,4,2025-12-06,Resolved
+1933,737,Phone,Technical,49.96,0,3,2025-12-14,Resolved
+1934,73,Live Chat,Account,3.78,1,3,2025-12-30,Resolved
+1935,403,Live Chat,Account,3.89,1,5,2025-12-13,Resolved
+1936,211,Live Chat,Technical,9.64,0,3,2025-12-17,Resolved
+1937,726,Email,Cancellation,8.86,1,4,2025-12-17,Resolved
+1938,895,Live Chat,General Inquiry,2.56,1,3,2025-11-27,Resolved
+1939,402,Phone,Account,23.33,1,5,2025-12-14,Resolved
+1940,258,Live Chat,General Inquiry,24.03,0,2,2025-12-09,Resolved
+1941,930,Phone,Billing,34.95,1,1,2025-12-25,Resolved
+1942,926,Phone,General Inquiry,7.9,1,4,2025-12-28,Resolved
+1943,57,Email,Billing,11.71,0,3,2025-12-29,Resolved
+1944,603,Phone,Billing,11.82,0,3,2025-12-18,Resolved
+1945,977,Email,Billing,65.89,0,3,2025-12-15,Resolved
+1946,542,Phone,Technical,0.72,1,5,2025-06-25,Resolved
+1947,969,Phone,General Inquiry,4.68,0,4,2025-12-14,Resolved
+1948,370,Live Chat,Technical,12.25,1,4,2025-12-15,Resolved
+1949,399,Phone,Cancellation,4.11,1,4,2025-12-01,Resolved
+1950,141,Phone,Account,9.41,0,5,2025-12-08,Resolved
+1951,453,Email,Billing,10.74,1,5,2025-12-10,Resolved
+1952,374,Phone,Account,6.31,1,3,2025-12-20,Resolved
+1953,882,Phone,Technical,12.99,1,4,2025-12-26,Resolved
+1954,987,Live Chat,Technical,22.83,0,5,2025-12-03,Resolved
+1955,855,Email,Account,9.62,1,5,2025-12-14,Resolved
+1956,615,Email,Cancellation,7.74,0,4,2025-12-28,Resolved
+1957,164,Phone,Account,10.32,1,4,2025-12-16,Resolved
+1958,639,Live Chat,Technical,12.09,1,5,2025-12-28,Resolved
+1959,637,Live Chat,Cancellation,2.14,1,4,2025-06-21,Resolved
+1960,546,Live Chat,Cancellation,19.33,0,4,2025-12-15,Resolved
+1961,808,Phone,Technical,7.76,1,4,2025-12-07,Resolved
+1962,290,Email,General Inquiry,43.01,0,4,2025-06-27,Resolved
+1963,924,Phone,General Inquiry,22.0,1,3,2025-08-26,Resolved
+1964,398,Email,Cancellation,39.25,0,4,2025-12-11,Resolved
+1965,497,Live Chat,Technical,4.43,0,4,2025-12-11,Resolved
+1966,674,Live Chat,Technical,8.4,1,5,2025-12-24,Resolved
+1967,469,Phone,Account,3.52,1,5,2025-12-09,Resolved
+1968,904,Email,Billing,6.02,1,4,2025-12-24,Resolved
+1969,403,Email,Technical,42.61,0,3,2025-12-10,Resolved
+1970,179,Live Chat,Billing,53.92,0,3,2025-11-12,Resolved
+1971,364,Email,Billing,3.86,1,4,2025-12-26,Resolved
+1972,250,Email,Cancellation,7.7,1,5,2025-11-05,Resolved
+1973,927,Phone,Billing,11.29,1,4,2025-10-30,Resolved
+1974,800,Email,Account,21.88,1,5,2025-12-09,Resolved
+1975,509,Live Chat,Account,2.1,1,3,2025-12-23,Resolved
+1976,629,Email,Billing,2.45,1,3,2025-12-11,Resolved
+1977,607,Live Chat,General Inquiry,19.88,1,3,2025-12-18,Resolved
+1978,390,Live Chat,General Inquiry,1.73,1,4,2025-08-16,Resolved
+1979,410,Email,Cancellation,7.79,1,3,2025-06-19,Resolved
+1980,924,Phone,Cancellation,14.33,1,4,2025-08-05,Resolved
+1981,319,Live Chat,Technical,18.46,1,3,2025-12-23,Resolved
+1982,461,Live Chat,General Inquiry,10.57,1,5,2025-12-04,Resolved
+1983,70,Live Chat,Cancellation,8.45,1,4,2025-12-09,Resolved
+1984,727,Live Chat,Account,28.35,0,2,2025-07-28,Resolved
+1985,81,Email,Cancellation,16.2,1,4,2025-08-28,Resolved
+1986,737,Phone,General Inquiry,6.38,1,5,2025-12-30,Resolved
+1987,143,Live Chat,Cancellation,12.65,1,4,2025-12-29,Resolved
+1988,923,Email,Billing,17.87,1,4,2025-12-14,Resolved
+1989,941,Email,Technical,67.91,0,4,2025-12-07,Resolved
+1990,971,Email,Billing,26.74,1,3,2025-08-05,Resolved
+1991,747,Live Chat,Technical,41.04,0,3,2025-12-02,Resolved
+1992,95,Live Chat,General Inquiry,6.62,1,4,2025-12-13,Resolved
+1993,522,Email,Billing,7.21,1,4,2025-08-30,Resolved
+1994,803,Email,General Inquiry,9.63,1,3,2025-12-22,Resolved
+1995,293,Phone,Technical,10.55,1,4,2025-12-30,Resolved
+1996,156,Live Chat,Account,4.45,1,5,2025-12-25,Resolved
+1997,489,Live Chat,Account,43.2,0,4,2025-12-29,Resolved
+1998,393,Live Chat,Billing,29.47,0,3,2025-06-30,Resolved
+1999,430,Live Chat,Billing,8.97,1,2,2025-12-15,Resolved
+2000,510,Phone,Technical,23.14,1,3,2025-12-07,Resolved
+2001,961,Email,Billing,15.22,1,3,2025-12-26,Resolved
+2002,870,Phone,Cancellation,25.02,0,3,2025-07-08,Resolved
+2003,349,Phone,Account,3.18,1,3,2025-12-09,Resolved
+2004,109,Live Chat,General Inquiry,10.53,1,4,2025-12-03,Resolved
+2005,538,Phone,General Inquiry,11.5,1,5,2025-12-11,Resolved
+2006,880,Live Chat,Technical,22.73,0,5,2025-12-09,Resolved
+2007,631,Email,General Inquiry,6.5,1,4,2025-12-12,Resolved
+2008,160,Live Chat,Billing,1.0,1,3,2025-12-12,Resolved
+2009,449,Phone,Account,4.13,1,3,2025-12-25,Resolved
+2010,786,Phone,Cancellation,11.46,0,3,2025-07-03,Resolved
+2011,748,Live Chat,Account,12.99,1,3,2025-09-14,Resolved
+2012,99,Phone,Cancellation,65.61,1,3,2025-12-28,Resolved
+2013,105,Email,General Inquiry,21.82,1,5,2025-12-27,Resolved
+2014,140,Phone,Account,13.22,1,4,2025-12-28,Resolved
+2015,404,Live Chat,Technical,11.79,1,4,2025-12-12,Resolved
+2016,223,Live Chat,Account,36.75,0,4,2025-12-03,Resolved
+2017,104,Phone,General Inquiry,6.75,0,5,2025-12-16,Resolved
+2018,161,Phone,General Inquiry,10.59,0,5,2025-12-26,Resolved
+2019,517,Email,General Inquiry,4.1,1,4,2025-12-15,Resolved
+2020,298,Live Chat,Technical,50.35,0,3,2025-12-16,Resolved
+2021,290,Phone,Technical,18.04,1,5,2025-06-24,Resolved
+2022,519,Email,Account,6.0,1,3,2025-12-18,Resolved
+2023,152,Live Chat,Account,10.86,1,5,2025-12-15,Resolved
+2024,315,Live Chat,Cancellation,20.28,1,4,2025-10-13,Resolved
+2025,215,Email,General Inquiry,9.48,1,4,2025-12-03,Resolved
+2026,788,Phone,Account,7.14,0,4,2025-12-14,Resolved
+2027,366,Live Chat,Technical,6.33,0,5,2025-12-21,Resolved
+2028,344,Live Chat,General Inquiry,17.1,1,3,2025-12-30,Resolved
+2029,217,Email,Account,8.52,1,4,2025-12-10,Resolved
+2030,532,Email,Cancellation,7.74,1,5,2025-08-27,Resolved
+2031,850,Live Chat,Billing,3.2,1,4,2025-12-23,Resolved
+2032,803,Live Chat,Account,13.17,1,5,2025-12-16,Resolved
+2033,432,Live Chat,Account,10.16,1,4,2025-12-16,Resolved
+2034,336,Phone,Billing,8.83,1,4,2025-12-06,Resolved
+2035,690,Live Chat,Technical,14.86,0,5,2025-08-11,Resolved
+2036,619,Phone,Cancellation,25.74,0,4,2025-12-09,Resolved
+2037,633,Live Chat,Billing,24.57,0,3,2025-12-11,Resolved
+2038,484,Email,Billing,21.17,1,5,2025-12-05,Resolved
+2039,658,Email,Billing,9.58,1,4,2025-07-30,Resolved
+2040,66,Email,Billing,6.91,1,5,2025-12-19,Resolved
+2041,402,Email,Account,4.29,1,5,2025-12-09,Resolved
+2042,850,Email,Account,6.73,1,4,2025-12-26,Resolved
+2043,970,Phone,Cancellation,12.42,1,4,2025-12-17,Resolved
+2044,874,Email,Account,5.55,1,4,2025-08-01,Resolved
+2045,478,Phone,Account,13.41,1,4,2025-12-06,Resolved
+2046,323,Phone,General Inquiry,4.64,0,5,2025-12-02,Resolved
+2047,665,Email,Technical,2.31,1,4,2025-07-03,Resolved
+2048,683,Phone,Cancellation,27.64,0,4,2025-12-19,Resolved
+2049,739,Live Chat,Billing,7.58,0,3,2025-12-07,Resolved
+2050,116,Phone,General Inquiry,5.27,1,3,2025-12-25,Resolved
+2051,236,Email,Technical,4.08,1,4,2025-12-16,Resolved
+2052,592,Live Chat,Technical,18.6,0,4,2025-10-16,Resolved
+2053,929,Phone,Billing,48.18,0,1,2025-10-27,Resolved
+2054,154,Phone,Account,8.14,1,4,2025-12-02,Resolved
+2055,664,Email,Technical,9.82,1,4,2025-12-26,Resolved
+2056,271,Email,General Inquiry,35.57,0,3,2025-11-11,Resolved
+2057,922,Email,Billing,1.99,0,3,2025-12-25,Resolved
+2058,989,Live Chat,Account,87.08,1,2,2025-11-03,Resolved
+2059,732,Email,General Inquiry,140.34,0,3,2025-12-25,Resolved
+2060,208,Phone,General Inquiry,0.81,1,5,2025-12-18,Resolved
+2061,699,Live Chat,Cancellation,11.05,0,5,2025-12-06,Resolved
+2062,314,Phone,Account,5.94,1,4,2025-12-16,Resolved
+2063,735,Email,General Inquiry,9.35,1,4,2025-12-02,Resolved
+2064,799,Live Chat,Technical,8.02,0,4,2025-12-16,Resolved
+2065,498,Email,General Inquiry,27.43,0,3,2025-12-19,Resolved
+2066,579,Live Chat,Account,10.89,1,5,2025-07-12,Resolved
+2067,735,Live Chat,Technical,4.9,1,5,2025-12-14,Resolved
+2068,32,Phone,Technical,10.26,0,3,2025-12-25,Resolved
+2069,763,Email,Account,20.38,1,4,2025-12-11,Resolved
+2070,59,Phone,Billing,3.73,1,4,2025-12-07,Resolved
+2071,336,Email,Cancellation,2.35,0,4,2025-12-05,Resolved
+2072,100,Live Chat,Technical,89.37,0,2,2025-12-30,Resolved
+2073,987,Live Chat,Technical,6.41,1,3,2025-12-27,Resolved
+2074,540,Live Chat,Billing,10.62,1,4,2025-12-12,Resolved
+2075,910,Live Chat,Account,8.18,0,4,2025-08-24,Resolved
+2076,966,Email,Technical,21.08,1,3,2025-12-11,Resolved
+2077,465,Email,Billing,71.72,0,3,2025-10-02,Resolved
+2078,303,Phone,General Inquiry,21.76,1,5,2025-12-08,Resolved
+2079,173,Phone,Cancellation,2.67,1,4,2025-12-13,Resolved
+2080,835,Live Chat,Technical,3.05,0,4,2025-10-19,Resolved
+2081,31,Phone,Billing,8.17,1,4,2025-12-19,Resolved
+2082,89,Live Chat,General Inquiry,9.32,1,5,2025-12-08,Resolved
+2083,461,Phone,Cancellation,2.18,0,3,2025-12-26,Resolved
+2084,775,Email,Account,27.64,0,2,2025-12-09,Resolved
+2085,703,Email,Cancellation,4.11,1,4,2025-12-09,Resolved
+2086,711,Phone,Billing,54.23,0,2,2025-12-23,Resolved
+2087,43,Email,Account,75.24,0,3,2025-12-29,Resolved
+2088,850,Phone,Billing,9.5,1,4,2025-12-01,Resolved
+2089,298,Phone,Cancellation,18.9,1,5,2025-12-28,Resolved
+2090,225,Email,General Inquiry,3.55,1,5,2025-08-13,Resolved
+2091,743,Phone,Account,22.73,1,5,2025-12-30,Resolved
+2092,190,Live Chat,Cancellation,7.4,1,5,2025-12-18,Resolved
+2093,379,Email,Cancellation,4.11,0,4,2025-12-06,Resolved
+2094,681,Phone,General Inquiry,9.12,0,3,2025-12-15,Resolved
+2095,194,Live Chat,Billing,7.65,0,3,2025-12-23,Resolved
+2096,27,Email,Technical,8.8,1,3,2025-12-19,Resolved
+2097,991,Live Chat,Technical,31.49,0,3,2025-09-11,Resolved
+2098,990,Phone,Cancellation,5.55,0,4,2025-12-13,Resolved
+2099,845,Email,Account,69.06,0,2,2025-12-30,Resolved
+2100,708,Live Chat,Cancellation,3.24,1,4,2025-12-20,Resolved
+2101,646,Phone,Account,61.28,0,2,2025-12-29,Resolved
+2102,766,Live Chat,General Inquiry,4.41,1,3,2025-12-23,Resolved
+2103,238,Phone,Cancellation,12.17,1,4,2025-12-28,Resolved
+2104,42,Live Chat,Billing,7.46,1,3,2025-12-03,Resolved
+2105,478,Live Chat,General Inquiry,8.64,1,5,2025-12-07,Resolved
+2106,709,Live Chat,General Inquiry,27.15,0,3,2025-06-09,Resolved
+2107,338,Phone,Billing,54.59,0,3,2025-12-10,Resolved
+2108,550,Live Chat,Technical,40.07,0,3,2025-08-30,Resolved
+2109,655,Email,General Inquiry,8.13,1,4,2025-06-29,Resolved
+2110,447,Phone,General Inquiry,14.65,1,5,2025-12-02,Resolved
+2111,396,Phone,Account,5.57,1,3,2025-12-03,Resolved
+2112,271,Email,Account,4.52,0,5,2025-11-03,Resolved
+2113,790,Live Chat,Billing,3.87,0,5,2025-12-24,Resolved
+2114,500,Live Chat,Account,7.87,1,5,2025-12-19,Resolved
+2115,37,Live Chat,Cancellation,15.64,0,4,2025-07-06,Resolved
+2116,349,Phone,Technical,1.8,0,5,2025-12-03,Resolved
+2117,959,Phone,Technical,11.63,1,4,2025-12-28,Resolved
+2118,387,Phone,General Inquiry,55.48,0,2,2025-12-12,Resolved
+2119,22,Live Chat,Account,37.41,1,3,2025-12-07,Resolved
+2120,249,Live Chat,Technical,6.79,1,4,2025-12-08,Resolved
+2121,680,Email,Technical,3.01,1,4,2025-12-25,Resolved
+2122,22,Phone,Account,19.29,1,5,2025-12-18,Resolved
+2123,593,Email,Technical,1.2,0,4,2025-09-04,Resolved
+2124,432,Live Chat,Account,36.97,0,3,2025-12-18,Resolved
+2125,133,Phone,General Inquiry,9.84,0,3,2025-12-28,Resolved
+2126,17,Phone,Cancellation,76.04,0,3,2025-12-28,Resolved
+2127,244,Email,Technical,2.17,0,3,2025-09-10,Resolved
+2128,695,Email,Account,30.51,0,2,2025-12-01,Resolved
+2129,834,Live Chat,Account,11.02,1,4,2025-12-18,Resolved
+2130,755,Live Chat,Cancellation,8.75,1,5,2025-12-24,Resolved
+2131,41,Phone,Cancellation,3.1,0,5,2025-12-07,Resolved
+2132,325,Live Chat,Account,22.1,1,5,2025-12-16,Resolved
+2133,671,Phone,Technical,23.95,1,4,2025-12-20,Resolved
+2134,132,Phone,Cancellation,72.61,0,3,2025-12-27,Resolved
+2135,157,Email,Billing,33.38,1,3,2025-12-19,Resolved
+2136,959,Phone,Cancellation,6.73,1,4,2025-12-11,Resolved
+2137,646,Email,General Inquiry,4.46,1,5,2025-12-12,Resolved
+2138,561,Email,Cancellation,3.1,1,5,2025-12-19,Resolved
+2139,914,Phone,Account,53.16,0,2,2025-12-12,Resolved
+2140,714,Email,General Inquiry,5.59,1,4,2025-12-07,Resolved
+2141,375,Live Chat,Account,53.53,0,2,2025-12-03,Resolved
+2142,264,Email,Account,20.6,1,3,2025-12-15,Resolved
+2143,734,Live Chat,General Inquiry,16.94,1,4,2025-12-05,Resolved
+2144,861,Email,Billing,8.96,0,5,2025-12-27,Resolved
+2145,722,Live Chat,Cancellation,23.59,1,3,2025-12-26,Resolved
+2146,654,Phone,Cancellation,12.0,1,5,2025-12-30,Resolved
+2147,468,Live Chat,Account,8.42,1,4,2025-12-14,Resolved
+2148,277,Phone,Billing,24.43,0,4,2025-12-24,Resolved
+2149,894,Phone,Cancellation,10.55,1,4,2025-08-24,Resolved
+2150,428,Email,Technical,5.48,1,4,2025-12-09,Resolved
+2151,602,Phone,General Inquiry,22.19,1,4,2025-12-21,Resolved
+2152,898,Phone,Cancellation,11.43,1,4,2025-06-17,Resolved
+2153,637,Live Chat,Technical,19.86,0,5,2025-07-16,Resolved
+2154,548,Email,Account,7.74,1,5,2025-12-20,Resolved
+2155,769,Email,Billing,3.64,1,5,2025-12-29,Resolved
+2156,994,Email,Account,69.07,0,2,2025-12-14,Resolved
+2157,374,Email,Billing,57.2,0,3,2025-12-27,Resolved
+2158,177,Live Chat,General Inquiry,29.48,0,2,2025-12-23,Resolved
+2159,619,Email,Cancellation,8.27,0,3,2025-12-08,Resolved
+2160,10,Live Chat,Technical,9.02,1,4,2025-12-04,Resolved
+2161,999,Email,General Inquiry,48.54,0,3,2025-12-14,Resolved
+2162,765,Live Chat,Billing,8.55,1,4,2025-10-16,Resolved
+2163,70,Phone,Account,6.47,1,5,2025-12-08,Resolved
+2164,519,Email,Billing,79.22,0,3,2025-12-08,Resolved
+2165,963,Phone,Billing,11.62,1,5,2025-12-01,Resolved
+2166,735,Live Chat,Technical,71.41,0,2,2025-12-28,Resolved
+2167,361,Live Chat,Technical,3.01,1,5,2025-12-24,Resolved
+2168,247,Email,Cancellation,20.45,0,5,2025-12-17,Resolved
+2169,528,Phone,General Inquiry,96.65,0,3,2025-12-12,Resolved
+2170,271,Phone,Cancellation,12.55,1,3,2025-10-17,Resolved
+2171,672,Phone,Cancellation,9.36,1,3,2025-12-28,Resolved
+2172,530,Live Chat,Account,3.79,0,4,2025-07-10,Resolved
+2173,26,Phone,Technical,35.96,0,5,2025-12-22,Resolved
+2174,760,Phone,Technical,5.64,1,4,2025-12-10,Resolved
+2175,377,Phone,General Inquiry,11.08,1,4,2025-12-02,Resolved
+2176,140,Live Chat,Account,3.54,1,4,2025-12-02,Resolved
+2177,386,Live Chat,Account,57.79,0,2,2025-12-08,Resolved
+2178,303,Live Chat,Billing,38.66,1,3,2025-12-07,Resolved
+2179,197,Email,Account,11.8,1,4,2025-12-18,Resolved
+2180,198,Email,Cancellation,3.84,1,5,2025-12-12,Resolved
+2181,442,Email,Account,56.59,0,3,2025-12-25,Resolved
+2182,411,Email,Cancellation,8.45,0,5,2025-12-15,Resolved
+2183,264,Live Chat,General Inquiry,4.03,0,4,2025-12-22,Resolved
+2184,353,Live Chat,Billing,2.09,1,3,2025-12-03,Resolved
+2185,675,Email,General Inquiry,6.39,1,4,2025-12-19,Resolved
+2186,599,Phone,General Inquiry,2.84,1,3,2025-12-19,Resolved
+2187,840,Email,Account,6.54,1,5,2025-12-18,Resolved
+2188,852,Email,Cancellation,25.65,0,3,2025-06-10,Resolved
+2189,202,Phone,Billing,8.37,0,5,2025-07-29,Resolved
+2190,669,Email,Technical,17.39,1,4,2025-12-18,Resolved
+2191,752,Live Chat,Billing,5.91,1,4,2025-08-13,Resolved
+2192,348,Live Chat,Cancellation,13.0,1,3,2025-12-08,Resolved
+2193,579,Phone,General Inquiry,83.17,0,3,2025-07-16,Resolved
+2194,208,Email,Cancellation,8.6,1,4,2025-12-03,Resolved
+2195,977,Phone,Cancellation,17.89,1,5,2025-12-21,Resolved
+2196,459,Live Chat,Billing,2.55,0,3,2025-09-12,Resolved
+2197,887,Email,General Inquiry,55.71,1,3,2025-12-22,Resolved
+2198,205,Live Chat,Billing,7.56,1,5,2025-12-21,Resolved
+2199,136,Email,Account,34.83,0,3,2025-11-02,Resolved
+2200,15,Email,Cancellation,10.77,1,5,2025-12-29,Resolved
+2201,216,Phone,General Inquiry,22.46,1,5,2025-12-24,Resolved
+2202,297,Phone,General Inquiry,23.83,1,5,2025-10-13,Resolved
+2203,527,Email,Account,7.75,1,5,2025-12-26,Resolved
+2204,539,Live Chat,Account,36.3,0,3,2025-12-12,Resolved
+2205,378,Live Chat,Account,5.7,1,4,2025-12-08,Resolved
+2206,833,Phone,Account,26.52,0,2,2025-12-23,Resolved
+2207,999,Phone,Cancellation,8.25,1,3,2025-12-17,Resolved
+2208,335,Email,Cancellation,17.28,0,5,2025-12-04,Resolved
+2209,472,Phone,Account,7.68,1,3,2025-12-05,Resolved
+2210,542,Email,Account,12.81,1,5,2025-06-21,Resolved
+2211,265,Email,Billing,4.16,1,4,2025-12-12,Resolved
+2212,787,Live Chat,Billing,15.6,0,5,2025-12-04,Resolved
+2213,630,Phone,Account,12.73,1,4,2025-12-19,Resolved
+2214,288,Live Chat,Technical,7.1,1,4,2025-12-12,Resolved
+2215,162,Email,Cancellation,11.53,1,5,2025-12-10,Resolved
+2216,726,Phone,General Inquiry,13.93,1,4,2025-12-01,Resolved
+2217,866,Email,Cancellation,6.58,1,3,2025-08-18,Resolved
+2218,214,Email,General Inquiry,10.71,0,5,2025-12-04,Resolved
+2219,369,Live Chat,Account,4.46,1,4,2025-12-15,Resolved
+2220,30,Phone,General Inquiry,127.2,0,2,2025-12-27,Resolved
+2221,430,Phone,General Inquiry,35.13,0,3,2025-12-11,Resolved
+2222,752,Live Chat,Billing,16.01,0,5,2025-08-13,Resolved
+2223,410,Live Chat,Cancellation,39.33,0,1,2025-07-02,Resolved
+2224,880,Email,Account,1.68,1,5,2025-12-03,Resolved
+2225,922,Phone,General Inquiry,0.94,1,4,2025-12-03,Resolved
+2226,993,Live Chat,Account,8.17,1,5,2025-12-03,Resolved
+2227,849,Email,Billing,3.07,1,3,2025-07-28,Resolved
+2228,105,Live Chat,Technical,9.62,1,5,2025-12-08,Resolved
+2229,354,Phone,Billing,14.96,1,4,2025-12-12,Resolved
+2230,155,Email,Technical,30.58,0,2,2025-09-18,Resolved
+2231,395,Live Chat,Billing,3.9,1,4,2025-12-09,Resolved
+2232,106,Live Chat,Cancellation,18.17,1,4,2025-12-21,Resolved
+2233,561,Email,Account,12.36,1,4,2025-12-21,Resolved
+2234,928,Live Chat,Cancellation,17.24,1,5,2025-12-30,Resolved
+2235,711,Live Chat,General Inquiry,7.24,1,4,2025-12-05,Resolved
+2236,386,Phone,Cancellation,48.58,0,2,2025-12-22,Resolved
+2237,945,Phone,Account,10.98,1,4,2025-11-01,Resolved
+2238,358,Email,Technical,71.82,0,3,2025-12-10,Resolved
+2239,350,Phone,Cancellation,5.53,1,4,2025-12-09,Resolved
+2240,611,Live Chat,Account,25.61,1,3,2025-07-11,Resolved
+2241,139,Live Chat,Cancellation,11.48,1,4,2025-12-04,Resolved
+2242,854,Phone,Billing,8.78,1,4,2025-12-30,Resolved
+2243,835,Email,Billing,22.93,1,5,2025-10-21,Resolved
+2244,994,Live Chat,Billing,9.03,1,2,2025-12-24,Resolved
+2245,76,Live Chat,Cancellation,0.85,1,4,2025-11-09,Resolved
+2246,14,Email,Account,0.57,0,5,2025-12-10,Resolved
+2247,802,Live Chat,Technical,43.49,0,4,2025-12-29,Resolved
+2248,580,Email,Technical,41.69,1,5,2025-12-22,Resolved
+2249,839,Live Chat,Cancellation,80.43,0,3,2025-12-03,Resolved
+2250,60,Live Chat,General Inquiry,11.97,0,5,2025-12-26,Resolved
+2251,513,Phone,General Inquiry,3.34,1,5,2025-12-24,Resolved
+2252,735,Phone,Account,8.01,1,5,2025-12-28,Resolved
+2253,142,Email,Cancellation,12.32,1,5,2025-10-17,Resolved
+2254,912,Email,Billing,4.45,0,5,2025-12-11,Resolved
+2255,574,Email,General Inquiry,63.34,0,3,2025-12-05,Resolved
+2256,663,Live Chat,Billing,114.38,0,3,2025-12-13,Resolved
+2257,245,Phone,Technical,19.65,1,4,2025-12-22,Resolved
+2258,309,Email,Cancellation,12.05,0,4,2025-12-05,Resolved
+2259,332,Phone,General Inquiry,3.34,1,4,2025-12-19,Resolved
+2260,447,Live Chat,Billing,57.19,0,1,2025-12-21,Resolved
+2261,409,Phone,Cancellation,13.15,0,3,2025-12-15,Resolved
+2262,36,Live Chat,Billing,9.12,1,3,2025-12-26,Resolved
+2263,239,Email,Billing,19.71,1,4,2025-12-20,Resolved
+2264,396,Email,Account,6.78,1,4,2025-12-07,Resolved
+2265,722,Phone,Account,14.11,1,5,2025-12-12,Resolved
+2266,72,Phone,Technical,2.88,1,4,2025-07-25,Resolved
+2267,788,Live Chat,General Inquiry,36.13,0,3,2025-12-07,Resolved
+2268,82,Live Chat,Cancellation,10.97,1,4,2025-09-11,Resolved
+2269,654,Email,Account,38.81,0,4,2025-12-07,Resolved
+2270,787,Live Chat,Account,9.96,1,4,2025-12-05,Resolved
+2271,603,Email,Account,10.63,0,4,2025-12-12,Resolved
+2272,549,Phone,Billing,3.62,1,4,2025-12-08,Resolved
+2273,594,Live Chat,Cancellation,26.04,0,2,2025-07-21,Resolved
+2274,607,Live Chat,Cancellation,5.07,1,4,2025-12-03,Resolved
+2275,672,Email,Account,7.49,1,4,2025-12-23,Resolved
+2276,264,Phone,Account,12.2,0,4,2025-12-18,Resolved
+2277,108,Live Chat,General Inquiry,13.75,0,5,2025-12-23,Resolved
+2278,629,Email,Cancellation,2.21,1,5,2025-12-27,Resolved
+2279,897,Live Chat,Technical,9.67,1,5,2025-08-16,Resolved
+2280,765,Phone,Billing,26.98,0,3,2025-11-10,Resolved
+2281,679,Email,General Inquiry,8.34,1,5,2025-12-24,Resolved
+2282,828,Email,Cancellation,9.73,1,5,2025-12-08,Resolved
+2283,640,Live Chat,Cancellation,14.33,1,5,2025-06-29,Resolved
+2284,79,Phone,Technical,10.74,1,4,2025-12-05,Resolved
+2285,506,Live Chat,Billing,4.35,0,4,2025-12-29,Resolved
+2286,765,Phone,Account,11.75,1,4,2025-10-31,Resolved
+2287,827,Phone,Cancellation,32.92,0,2,2025-12-28,Resolved
+2288,287,Live Chat,Technical,4.26,1,5,2025-12-29,Resolved
+2289,438,Live Chat,Account,8.38,0,3,2025-12-07,Resolved
+2290,24,Email,General Inquiry,3.06,1,5,2025-12-28,Resolved
+2291,563,Live Chat,Technical,31.23,0,2,2025-08-04,Resolved
+2292,918,Email,Technical,11.11,1,5,2025-07-17,Resolved
+2293,682,Live Chat,Technical,5.21,1,5,2025-12-16,Resolved
+2294,442,Email,General Inquiry,13.36,1,5,2025-12-03,Resolved
+2295,572,Phone,Account,3.66,1,5,2025-12-19,Resolved
+2296,582,Email,General Inquiry,4.33,1,4,2025-12-19,Resolved
+2297,774,Live Chat,General Inquiry,2.83,1,5,2025-12-18,Resolved
+2298,308,Live Chat,Account,4.19,0,5,2025-12-11,Resolved
+2299,277,Live Chat,Billing,47.34,0,2,2025-12-05,Resolved
+2300,472,Phone,Technical,5.85,1,4,2025-12-14,Resolved
+2301,556,Live Chat,Account,19.42,1,4,2025-12-22,Resolved
+2302,732,Email,Technical,5.28,1,4,2025-12-04,Resolved
+2303,415,Phone,Billing,26.04,0,1,2025-12-13,Resolved
+2304,924,Live Chat,General Inquiry,4.37,1,5,2025-08-02,Resolved
+2305,296,Phone,Technical,12.67,1,3,2025-12-18,Resolved
+2306,81,Email,Cancellation,12.84,1,2,2025-08-28,Resolved
+2307,327,Phone,General Inquiry,124.94,0,3,2025-12-02,Resolved
+2308,522,Phone,Account,22.88,0,4,2025-08-28,Resolved
+2309,493,Live Chat,Cancellation,6.73,1,4,2025-12-21,Resolved
+2310,826,Live Chat,Billing,24.17,1,1,2025-12-05,Resolved
+2311,930,Phone,Cancellation,103.36,0,2,2025-12-30,Resolved
+2312,933,Live Chat,General Inquiry,2.39,1,4,2025-12-03,Resolved
+2313,517,Email,General Inquiry,5.25,1,4,2025-12-13,Resolved
+2314,184,Email,Billing,9.61,1,4,2025-12-13,Resolved
+2315,207,Phone,Technical,8.03,1,5,2025-12-30,Resolved
+2316,471,Live Chat,Billing,8.73,0,4,2025-11-17,Resolved
+2317,986,Live Chat,General Inquiry,3.31,1,5,2025-12-09,Resolved
+2318,587,Phone,Technical,49.6,0,4,2025-12-14,Resolved
+2319,286,Email,Account,2.94,1,3,2025-07-07,Resolved
+2320,540,Live Chat,Account,9.97,1,5,2025-12-11,Resolved
+2321,478,Phone,Cancellation,34.67,1,4,2025-12-08,Resolved
+2322,416,Email,General Inquiry,11.82,1,4,2025-12-22,Resolved
+2323,857,Phone,Technical,4.57,1,4,2025-12-10,Resolved
+2324,19,Live Chat,Cancellation,3.16,1,5,2025-11-03,Resolved
+2325,238,Email,Technical,9.68,0,3,2025-12-16,Resolved
+2326,248,Phone,Billing,5.71,1,3,2025-10-08,Resolved
+2327,423,Email,Billing,14.96,0,3,2025-12-02,Resolved
+2328,611,Live Chat,Technical,3.0,1,5,2025-07-09,Resolved
+2329,539,Email,Account,27.47,0,3,2025-12-17,Resolved
+2330,315,Live Chat,Cancellation,13.67,1,5,2025-10-10,Resolved
+2331,83,Live Chat,General Inquiry,14.73,1,4,2025-08-29,Resolved
+2332,151,Live Chat,Account,51.47,0,2,2025-12-30,Resolved
+2333,359,Phone,Account,7.86,0,5,2025-12-21,Resolved
+2334,945,Live Chat,Billing,5.9,0,3,2025-11-05,Resolved
+2335,569,Email,General Inquiry,7.04,1,4,2025-09-01,Resolved
+2336,496,Email,Technical,10.05,1,3,2025-12-12,Resolved
+2337,585,Email,Cancellation,11.12,1,5,2025-12-19,Resolved
+2338,522,Email,Cancellation,5.31,1,5,2025-08-22,Resolved
+2339,7,Phone,General Inquiry,1.61,1,3,2025-12-11,Resolved
+2340,30,Phone,General Inquiry,6.95,1,5,2025-12-14,Resolved
+2341,731,Live Chat,Cancellation,17.46,0,4,2025-12-02,Resolved
+2342,549,Email,Cancellation,13.96,1,3,2025-12-28,Resolved
+2343,870,Phone,Billing,40.43,0,2,2025-07-14,Resolved
+2344,852,Live Chat,Billing,86.1,1,2,2025-06-10,Resolved
+2345,285,Email,Account,26.03,0,3,2025-12-11,Resolved
+2346,163,Live Chat,Cancellation,48.55,1,3,2025-10-24,Resolved
+2347,214,Phone,Cancellation,26.23,0,4,2025-12-20,Resolved
+2348,309,Phone,Technical,67.35,0,2,2025-12-22,Resolved
+2349,838,Email,Account,77.54,0,3,2025-12-14,Resolved
+2350,194,Email,General Inquiry,31.54,0,2,2025-12-04,Resolved
+2351,632,Live Chat,Billing,24.69,1,1,2025-12-17,Resolved
+2352,37,Live Chat,Technical,9.92,1,4,2025-07-14,Resolved
+2353,256,Phone,General Inquiry,11.69,0,4,2025-12-16,Resolved
+2354,189,Phone,Billing,8.69,1,2,2025-12-28,Resolved
+2355,516,Phone,Technical,22.67,1,4,2025-12-02,Resolved
+2356,226,Phone,Account,5.93,0,3,2025-12-14,Resolved
+2357,72,Live Chat,Cancellation,10.06,1,4,2025-08-17,Resolved
+2358,225,Phone,Technical,1.16,1,5,2025-08-09,Resolved
+2359,216,Email,Cancellation,68.24,0,3,2025-12-14,Resolved
+2360,609,Email,Technical,9.77,1,4,2025-12-15,Resolved
+2361,212,Live Chat,Technical,19.21,0,4,2025-12-13,Resolved
+2362,453,Live Chat,Account,52.34,0,3,2025-12-03,Resolved
+2363,570,Email,Billing,16.45,1,4,2025-11-13,Resolved
+2364,626,Email,Cancellation,51.64,0,3,2025-12-23,Resolved
+2365,837,Email,Cancellation,3.52,0,4,2025-12-23,Resolved
+2366,570,Phone,General Inquiry,133.94,0,3,2025-11-09,Resolved
+2367,193,Phone,Technical,36.13,0,2,2025-12-11,Resolved
+2368,833,Email,Technical,15.02,0,4,2025-12-30,Resolved
+2369,615,Email,General Inquiry,50.66,1,3,2025-12-15,Resolved
+2370,807,Email,Billing,3.79,1,4,2025-12-27,Resolved
+2371,524,Phone,Account,9.13,1,4,2025-12-30,Resolved
+2372,353,Email,Account,51.64,0,4,2025-12-25,Resolved
+2373,195,Phone,Account,1.88,1,5,2025-12-23,Resolved
+2374,689,Email,Account,21.34,1,4,2025-12-28,Resolved
+2375,38,Live Chat,Cancellation,20.74,1,3,2025-12-05,Resolved
+2376,844,Live Chat,Billing,87.29,0,4,2025-11-23,Resolved
+2377,801,Phone,General Inquiry,2.5,1,5,2025-11-23,Resolved
+2378,773,Live Chat,General Inquiry,60.92,0,4,2025-11-27,Resolved
+2379,221,Phone,Billing,6.96,1,5,2025-12-05,Resolved
+2380,397,Email,General Inquiry,7.79,0,3,2025-12-06,Resolved
+2381,505,Email,Technical,3.59,1,3,2025-12-25,Resolved
+2382,360,Email,Billing,4.1,0,2,2025-12-08,Resolved
+2383,500,Live Chat,Technical,18.24,1,5,2025-12-01,Resolved
+2384,748,Live Chat,Cancellation,4.01,1,5,2025-10-03,Resolved
+2385,96,Phone,General Inquiry,25.54,1,3,2025-12-04,Resolved
+2386,411,Email,Cancellation,6.28,1,3,2025-12-05,Resolved
+2387,993,Email,General Inquiry,3.62,1,4,2025-12-05,Resolved
+2388,505,Phone,Technical,7.19,1,4,2025-12-19,Resolved
+2389,28,Email,General Inquiry,17.06,0,5,2025-12-25,Resolved
+2390,974,Email,Cancellation,9.23,1,5,2025-12-09,Resolved
+2391,752,Email,Billing,12.61,0,4,2025-08-24,Resolved
+2392,499,Phone,Billing,24.44,0,2,2025-06-29,Resolved
+2393,258,Email,Technical,35.96,0,4,2025-12-23,Resolved
+2394,102,Live Chat,Billing,8.93,1,4,2025-12-01,Resolved
+2395,677,Phone,Technical,4.29,1,3,2025-12-03,Resolved
+2396,155,Email,General Inquiry,13.15,1,5,2025-09-22,Resolved
+2397,728,Email,Technical,19.5,1,5,2025-12-05,Resolved
+2398,708,Live Chat,Cancellation,2.83,1,5,2025-12-03,Resolved
+2399,124,Phone,General Inquiry,5.0,0,5,2025-12-17,Resolved
+2400,505,Live Chat,Technical,5.93,1,5,2025-12-23,Resolved
+2401,808,Live Chat,Cancellation,9.9,0,3,2025-12-04,Resolved
+2402,462,Live Chat,Account,5.69,1,5,2025-12-09,Resolved
+2403,892,Live Chat,Technical,24.71,0,3,2025-12-11,Resolved
+2404,340,Live Chat,General Inquiry,2.45,1,5,2025-12-02,Resolved
+2405,806,Live Chat,Cancellation,2.51,1,4,2025-12-23,Resolved
+2406,3,Live Chat,Account,8.72,0,3,2025-12-20,Resolved
+2407,315,Email,General Inquiry,10.22,0,4,2025-10-21,Resolved
+2408,340,Phone,General Inquiry,2.84,1,5,2025-12-19,Resolved
+2409,730,Live Chat,Cancellation,6.64,1,4,2025-12-17,Resolved
+2410,198,Live Chat,General Inquiry,8.16,0,4,2025-12-17,Resolved
+2411,688,Email,Technical,8.22,1,4,2025-12-26,Resolved
+2412,557,Email,Technical,14.18,1,5,2025-11-11,Resolved
+2413,941,Email,Technical,6.29,1,5,2025-12-16,Resolved
+2414,186,Live Chat,Cancellation,53.4,0,1,2025-12-17,Resolved
+2415,450,Phone,General Inquiry,19.85,1,5,2025-07-06,Resolved
+2416,602,Phone,Cancellation,5.44,1,4,2025-12-16,Resolved
+2417,309,Email,Account,13.39,0,5,2025-12-04,Resolved
+2418,321,Email,Cancellation,13.79,1,4,2025-12-23,Resolved
+2419,433,Live Chat,Billing,41.05,0,2,2025-12-05,Resolved
+2420,268,Email,Technical,6.68,1,4,2025-12-01,Resolved
+2421,98,Email,Cancellation,26.24,0,2,2025-12-08,Resolved
+2422,179,Email,Billing,12.7,1,3,2025-11-08,Resolved
+2423,640,Email,General Inquiry,54.14,0,4,2025-06-14,Resolved
+2424,627,Phone,Billing,44.3,0,1,2025-12-12,Resolved
+2425,378,Live Chat,Cancellation,14.83,1,5,2025-12-08,Resolved
+2426,696,Email,Cancellation,9.37,0,4,2025-12-02,Resolved
+2427,636,Phone,General Inquiry,20.22,1,4,2025-12-12,Resolved
+2428,715,Email,Cancellation,10.17,1,5,2025-11-30,Resolved
+2429,270,Phone,Account,65.39,0,2,2025-12-28,Resolved
+2430,224,Email,Cancellation,13.18,1,3,2025-07-14,Resolved
+2431,649,Phone,Technical,8.12,1,4,2025-09-26,Resolved
+2432,586,Phone,Account,7.69,1,4,2025-12-26,Resolved
+2433,865,Phone,General Inquiry,3.62,1,4,2025-12-22,Resolved
+2434,191,Email,Billing,21.25,1,4,2025-12-24,Resolved
+2435,981,Email,Technical,5.37,1,4,2025-12-21,Resolved
+2436,771,Email,Billing,36.53,0,2,2025-11-14,Resolved
+2437,148,Live Chat,Account,3.34,1,4,2025-12-17,Resolved
+2438,659,Email,Cancellation,13.84,1,5,2025-12-18,Resolved
+2439,575,Phone,Billing,38.48,0,2,2025-12-07,Resolved
+2440,728,Phone,Account,1.42,1,4,2025-12-19,Resolved
+2441,655,Phone,Account,91.68,0,4,2025-06-08,Resolved
+2442,607,Email,Cancellation,7.96,1,4,2025-12-08,Resolved
+2443,504,Phone,Technical,14.03,1,5,2025-12-23,Resolved
+2444,713,Live Chat,Billing,21.57,1,5,2025-12-12,Resolved
+2445,154,Live Chat,Billing,25.18,0,3,2025-12-16,Resolved
+2446,587,Email,Account,16.02,1,5,2025-12-20,Resolved
+2447,250,Phone,Account,33.03,0,3,2025-10-17,Resolved
+2448,554,Email,General Inquiry,20.47,1,4,2025-12-19,Resolved
+2449,866,Live Chat,Account,70.87,1,3,2025-08-26,Resolved
+2450,23,Phone,Billing,20.54,1,2,2025-08-07,Resolved
+2451,861,Live Chat,Cancellation,86.89,0,3,2025-12-15,Resolved
+2452,619,Live Chat,Billing,30.0,0,3,2025-12-27,Resolved
+2453,944,Email,Technical,2.0,1,5,2025-12-08,Resolved
+2454,258,Phone,Cancellation,165.85,0,3,2025-12-24,Resolved
+2455,61,Phone,Technical,6.86,0,5,2025-12-28,Resolved
+2456,612,Email,Account,54.36,0,2,2025-12-14,Resolved
+2457,311,Live Chat,Account,12.51,1,3,2025-12-26,Resolved
+2458,901,Phone,General Inquiry,35.2,0,1,2025-12-07,Resolved
+2459,51,Email,Technical,6.12,1,4,2025-09-25,Resolved
+2460,508,Phone,General Inquiry,22.78,0,4,2025-10-24,Resolved
+2461,823,Live Chat,Cancellation,9.46,1,4,2025-08-17,Resolved
+2462,589,Phone,Cancellation,59.09,0,3,2025-12-19,Resolved
+2463,47,Live Chat,Billing,18.89,1,3,2025-12-03,Resolved
+2464,107,Live Chat,Billing,31.06,0,1,2025-10-13,Resolved
+2465,656,Phone,Cancellation,1.4,1,5,2025-12-14,Resolved
+2466,72,Live Chat,Account,11.18,1,4,2025-08-19,Resolved
+2467,124,Phone,Technical,18.37,1,3,2025-12-21,Resolved
+2468,274,Phone,General Inquiry,15.24,1,4,2025-12-19,Resolved
+2469,494,Live Chat,Technical,31.85,0,3,2025-09-04,Resolved
+2470,992,Email,Account,8.45,1,4,2025-12-24,Resolved
+2471,6,Live Chat,Cancellation,12.79,1,5,2025-12-01,Resolved
+2472,274,Phone,General Inquiry,39.7,0,3,2025-12-11,Resolved
+2473,988,Phone,General Inquiry,1.25,1,5,2025-12-21,Resolved
+2474,504,Live Chat,Cancellation,21.96,1,4,2025-12-27,Resolved
+2475,778,Phone,Billing,8.72,1,4,2025-12-13,Resolved
+2476,261,Live Chat,Billing,4.89,1,5,2025-12-17,Resolved
+2477,640,Phone,Cancellation,17.06,1,5,2025-06-16,Resolved
+2478,324,Email,Account,41.57,0,4,2025-10-15,Resolved
+2479,88,Phone,Billing,34.44,0,2,2025-12-11,Resolved
+2480,295,Email,Cancellation,10.64,1,4,2025-12-05,Resolved
+2481,2,Live Chat,General Inquiry,29.25,0,1,2025-07-15,Resolved
+2482,515,Email,Billing,29.02,0,2,2025-09-19,Resolved
+2483,370,Phone,General Inquiry,11.16,1,5,2025-12-20,Resolved
+2484,380,Live Chat,Technical,6.09,1,5,2025-12-02,Resolved
+2485,74,Email,Technical,6.45,0,4,2025-12-18,Resolved
+2486,314,Phone,Cancellation,28.16,0,4,2025-12-10,Resolved
+2487,630,Phone,Technical,11.68,0,4,2025-12-01,Resolved
+2488,129,Phone,Billing,4.28,1,3,2025-12-20,Resolved
+2489,556,Live Chat,General Inquiry,2.26,1,4,2025-12-27,Resolved
+2490,84,Email,Technical,27.99,0,2,2025-12-24,Resolved
+2491,219,Phone,Billing,7.05,1,4,2025-12-23,Resolved
+2492,441,Email,Cancellation,16.95,0,5,2025-07-30,Resolved
+2493,51,Phone,Technical,42.09,0,3,2025-09-11,Resolved
+2494,72,Live Chat,Cancellation,3.29,0,4,2025-08-15,Resolved
+2495,158,Email,Billing,11.64,1,4,2025-12-28,Resolved
+2496,516,Phone,Account,10.27,0,3,2025-12-26,Resolved
+2497,562,Email,Account,17.81,0,5,2025-12-22,Resolved
+2498,877,Email,General Inquiry,42.06,0,3,2025-12-19,Resolved
+2499,367,Live Chat,Account,3.22,0,3,2025-11-08,Resolved
+2500,377,Live Chat,General Inquiry,21.54,0,4,2025-12-09,Resolved
+2501,642,Live Chat,Technical,34.18,0,3,2025-12-09,Resolved
+2502,722,Phone,Account,10.11,1,5,2025-12-10,Resolved
+2503,445,Phone,General Inquiry,10.62,1,3,2025-11-25,Resolved
+2504,214,Live Chat,Billing,18.51,1,4,2025-12-21,Resolved
+2505,909,Phone,General Inquiry,17.2,1,3,2025-11-25,Resolved
+2506,583,Live Chat,Cancellation,21.81,1,4,2025-12-15,Resolved
+2507,118,Email,Cancellation,21.35,1,5,2025-12-30,Resolved
+2508,233,Email,Technical,4.56,1,4,2025-12-24,Resolved
+2509,441,Phone,General Inquiry,32.79,0,3,2025-07-09,Resolved
+2510,859,Email,General Inquiry,39.13,0,3,2025-12-15,Resolved
+2511,344,Email,Technical,14.67,0,4,2025-12-10,Resolved
+2512,982,Email,Account,2.73,0,5,2025-12-15,Resolved
+2513,46,Email,Billing,10.86,0,4,2025-12-14,Resolved
+2514,787,Live Chat,Technical,14.8,1,4,2025-12-21,Resolved
+2515,828,Phone,Billing,3.88,1,4,2025-12-24,Resolved
+2516,935,Live Chat,Account,8.5,0,4,2025-12-23,Resolved
+2517,18,Email,Account,2.98,1,5,2025-12-07,Resolved
+2518,821,Email,Account,22.36,1,5,2025-12-01,Resolved
+2519,848,Phone,Cancellation,14.38,1,5,2025-12-28,Resolved
+2520,537,Live Chat,General Inquiry,2.35,1,4,2025-12-14,Resolved
+2521,973,Live Chat,Billing,17.31,1,3,2025-12-16,Resolved
+2522,675,Live Chat,Technical,11.51,1,3,2025-12-14,Resolved
+2523,517,Phone,Technical,20.42,0,3,2025-12-24,Resolved
+2524,217,Live Chat,General Inquiry,8.24,1,5,2025-12-30,Resolved
+2525,125,Email,Billing,5.47,1,2,2025-12-24,Resolved
+2526,397,Phone,Billing,5.64,1,5,2025-12-25,Resolved
+2527,322,Email,Billing,7.11,1,3,2025-12-29,Resolved
+2528,177,Email,Cancellation,12.41,0,5,2025-12-20,Resolved
+2529,323,Phone,Account,14.13,1,3,2025-12-10,Resolved
+2530,50,Live Chat,General Inquiry,10.07,1,4,2025-12-02,Resolved
+2531,890,Email,Technical,7.98,1,5,2025-12-11,Resolved
+2532,136,Live Chat,Technical,8.57,0,5,2025-11-10,Resolved
+2533,594,Phone,Account,149.56,0,3,2025-07-26,Resolved
+2534,843,Live Chat,Billing,5.64,1,2,2025-12-21,Resolved
+2535,437,Email,General Inquiry,6.97,1,3,2025-08-28,Resolved
+2536,651,Live Chat,General Inquiry,328.28,0,4,2025-11-05,Resolved
+2537,789,Email,Billing,18.56,1,4,2025-12-11,Resolved
+2538,805,Phone,General Inquiry,3.06,1,4,2025-12-16,Resolved
+2539,946,Live Chat,Account,28.3,0,3,2025-12-17,Resolved
+2540,991,Live Chat,Technical,4.9,1,3,2025-09-04,Resolved
+2541,339,Email,General Inquiry,30.24,0,3,2025-12-18,Resolved
+2542,241,Email,Account,9.87,1,4,2025-12-11,Resolved
+2543,701,Phone,Technical,7.85,1,5,2025-12-03,Resolved
+2544,391,Phone,General Inquiry,60.9,0,2,2025-12-16,Resolved
+2545,927,Email,Cancellation,21.46,1,3,2025-10-29,Resolved
+2546,11,Email,Billing,32.23,1,2,2025-12-02,Resolved
+2547,436,Email,Cancellation,18.82,0,5,2025-12-21,Resolved
+2548,849,Email,Cancellation,7.81,1,5,2025-08-07,Resolved
+2549,633,Phone,Technical,22.45,1,4,2025-12-14,Resolved
+2550,555,Email,Account,40.82,1,4,2025-12-07,Resolved
+2551,339,Live Chat,General Inquiry,13.94,1,4,2025-12-23,Resolved
+2552,721,Live Chat,Billing,73.82,1,2,2025-12-22,Resolved
+2553,738,Email,Cancellation,28.52,1,3,2025-12-22,Resolved
+2554,23,Live Chat,General Inquiry,15.06,1,5,2025-07-26,Resolved
+2555,520,Phone,General Inquiry,15.67,0,5,2025-12-02,Resolved
+2556,306,Email,Technical,13.97,0,4,2025-07-21,Resolved
+2557,133,Email,Technical,3.49,0,3,2025-12-24,Resolved
+2558,916,Phone,General Inquiry,11.13,1,5,2025-12-05,Resolved
+2559,124,Live Chat,Account,15.2,1,4,2025-12-21,Resolved
+2560,121,Email,Account,8.04,1,4,2025-12-04,Resolved
+2561,86,Email,Account,17.08,0,5,2025-12-01,Resolved
+2562,127,Phone,Account,12.44,1,5,2025-09-30,Resolved
+2563,834,Live Chat,Cancellation,26.41,0,4,2025-12-02,Resolved
+2564,753,Email,Account,23.64,0,4,2025-12-26,Resolved
+2565,851,Live Chat,Technical,14.4,1,5,2025-12-11,Resolved
+2566,956,Phone,Account,3.1,1,4,2025-12-29,Resolved
+2567,206,Email,Cancellation,73.02,1,3,2025-10-28,Resolved
+2568,706,Live Chat,General Inquiry,10.57,1,5,2025-12-20,Resolved
+2569,507,Email,Account,11.24,1,4,2025-12-01,Resolved
+2570,131,Phone,Cancellation,8.65,1,4,2025-12-16,Resolved
+2571,853,Phone,Account,7.48,1,4,2025-12-08,Resolved
+2572,201,Live Chat,Cancellation,57.06,0,4,2025-12-21,Resolved
+2573,292,Live Chat,Technical,48.72,0,2,2025-11-19,Resolved
+2574,958,Live Chat,Account,19.0,1,5,2025-12-08,Resolved
+2575,549,Phone,Billing,10.94,1,2,2025-12-24,Resolved
+2576,875,Email,Technical,22.63,1,5,2025-12-09,Resolved
+2577,679,Email,Cancellation,13.12,1,4,2025-12-17,Resolved
+2578,415,Phone,Billing,10.07,1,4,2025-12-01,Resolved
+2579,330,Phone,Technical,17.08,1,4,2025-12-20,Resolved
+2580,231,Email,Cancellation,7.84,1,4,2025-07-07,Resolved
+2581,221,Email,General Inquiry,15.68,1,4,2025-12-08,Resolved
+2582,265,Phone,Account,14.94,1,4,2025-12-07,Resolved
+2583,266,Live Chat,Account,22.26,1,5,2025-12-27,Resolved
+2584,669,Live Chat,Account,6.56,0,3,2025-12-08,Resolved
+2585,21,Live Chat,Cancellation,24.78,0,3,2025-12-16,Resolved
+2586,65,Phone,Account,4.92,1,5,2025-12-01,Resolved
+2587,683,Live Chat,Billing,6.87,1,5,2025-12-07,Resolved
+2588,285,Phone,Account,7.18,0,4,2025-12-07,Resolved
+2589,287,Phone,Technical,4.17,0,4,2025-12-20,Resolved
+2590,733,Email,Cancellation,33.64,0,3,2025-12-22,Resolved
+2591,865,Phone,Billing,4.62,1,2,2025-12-07,Resolved
+2592,40,Email,Cancellation,6.06,1,3,2025-12-30,Resolved
+2593,175,Phone,Billing,42.75,1,2,2025-12-13,Resolved
+2594,595,Live Chat,General Inquiry,6.89,1,4,2025-12-01,Resolved
+2595,29,Phone,Cancellation,10.09,1,3,2025-12-01,Resolved
+2596,924,Email,Billing,4.43,1,4,2025-08-05,Resolved
+2597,325,Live Chat,General Inquiry,28.02,0,3,2025-12-16,Resolved
+2598,440,Live Chat,Account,28.41,0,3,2025-09-17,Resolved
+2599,55,Phone,Cancellation,25.51,0,2,2025-11-22,Resolved
+2600,657,Email,Billing,20.85,0,4,2025-12-07,Resolved
+2601,222,Email,Billing,13.11,0,4,2025-12-25,Resolved
+2602,347,Email,General Inquiry,7.21,0,4,2025-08-14,Resolved
+2603,616,Live Chat,Account,5.39,1,5,2025-12-20,Resolved
+2604,141,Email,Cancellation,44.25,1,2,2025-12-08,Resolved
+2605,285,Phone,General Inquiry,26.17,0,3,2025-12-12,Resolved
+2606,659,Live Chat,Account,6.09,1,5,2025-12-03,Resolved
+2607,507,Live Chat,Technical,12.68,1,5,2025-12-07,Resolved
+2608,961,Email,General Inquiry,9.02,1,5,2025-12-03,Resolved
+2609,237,Live Chat,Billing,3.94,1,4,2025-12-26,Resolved
+2610,448,Live Chat,Account,14.55,1,4,2025-12-19,Resolved
+2611,371,Phone,General Inquiry,8.04,1,4,2025-12-17,Resolved
+2612,341,Email,Technical,4.7,1,3,2025-12-30,Resolved
+2613,265,Live Chat,Technical,2.78,1,3,2025-12-30,Resolved
+2614,564,Phone,Account,2.55,1,4,2025-12-29,Resolved
+2615,92,Phone,Billing,8.4,1,4,2025-12-07,Resolved
+2616,113,Phone,Billing,11.19,1,5,2025-12-17,Resolved
+2617,965,Email,Technical,5.08,1,5,2025-12-08,Resolved
+2618,157,Phone,General Inquiry,23.35,1,4,2025-12-05,Resolved
+2619,530,Email,Technical,11.41,1,5,2025-07-15,Resolved
+2620,224,Email,Cancellation,21.69,0,4,2025-07-17,Resolved
+2621,448,Phone,Account,10.15,1,5,2025-12-24,Resolved
+2622,141,Email,Cancellation,5.54,1,5,2025-12-18,Resolved
+2623,807,Live Chat,Technical,13.66,1,5,2025-12-02,Resolved
+2624,464,Live Chat,General Inquiry,3.45,1,4,2025-12-21,Resolved
+2625,450,Phone,Technical,20.89,1,5,2025-07-03,Resolved
+2626,99,Phone,Cancellation,4.77,0,3,2025-12-15,Resolved
+2627,468,Email,General Inquiry,30.52,0,4,2025-12-30,Resolved
+2628,222,Email,Account,8.68,1,4,2025-12-06,Resolved
+2629,422,Live Chat,Cancellation,35.25,0,3,2025-12-29,Resolved
+2630,748,Phone,Billing,3.96,1,2,2025-09-14,Resolved
+2631,156,Live Chat,Account,6.19,0,4,2025-12-17,Resolved
+2632,122,Email,Technical,17.83,0,5,2025-12-26,Resolved
+2633,667,Email,General Inquiry,39.27,0,3,2025-12-15,Resolved
+2634,177,Phone,General Inquiry,64.5,0,3,2025-12-20,Resolved
+2635,254,Live Chat,Cancellation,12.7,1,4,2025-12-28,Resolved
+2636,67,Phone,General Inquiry,76.53,0,4,2025-06-19,Resolved
+2637,283,Live Chat,General Inquiry,9.12,1,4,2025-12-29,Resolved
+2638,182,Email,Cancellation,36.55,0,2,2025-12-14,Resolved
+2639,589,Live Chat,Account,4.75,0,4,2025-12-24,Resolved
+2640,527,Phone,Technical,18.55,0,5,2025-12-06,Resolved
+2641,120,Email,General Inquiry,1.17,1,5,2025-12-02,Resolved
+2642,282,Phone,Billing,3.97,1,4,2025-12-03,Resolved
+2643,246,Live Chat,Billing,19.43,1,5,2025-12-02,Resolved
+2644,207,Live Chat,General Inquiry,3.28,0,5,2025-12-27,Resolved
+2645,473,Email,Billing,18.67,1,4,2025-12-15,Resolved
+2646,274,Live Chat,Billing,30.16,0,3,2025-12-24,Resolved
+2647,887,Email,Account,7.38,1,5,2025-12-28,Resolved
+2648,712,Phone,Account,4.62,1,5,2025-11-07,Resolved
+2649,376,Phone,Billing,7.58,1,2,2025-12-18,Resolved
+2650,830,Live Chat,Technical,4.64,0,5,2025-12-22,Resolved
+2651,56,Phone,Technical,11.01,1,4,2025-12-27,Resolved
+2652,312,Email,Technical,13.49,1,4,2025-12-18,Resolved
+2653,760,Phone,Billing,8.97,0,4,2025-12-26,Resolved
+2654,755,Live Chat,Cancellation,65.0,0,2,2025-12-29,Resolved
+2655,94,Live Chat,Account,5.93,1,3,2025-08-08,Resolved
+2656,60,Email,General Inquiry,48.98,0,4,2025-12-29,Resolved
+2657,132,Phone,Billing,4.3,1,4,2025-12-02,Resolved
+2658,5,Email,Cancellation,13.1,0,2,2025-12-05,Resolved
+2659,115,Phone,General Inquiry,39.77,1,2,2025-07-18,Resolved
+2660,715,Phone,Account,37.76,0,4,2025-12-17,Resolved
+2661,760,Live Chat,Cancellation,8.0,1,4,2025-12-17,Resolved
+2662,218,Email,Account,21.22,1,5,2025-12-06,Resolved
+2663,673,Live Chat,Account,18.56,1,5,2025-12-13,Resolved
+2664,127,Live Chat,General Inquiry,7.1,1,3,2025-10-12,Resolved
+2665,69,Phone,Account,22.55,1,4,2025-12-06,Resolved
+2666,665,Phone,Account,78.45,0,3,2025-06-27,Resolved
+2667,946,Phone,General Inquiry,19.53,0,3,2025-12-01,Resolved
+2668,328,Email,Account,21.46,1,3,2025-12-27,Resolved
+2669,248,Live Chat,Billing,23.86,1,3,2025-09-23,Resolved
+2670,954,Phone,Cancellation,2.83,1,4,2025-12-30,Resolved
+2671,292,Email,Cancellation,19.3,1,5,2025-10-25,Resolved
+2672,899,Phone,Technical,4.41,1,5,2025-12-20,Resolved
+2673,394,Live Chat,Cancellation,6.75,1,5,2025-12-30,Resolved
+2674,894,Live Chat,Billing,105.84,0,3,2025-08-05,Resolved
+2675,496,Email,Technical,9.46,1,4,2025-12-01,Resolved
+2676,261,Live Chat,General Inquiry,5.81,1,5,2025-12-03,Resolved
+2677,161,Live Chat,Cancellation,38.57,0,3,2025-12-16,Resolved
+2678,381,Email,Cancellation,4.72,1,4,2025-12-29,Resolved
+2679,749,Phone,Cancellation,7.79,1,5,2025-12-24,Resolved
+2680,643,Live Chat,Billing,42.48,0,1,2025-12-30,Resolved
+2681,289,Email,General Inquiry,12.71,1,3,2025-12-29,Resolved
+2682,771,Phone,Technical,2.56,1,5,2025-12-06,Resolved
+2683,402,Phone,Cancellation,20.99,1,4,2025-12-14,Resolved
+2684,544,Email,General Inquiry,8.2,1,3,2025-12-08,Resolved
+2685,859,Email,Technical,56.82,0,2,2025-12-13,Resolved
+2686,190,Phone,Cancellation,6.64,1,4,2025-12-24,Resolved
+2687,242,Email,Billing,34.86,0,3,2025-12-12,Resolved
+2688,770,Email,Cancellation,71.93,0,4,2025-12-24,Resolved
+2689,422,Email,Account,5.2,0,5,2025-12-17,Resolved
+2690,908,Email,Billing,10.04,1,3,2025-12-04,Resolved
+2691,806,Phone,Cancellation,17.97,1,3,2025-12-26,Resolved
+2692,232,Email,General Inquiry,5.17,1,3,2025-12-04,Resolved
+2693,405,Phone,Billing,15.96,1,5,2025-12-22,Resolved
+2694,415,Live Chat,General Inquiry,9.73,1,5,2025-12-10,Resolved
+2695,642,Phone,General Inquiry,9.53,0,4,2025-12-23,Resolved
+2696,79,Live Chat,Account,12.79,1,4,2025-12-26,Resolved
+2697,362,Email,General Inquiry,13.08,1,4,2025-12-17,Resolved
+2698,960,Live Chat,Technical,14.35,1,3,2025-12-19,Resolved
+2699,299,Email,Cancellation,6.69,0,5,2025-12-15,Resolved
+2700,33,Email,Cancellation,6.99,1,4,2025-12-23,Resolved
+2701,902,Live Chat,Account,10.82,0,3,2025-09-04,Resolved
+2702,297,Phone,General Inquiry,11.65,0,5,2025-10-17,Resolved
+2703,822,Live Chat,General Inquiry,7.86,1,4,2025-12-05,Resolved
+2704,413,Live Chat,Cancellation,16.84,1,4,2025-12-07,Resolved
+2705,354,Phone,Account,1.98,1,4,2025-12-09,Resolved
+2706,437,Email,General Inquiry,5.87,1,5,2025-08-30,Resolved
+2707,938,Phone,Account,9.21,1,4,2025-09-27,Resolved
+2708,538,Phone,Cancellation,5.18,1,4,2025-12-04,Resolved
+2709,408,Phone,Billing,62.13,0,3,2025-12-28,Resolved
+2710,593,Email,Technical,12.41,0,5,2025-09-01,Resolved
+2711,112,Live Chat,General Inquiry,14.54,1,5,2025-12-25,Resolved
+2712,311,Phone,Account,7.51,1,5,2025-12-07,Resolved
+2713,4,Live Chat,Account,11.99,1,4,2025-12-03,Resolved
+2714,117,Phone,General Inquiry,3.61,1,5,2025-12-29,Resolved
+2715,590,Phone,Technical,10.28,1,3,2025-12-06,Resolved
+2716,621,Email,Technical,4.77,1,4,2025-12-20,Resolved
+2717,18,Live Chat,Billing,9.23,0,4,2025-12-02,Resolved
+2718,527,Email,Technical,0.94,1,5,2025-12-30,Resolved
+2719,251,Email,Account,3.94,0,4,2025-12-25,Resolved
+2720,39,Live Chat,Cancellation,52.66,0,3,2025-06-13,Resolved
+2721,707,Phone,Technical,27.95,0,1,2025-12-07,Resolved
+2722,203,Phone,Account,45.56,0,3,2025-12-28,Resolved
+2723,639,Email,Technical,48.8,0,2,2025-12-26,Resolved
+2724,8,Email,General Inquiry,23.88,1,5,2025-12-20,Resolved
+2725,129,Phone,Account,7.75,0,4,2025-12-29,Resolved
+2726,212,Email,Billing,4.32,1,4,2025-12-07,Resolved
+2727,265,Phone,Cancellation,38.35,1,3,2025-12-10,Resolved
+2728,440,Live Chat,Technical,13.0,1,3,2025-09-19,Resolved
+2729,503,Phone,General Inquiry,147.53,0,2,2025-08-11,Resolved
+2730,203,Phone,Technical,8.46,1,5,2025-12-11,Resolved
+2731,165,Email,General Inquiry,87.61,0,3,2025-12-13,Resolved
+2732,482,Phone,Cancellation,10.41,1,2,2025-12-10,Resolved
+2733,906,Live Chat,Billing,46.34,0,2,2025-11-02,Resolved
+2734,345,Phone,Cancellation,66.47,0,4,2025-12-11,Resolved
+2735,566,Live Chat,Cancellation,4.38,1,5,2025-12-11,Resolved
+2736,489,Live Chat,Account,7.5,1,5,2025-12-11,Resolved
+2737,492,Live Chat,Billing,4.34,1,3,2025-12-04,Resolved
+2738,931,Phone,Account,3.56,1,5,2025-12-20,Resolved
+2739,867,Email,Cancellation,23.74,1,4,2025-12-04,Resolved
+2740,780,Email,Billing,10.01,0,5,2025-12-30,Resolved
+2741,340,Live Chat,Technical,12.84,1,4,2025-12-16,Resolved
+2742,54,Phone,Cancellation,21.25,1,3,2025-12-17,Resolved
+2743,370,Live Chat,Account,1.9,0,5,2025-12-04,Resolved
+2744,825,Live Chat,General Inquiry,44.11,0,3,2025-12-29,Resolved
+2745,591,Phone,Technical,8.59,1,4,2025-12-24,Resolved
+2746,466,Email,Cancellation,20.75,1,3,2025-12-16,Resolved
+2747,979,Live Chat,Account,22.66,0,5,2025-08-28,Resolved
+2748,432,Email,Technical,47.98,0,2,2025-12-17,Resolved
+2749,417,Phone,General Inquiry,10.97,0,5,2025-12-11,Resolved
+2750,633,Email,Cancellation,1.46,1,4,2025-12-25,Resolved
+2751,643,Email,Account,12.9,0,4,2025-12-02,Resolved
+2752,276,Phone,Technical,14.89,1,5,2025-09-30,Resolved
+2753,328,Phone,General Inquiry,4.33,1,4,2025-12-29,Resolved
+2754,995,Phone,Billing,14.12,1,4,2025-12-09,Resolved
+2755,706,Phone,Billing,8.49,0,3,2025-12-27,Resolved
+2756,137,Phone,Billing,3.18,0,3,2025-12-14,Resolved
+2757,112,Email,Cancellation,23.84,1,5,2025-12-09,Resolved
+2758,188,Email,Billing,6.93,1,3,2025-12-03,Resolved
+2759,343,Live Chat,Cancellation,8.11,1,4,2025-12-28,Resolved
+2760,197,Live Chat,Billing,7.67,1,3,2025-12-22,Resolved
+2761,261,Phone,Cancellation,41.91,0,3,2025-12-10,Resolved
+2762,155,Email,Cancellation,11.69,1,5,2025-09-30,Resolved
+2763,735,Live Chat,General Inquiry,13.19,0,4,2025-12-09,Resolved
+2764,797,Live Chat,Technical,7.84,0,4,2025-12-25,Resolved
+2765,119,Email,Billing,19.35,1,5,2025-12-26,Resolved
+2766,313,Email,Cancellation,46.96,0,3,2025-12-14,Resolved
+2767,925,Email,Account,23.29,0,4,2025-07-02,Resolved
+2768,328,Live Chat,General Inquiry,24.21,0,3,2025-12-24,Resolved
+2769,843,Live Chat,Billing,22.34,1,4,2025-12-04,Resolved
+2770,41,Phone,Account,3.06,1,4,2025-12-04,Resolved
+2771,296,Email,Billing,5.07,1,5,2025-12-28,Resolved
+2772,914,Phone,Account,9.92,0,5,2025-12-21,Resolved
+2773,468,Email,Billing,5.9,1,5,2025-12-14,Resolved
+2774,653,Email,Cancellation,4.2,1,5,2025-12-16,Resolved
+2775,70,Email,Cancellation,1.87,1,4,2025-12-23,Resolved
+2776,851,Email,Billing,3.17,1,4,2025-12-15,Resolved
+2777,228,Email,Account,9.43,1,5,2025-12-02,Resolved
+2778,893,Live Chat,Account,11.37,1,3,2025-12-21,Resolved
+2779,484,Phone,Cancellation,5.51,0,5,2025-12-24,Resolved
+2780,614,Phone,Account,13.18,1,4,2025-12-08,Resolved
+2781,419,Phone,Account,7.89,1,4,2025-12-13,Resolved
+2782,928,Live Chat,General Inquiry,36.25,0,2,2025-12-10,Resolved
+2783,820,Live Chat,Account,10.36,1,3,2025-11-12,Resolved
+2784,788,Phone,General Inquiry,24.44,0,4,2025-12-08,Resolved
+2785,300,Live Chat,General Inquiry,14.93,0,5,2025-12-09,Resolved
+2786,803,Phone,General Inquiry,3.0,1,4,2025-12-12,Resolved
+2787,172,Email,General Inquiry,11.13,0,5,2025-12-17,Resolved
+2788,928,Live Chat,Cancellation,3.54,0,4,2025-12-17,Resolved
+2789,761,Live Chat,Account,10.93,1,5,2025-12-23,Resolved
+2790,506,Phone,Account,5.78,1,5,2025-12-17,Resolved
+2791,197,Phone,Technical,17.85,1,5,2025-12-12,Resolved
+2792,46,Live Chat,General Inquiry,3.18,1,4,2025-12-09,Resolved
+2793,209,Phone,Cancellation,12.36,1,5,2025-12-07,Resolved
+2794,729,Phone,General Inquiry,21.59,1,5,2025-12-11,Resolved
+2795,621,Live Chat,Cancellation,30.19,0,3,2025-12-09,Resolved
+2796,259,Email,Account,5.67,1,3,2025-12-17,Resolved
+2797,300,Phone,Technical,12.4,0,4,2025-12-20,Resolved
+2798,995,Live Chat,General Inquiry,14.65,1,5,2025-12-26,Resolved
+2799,889,Email,Cancellation,57.23,0,4,2025-12-23,Resolved
+2800,771,Email,General Inquiry,2.77,1,4,2025-11-20,Resolved
+2801,413,Phone,Account,4.9,1,5,2025-12-24,Resolved
+2802,762,Email,Account,201.23,0,4,2025-12-28,Resolved
+2803,205,Phone,Billing,9.27,1,2,2025-12-22,Resolved
+2804,13,Email,Billing,1.84,0,3,2025-12-01,Resolved
+2805,178,Phone,Cancellation,6.8,1,5,2025-09-29,Resolved
+2806,832,Phone,Technical,0.76,1,5,2025-12-26,Resolved
+2807,204,Email,Billing,15.5,0,3,2025-08-05,Resolved
+2808,794,Phone,Cancellation,27.38,0,3,2025-12-19,Resolved
+2809,734,Email,Cancellation,4.9,1,5,2025-11-14,Resolved
+2810,836,Email,Billing,7.61,1,2,2025-12-23,Resolved
+2811,176,Phone,Account,30.68,1,3,2025-12-18,Resolved
+2812,500,Email,Account,2.12,1,4,2025-12-22,Resolved
+2813,869,Live Chat,Billing,3.25,1,2,2025-12-23,Resolved
+2814,460,Email,Cancellation,9.7,1,4,2025-12-21,Resolved
+2815,435,Phone,Technical,5.74,1,4,2025-07-21,Resolved
+2816,606,Email,General Inquiry,9.08,1,4,2025-12-09,Resolved
+2817,680,Phone,Billing,3.44,0,4,2025-12-07,Resolved
+2818,948,Email,General Inquiry,15.09,1,3,2025-12-25,Resolved
+2819,456,Live Chat,Billing,10.49,1,3,2025-08-11,Resolved
+2820,938,Email,Cancellation,21.1,0,4,2025-10-07,Resolved
+2821,138,Phone,Cancellation,14.89,1,5,2025-10-28,Resolved
+2822,638,Live Chat,Account,14.98,1,4,2025-12-27,Resolved
+2823,47,Phone,Technical,2.87,1,4,2025-12-18,Resolved
+2824,537,Live Chat,Billing,19.94,0,3,2025-12-21,Resolved
+2825,933,Email,Technical,8.75,1,4,2025-12-20,Resolved
+2826,774,Email,Cancellation,10.31,1,5,2025-12-02,Resolved
+2827,713,Live Chat,Cancellation,34.75,0,3,2025-12-14,Resolved
+2828,262,Email,Billing,5.93,1,3,2025-12-19,Resolved
+2829,812,Phone,Billing,47.05,0,1,2025-08-27,Resolved
+2830,705,Email,Account,51.65,0,2,2025-12-07,Resolved
+2831,551,Phone,Account,25.86,0,3,2025-12-26,Resolved
+2832,841,Phone,General Inquiry,4.57,0,4,2025-12-17,Resolved
+2833,206,Live Chat,Cancellation,1.37,0,4,2025-11-04,Resolved
+2834,72,Phone,Account,35.83,1,4,2025-08-10,Resolved
+2835,899,Live Chat,Account,13.62,1,4,2025-12-20,Resolved
+2836,259,Live Chat,Cancellation,5.78,1,5,2025-12-06,Resolved
+2837,734,Live Chat,Account,39.39,0,2,2025-11-12,Resolved
+2838,706,Live Chat,Cancellation,5.15,0,4,2025-12-30,Resolved
+2839,245,Phone,Billing,7.97,1,2,2025-12-05,Resolved
+2840,208,Phone,General Inquiry,20.59,1,4,2025-12-05,Resolved
+2841,929,Email,General Inquiry,4.0,0,3,2025-11-15,Resolved
+2842,116,Email,Account,10.92,0,5,2025-12-16,Resolved
+2843,39,Phone,Account,36.2,1,3,2025-07-01,Resolved
+2844,824,Phone,Account,15.05,0,5,2025-12-20,Resolved
+2845,367,Email,General Inquiry,42.41,0,3,2025-11-30,Resolved
+2846,978,Live Chat,Billing,37.85,1,2,2025-12-03,Resolved
+2847,562,Live Chat,Technical,12.28,1,3,2025-12-27,Resolved
+2848,982,Email,Cancellation,1.18,0,5,2025-12-20,Resolved
+2849,979,Email,Cancellation,4.03,1,5,2025-09-07,Resolved
+2850,957,Live Chat,Technical,26.14,0,3,2025-12-01,Resolved
+2851,729,Email,Billing,2.59,1,4,2025-11-28,Resolved
+2852,532,Email,Account,8.79,1,4,2025-08-10,Resolved
+2853,523,Email,Cancellation,17.09,1,4,2025-12-18,Resolved
+2854,892,Live Chat,Cancellation,52.96,0,5,2025-12-22,Resolved
+2855,511,Email,Billing,6.86,0,5,2025-12-13,Resolved
+2856,449,Email,Billing,6.4,1,4,2025-12-20,Resolved
+2857,340,Phone,Technical,11.56,0,4,2025-12-30,Resolved
+2858,939,Phone,Account,17.3,1,5,2025-12-06,Resolved
+2859,432,Live Chat,Billing,10.44,1,4,2025-12-28,Resolved
+2860,849,Email,Billing,34.79,0,2,2025-08-04,Resolved
+2861,80,Email,Account,5.48,1,4,2025-11-21,Resolved
+2862,747,Phone,Technical,13.74,1,5,2025-12-09,Resolved
+2863,829,Phone,Cancellation,19.01,1,4,2025-12-11,Resolved
+2864,110,Phone,Billing,8.16,1,5,2025-12-27,Resolved
+2865,396,Email,General Inquiry,28.21,0,4,2025-12-23,Resolved
+2866,366,Phone,Billing,14.14,0,4,2025-12-24,Resolved
+2867,360,Live Chat,Account,26.81,0,3,2025-12-11,Resolved
+2868,81,Live Chat,General Inquiry,14.79,1,5,2025-08-18,Resolved
+2869,263,Live Chat,Cancellation,17.75,1,4,2025-12-20,Resolved
+2870,481,Email,General Inquiry,6.47,1,3,2025-09-06,Resolved
+2871,634,Live Chat,Billing,6.48,1,4,2025-12-07,Resolved
+2872,525,Live Chat,Cancellation,41.45,0,4,2025-12-08,Resolved
+2873,16,Phone,Billing,23.0,1,3,2025-12-27,Resolved
+2874,651,Email,Cancellation,4.38,0,4,2025-11-16,Resolved
+2875,741,Phone,Technical,14.6,1,5,2025-07-21,Resolved
+2876,596,Live Chat,Cancellation,1.13,1,4,2025-12-22,Resolved
+2877,212,Phone,Billing,6.86,0,4,2025-12-01,Resolved
+2878,62,Email,General Inquiry,31.85,0,4,2025-12-18,Resolved
+2879,751,Email,Account,10.75,1,4,2025-06-22,Resolved
+2880,402,Phone,Account,13.71,0,3,2025-12-23,Resolved
+2881,248,Live Chat,Account,0.6,0,3,2025-09-15,Resolved
+2882,651,Phone,Billing,8.23,1,4,2025-11-26,Resolved
+2883,691,Live Chat,Technical,17.09,1,5,2025-12-25,Resolved
+2884,862,Live Chat,Cancellation,19.4,1,4,2025-12-21,Resolved
+2885,953,Live Chat,General Inquiry,31.89,0,2,2025-12-25,Resolved
+2886,76,Phone,General Inquiry,9.87,1,4,2025-11-11,Resolved
+2887,436,Live Chat,Account,10.32,1,5,2025-12-26,Resolved
+2888,695,Email,Technical,3.22,1,4,2025-12-24,Resolved
+2889,204,Email,Account,9.93,1,4,2025-07-27,Resolved
+2890,599,Live Chat,Account,3.45,1,3,2025-12-29,Resolved
+2891,922,Live Chat,Technical,1.92,1,4,2025-12-17,Resolved
+2892,860,Email,Technical,4.12,1,5,2025-12-10,Resolved
+2893,280,Phone,General Inquiry,55.07,0,5,2025-12-17,Resolved
+2894,752,Email,Technical,9.29,1,4,2025-09-11,Resolved
+2895,825,Email,Billing,15.18,1,4,2025-12-26,Resolved
+2896,231,Phone,Cancellation,7.29,1,5,2025-06-20,Resolved
+2897,773,Phone,Cancellation,2.03,1,5,2025-11-29,Resolved
+2898,78,Live Chat,Technical,31.07,0,2,2025-12-20,Resolved
+2899,514,Live Chat,Cancellation,1.39,1,5,2025-12-04,Resolved
+2900,992,Live Chat,General Inquiry,7.0,1,4,2025-12-30,Resolved
+2901,733,Email,General Inquiry,11.53,1,4,2025-12-29,Resolved
+2902,603,Live Chat,Cancellation,15.34,1,5,2025-12-04,Resolved
+2903,75,Phone,Account,5.89,1,5,2025-12-10,Resolved
+2904,26,Email,Billing,1.94,1,5,2025-12-13,Resolved
+2905,480,Phone,Account,5.47,1,4,2025-12-20,Resolved
+2906,386,Email,General Inquiry,5.76,1,5,2025-12-06,Resolved
+2907,937,Phone,General Inquiry,5.62,1,4,2025-12-12,Resolved
+2908,131,Live Chat,Cancellation,32.14,0,4,2025-12-17,Resolved
+2909,425,Live Chat,General Inquiry,3.62,1,4,2025-09-22,Resolved
+2910,576,Email,Account,16.46,0,4,2025-12-20,Resolved
+2911,495,Email,Billing,14.27,1,4,2025-12-13,Resolved
+2912,991,Phone,Account,31.83,1,3,2025-08-25,Resolved
+2913,920,Email,Technical,10.66,1,4,2025-12-06,Resolved
+2914,291,Live Chat,General Inquiry,26.87,0,4,2025-12-18,Resolved
+2915,156,Email,Cancellation,10.26,0,5,2025-12-23,Resolved
+2916,697,Email,Account,18.81,1,4,2025-06-28,Resolved
+2917,410,Email,Technical,2.71,1,4,2025-06-28,Resolved
+2918,193,Phone,Billing,0.87,0,4,2025-12-22,Resolved
+2919,883,Live Chat,Billing,17.77,1,4,2025-12-28,Resolved
+2920,189,Live Chat,Technical,18.75,1,3,2025-12-21,Resolved
+2921,69,Live Chat,Technical,19.6,1,5,2025-12-28,Resolved
+2922,69,Phone,Technical,7.21,0,5,2025-12-28,Resolved
+2923,385,Email,General Inquiry,54.04,0,1,2025-12-02,Resolved
+2924,216,Live Chat,Cancellation,7.69,1,4,2025-12-07,Resolved
+2925,255,Live Chat,Account,18.56,1,5,2025-12-29,Resolved
+2926,232,Phone,Billing,22.08,1,4,2025-12-20,Resolved
+2927,512,Live Chat,General Inquiry,67.95,0,4,2025-11-06,Resolved
+2928,800,Email,Cancellation,8.87,1,4,2025-12-01,Resolved
+2929,815,Phone,Account,6.34,1,3,2025-12-17,Resolved
+2930,724,Live Chat,Account,2.72,1,3,2025-12-23,Resolved
+2931,252,Phone,Account,57.53,0,4,2025-12-11,Resolved
+2932,148,Live Chat,General Inquiry,18.57,1,5,2025-12-16,Resolved
+2933,105,Live Chat,Cancellation,19.16,1,5,2025-12-25,Resolved
+2934,833,Live Chat,Account,274.98,0,2,2025-12-21,Resolved
+2935,678,Email,Cancellation,16.86,0,5,2025-12-27,Resolved
+2936,62,Phone,General Inquiry,3.31,1,3,2025-12-10,Resolved
+2937,313,Phone,Technical,10.02,1,4,2025-12-01,Resolved
+2938,265,Phone,General Inquiry,4.6,1,4,2025-12-06,Resolved
+2939,599,Live Chat,Cancellation,8.2,0,5,2025-12-19,Resolved
+2940,618,Email,Billing,8.15,1,5,2025-12-16,Resolved
+2941,893,Email,General Inquiry,6.77,1,4,2025-12-29,Resolved
+2942,614,Email,Cancellation,3.02,1,4,2025-12-19,Resolved
+2943,786,Live Chat,Technical,59.89,0,2,2025-07-06,Resolved
+2944,308,Live Chat,Technical,16.43,0,4,2025-12-08,Resolved
+2945,174,Email,General Inquiry,9.72,0,5,2025-12-03,Resolved
+2946,356,Live Chat,General Inquiry,25.99,0,4,2025-07-14,Resolved
+2947,764,Email,Billing,19.51,1,5,2025-12-10,Resolved
+2948,9,Phone,Cancellation,16.05,0,4,2025-10-07,Resolved
+2949,310,Email,Billing,24.17,0,2,2025-08-15,Resolved
+2950,972,Live Chat,Technical,13.93,1,5,2025-12-08,Resolved
+2951,211,Live Chat,Account,23.81,1,4,2025-12-10,Resolved
+2952,690,Phone,Technical,25.87,0,3,2025-08-19,Resolved
+2953,204,Live Chat,Account,14.34,1,4,2025-07-25,Resolved
+2954,860,Live Chat,Account,9.77,1,4,2025-12-11,Resolved
+2955,259,Email,Account,56.28,0,3,2025-12-21,Resolved
+2956,222,Phone,General Inquiry,7.55,0,4,2025-12-08,Resolved
+2957,812,Email,Billing,18.02,1,4,2025-09-01,Resolved
+2958,286,Live Chat,Cancellation,18.43,1,5,2025-07-07,Resolved
+2959,783,Phone,Technical,6.62,1,4,2025-12-26,Resolved
+2960,468,Live Chat,Billing,5.43,1,3,2025-12-21,Resolved
+2961,722,Phone,Account,8.55,1,4,2025-12-29,Resolved
+2962,764,Phone,Technical,7.45,0,4,2025-12-18,Resolved
+2963,403,Email,Billing,2.83,1,4,2025-12-17,Resolved
+2964,522,Live Chat,Account,6.35,1,5,2025-08-25,Resolved
+2965,61,Email,General Inquiry,15.9,0,3,2025-12-25,Resolved
+2966,455,Phone,Account,43.2,0,5,2025-08-23,Resolved
+2967,310,Phone,Cancellation,21.21,1,4,2025-08-08,Resolved
+2968,482,Live Chat,Billing,0.91,1,4,2025-12-17,Resolved
+2969,613,Phone,Billing,23.13,1,3,2025-12-03,Resolved
+2970,670,Email,Technical,6.97,1,5,2025-12-21,Resolved
+2971,973,Email,Cancellation,19.16,1,4,2025-12-18,Resolved
+2972,749,Email,General Inquiry,12.01,1,4,2025-12-30,Resolved
+2973,967,Phone,Billing,10.05,1,3,2025-08-14,Resolved
+2974,716,Live Chat,Account,11.0,1,4,2025-12-30,Resolved
+2975,334,Live Chat,Technical,11.91,1,5,2025-12-01,Resolved
+2976,565,Live Chat,Cancellation,46.73,0,3,2025-12-23,Resolved
+2977,423,Live Chat,Technical,11.95,1,4,2025-12-06,Resolved
+2978,886,Live Chat,Account,36.07,0,2,2025-12-27,Resolved
+2979,114,Live Chat,General Inquiry,31.18,0,2,2025-12-22,Resolved
+2980,426,Email,Account,23.74,0,4,2025-12-27,Resolved
+2981,356,Email,Cancellation,2.04,1,5,2025-07-08,Resolved
+2982,1000,Email,Cancellation,37.21,0,3,2025-12-12,Resolved
+2983,919,Email,Account,7.71,1,5,2025-12-18,Resolved
+2984,847,Phone,Technical,24.92,0,3,2025-12-12,Resolved
+2985,602,Phone,General Inquiry,4.61,1,5,2025-12-06,Resolved
+2986,525,Live Chat,Technical,3.72,1,4,2025-12-29,Resolved
+2987,292,Phone,General Inquiry,87.92,0,2,2025-11-09,Resolved
+2988,413,Live Chat,General Inquiry,4.68,1,4,2025-12-13,Resolved
+2989,89,Phone,Account,38.33,0,3,2025-12-15,Resolved
+2990,404,Live Chat,General Inquiry,13.71,1,3,2025-12-26,Resolved
+2991,482,Live Chat,Cancellation,8.0,0,4,2025-12-24,Resolved
+2992,814,Phone,Cancellation,11.65,1,4,2025-12-19,Resolved
+2993,539,Live Chat,Billing,3.32,1,3,2025-12-11,Resolved
+2994,90,Live Chat,Billing,12.02,0,3,2025-11-17,Resolved
+2995,93,Email,Billing,4.13,1,5,2025-12-19,Resolved
+2996,785,Email,Billing,8.2,1,3,2025-12-15,Resolved
+2997,373,Email,General Inquiry,30.73,0,3,2025-11-17,Resolved
+2998,560,Live Chat,Billing,15.71,1,3,2025-12-29,Resolved
+2999,383,Phone,Billing,2.77,1,3,2025-12-19,Resolved
+3000,555,Phone,General Inquiry,28.55,0,3,2025-12-20,Resolved
